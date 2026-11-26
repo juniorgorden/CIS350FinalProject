@@ -1,0 +1,2321 @@
+city,state,cityState,year,dockCount,dockName,docklessCount,docklessName,scooterCount,scooterName
+Auburn,AL,"Auburn, AL","2,024",0,,0,,0,
+Richmond,VA,"Richmond, VA","2,024",0,,0,,3,"Bird, Lime, Spin"
+Little Rock,AR,"Little Rock, AR","2,020",0,,0,,1,Lime
+Isla Vista,CA,"Isla Vista, CA","2,020",0,,0,,2,"Lime, Bird"
+Cumberland,GA,"Cumberland, GA","2,021",9,Cumberland Bike Share,0,,0,
+Leavenworth,KS,"Leavenworth, KS","2,022",0,,0,,0,
+Redmond,WA,"Redmond, WA","2,020",0,,1,Lime,1,Lime
+Winston-Salem,NC,"Winston-Salem, NC","2,017",8,Winston-Salem,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,017",113,Grid,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,023",0,,1,Lime,2,"Lime, Spin"
+San Diego,CA,"San Diego, CA","2,025",0,,0,,0,
+Oxford,OH,"Oxford, OH","2,019",0,,0,,1,Lime
+Rochester,NY,"Rochester, NY","2,019",0,,1,Pace,0,
+Columbus,IN,"Columbus, IN","2,016",8,columBike,0,,0,
+Santa Rosa,CA,"Santa Rosa, CA","2,023",0,,0,,0,
+Redding,CA,"Redding, CA","2,023",16,Redding Bikeshare,0,,0,
+Boulder,CO,"Boulder, CO","2,026",71,Boulder B-cycle,0,,1,Lime
+Middletown,CT,"Middletown, CT","2,023",0,,0,,0,
+Nashville,TN,"Nashville, TN","2,025",36,Nashville B-cycle,3,"Lime, Spin, Bird",1,Bird
+Asbury Park,NJ,"Asbury Park, NJ","2,024",0,,0,,1,Veo
+Carrollton,GA,"Carrollton, GA","2,019",11,Carrollton,0,,0,
+Athens,GA,"Athens, GA","2,026",0,,0,,0,
+Savannah,GA,"Savannah, GA","2,018",0,,0,,0,
+Manhattan,KS,"Manhattan, KS","2,022",0,,0,,1,LINK
+Carbondale,IL,"Carbondale, IL","2,025",0,,0,,0,
+Fort Wayne,IN,"Fort Wayne, IN","2,018",0,,0,,0,
+Evansville,IN,"Evansville, IN","2,021",0,,0,,1,Lime
+Elkhart,IN,"Elkhart, IN","2,019",0,,0,,0,
+Prairie Village,KS,"Prairie Village, KS","2,021",0,,0,,1,Bird
+Topeka,KS,"Topeka, KS","2,015",105,Topeka Metro Bikes,0,,0,
+Baton Rouge,LA,"Baton Rouge, LA","2,019",54,Gotcha,0,,0,
+Lowell,MA,"Lowell, MA","2,019",0,,0,,0,
+Highland Park,NJ,"Highland Park, NJ","2,025",0,,0,,1,Veo
+Takoma Park,MD,"Takoma Park, MD","2,018",0,,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,023",0,,1,Lime,1,Lime
+Ann Arbor,MI,"Ann Arbor, MI","2,015",14,arborbike,0,,0,
+Grand Rapids,MI,"Grand Rapids, MI","2,022",0,,1,Lime,1,Lime
+New Ulm,MN,"New Ulm, MN","2,022",0,,0,,1,Bird
+New Ulm,MN,"New Ulm, MN","2,023",0,,0,,0,
+Montgomery County,MD,"Montgomery County, MD","2,024",0,,1,Lime,1,Lime
+Buffalo,NY,"Buffalo, NY","2,025",136,Reddy Bikes,0,,0,
+Berkeley,CA,"Berkeley, CA","2,025",0,,1,Veo,2,"Veo, Lime"
+Valentine,NE,"Valentine, NE","2,026",1,Valentine Bcycle,0,,0,
+Culver City,CA,"Culver City, CA","2,022",0,,1,Bird,1,Bird
+Greenville,SC,"Greenville, SC","2,015",8,Greenville B-cycle,0,,0,
+St. Paul,MN,"St. Paul, MN","2,021",0,,2,"Lime, Spin",3,"Bird, Lime, Spin"
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,017",3,River Riders,0,,0,
+Peoria,IL,"Peoria, IL","2,018",6,Peoria,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,022",0,,0,,3,"Bird, Spin, Lime"
+Charlottesville,VA,"Charlottesville, VA","2,024",0,,1,Veoride,1,Veoride
+Bronx,NY,"Bronx, NY","2,021",0,,0,,3,"Veo, Bird, Lime"
+St George,UT,"St George, UT","2,025",0,,0,,1,Spin
+Stillwater,OK,"Stillwater, OK","2,020",0,,0,,0,
+Orem,UT,"Orem, UT","2,021",0,,0,,2,"Lime, LINK"
+West Reading,PA,"West Reading, PA","2,025",4,WYOways,0,,0,
+Tempe,AZ,"Tempe, AZ","2,020",0,,0,,2,"Bird, Spin"
+McAllen,TX,"McAllen, TX","2,022",17,McAllen B-cycle (RGV B-cycle),0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,022",98,Bublr Bikes,0,,3,"Lime, Veo, Spin"
+Jacksonville,FL,"Jacksonville, FL","2,024",0,,0,,1,Lime
+Columbus,OH,"Columbus, OH","2,015",30,COGO,0,,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,025",0,,1,Spin,1,Spin
+West Sacramento,CA,"West Sacramento, CA","2,025",0,,1,Lime,2,"Lime, Bird"
+Pittsburgh,PA,"Pittsburgh, PA","2,015",49,Healthy Ride (became POGOH in 2022),0,,0,
+Columbia,MO,"Columbia, MO","2,022",0,,0,,1,Bird
+West Lafayette,IN,"West Lafayette, IN","2,023",0,,0,,0,
+Louisville,KY,"Louisville, KY","2,023",0,,0,,2,"Bird, Lime"
+Carrollton,GA,"Carrollton, GA","2,018",11,Carrollton,0,,0,
+Salisbury,MD,"Salisbury, MD","2,024",0,,0,,1,Bird
+San Jose,CA,"San Jose, CA","2,023",0,,0,,2,"Bird, Lime"
+Austin,TX,"Austin, TX","2,017",63,CapMetro Bikeshare (formerly Austin Metrobike),0,,0,
+Great Bend,KS,"Great Bend, KS","2,021",0,,0,,1,Bird
+Spartanburg,SC,"Spartanburg, SC","2,018",5,Spartanburg B-cycle,0,,0,
+Noblesville,IN,"Noblesville, IN","2,026",2,Noblesville Bikeshare,0,,0,
+Raleigh,NC,"Raleigh, NC","2,020",30,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,019",22,Broward B-cycle,0,,3,"Bird, Bolt, Lime"
+Chattanooga,TN,"Chattanooga, TN","2,017",36,Bike Chattanooga,0,,0,
+Portland,ME,"Portland, ME","2,024",40,Portland Bikeshare,0,,0,
+Washington,DC,"Washington, DC","2,019",559,Capital Bikeshare,1,Jump (acquired by Lime 05/2020),8,"Bird, Bolt, Jump (acquired by Lime 05/2020), Lime, Lyft, Razor, Skip (acquired by Helbiz 12/2020), Spin"
+San Francisco,CA,"San Francisco, CA","2,017",300,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Needham,MA,"Needham, MA","2,019",0,,1,LimeBike,0,
+Andalusia,AL,"Andalusia, AL","2,021",0,,0,,1,Bird
+Minneapolis,MN,"Minneapolis, MN","2,019",171,Nice Ride Minnesota (became partially dockless in 2018),0,,1,Lyft
+Noblesville,IN,"Noblesville, IN","2,019",2,Noblesville Bikeshare,0,,0,
+Miami Springs,FL,"Miami Springs, FL","2,018",0,,1,LimeBike,0,
+Town Center,GA,"Town Center, GA","2,015",6,Zagster,0,,0,
+Charleston,SC,"Charleston, SC","2,022",0,,1,Lime,0,
+Durham,NC,"Durham, NC","2,022",0,,0,,2,"Bird, Spin"
+El Paso,TX,"El Paso, TX","2,026",20,El Paso B-cycle,0,,0,
+El Paso,TX,"El Paso, TX","2,020",17,El Paso B-cycle,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,019",112,Grid,0,,2,"Lime, Spin"
+Cleveland,OH,"Cleveland, OH","2,017",36,UH Bikes,0,,0,
+Janesville,WI,"Janesville, WI","2,022",0,,0,,0,
+Cleveland,OH,"Cleveland, OH","2,022",0,,2,"Lime, Bird",3,"Bird, Lime, LINK"
+Battle Creek,MI,"Battle Creek, MI","2,018",3,Battle Creek B-cycle,0,,0,
+Medford,OR,"Medford, OR","2,019",11,Zagster Jackson County,0,,0,
+Jacksonville,FL,"Jacksonville, FL","2,026",0,,0,,1,Lime
+Encinitas,CA,"Encinitas, CA","2,023",23,Encinitas Bcycle,0,,0,
+Madison,WI,"Madison, WI","2,021",50,Madison B-cycle,0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,022",42,Bike Chattanooga,0,,0,
+Rochester,MN,"Rochester, MN","2,023",0,,1,Lime,1,Lime
+Park City,UT,"Park City, UT","2,022",20,Summit Bike Share,0,,0,
+Lancaster,PA,"Lancaster, PA","2,023",19,Bike It Lancaster,0,,0,
+Bedford,MA,"Bedford, MA","2,019",0,,1,LimeBike,0,
+Long Beach,CA,"Long Beach, CA","2,026",107,"Long Beach, CA Bikeshare",0,,2,"Bird, Lime"
+Albert Lea,MN,"Albert Lea, MN","2,022",0,,0,,1,Bird
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,024",20,Broward B-cycle,0,,0,
+Tallahassee,FL,"Tallahassee, FL","2,021",0,,0,,2,"Spin, Veoride"
+Rockford,IL,"Rockford, IL","2,018",0,,1,LimeBike,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,018",8,Corpus Christi,0,,3,"Bird, Blue Duck, Lime"
+Boyds,MD,"Boyds, MD","2,017",2,Montgomery Parks,0,,0,
+Seattle,WA,"Seattle, WA","2,019",0,,1,Jump (acquired by Lime 05/2020),0,
+Arlington County,VA,"Arlington County, VA","2,024",0,,2,"Bird, Lime",3,"Bird, Lime, Spin"
+Toledo,OH,"Toledo, OH","2,026",0,,1,Veo,1,Veo
+New Brunswick,NJ,"New Brunswick, NJ","2,025",0,,0,,0,
+Tempe,AZ,"Tempe, AZ","2,026",0,,0,,2,"Bird, Lime"
+Alexandria,VA,"Alexandria, VA","2,020",0,,1,Lime,3,"Bird, Helbiz, Lime"
+Honolulu,HI,"Honolulu, HI","2,022",134,Hawaii Bikibike,0,,0,
+Moscow,ID,"Moscow, ID","2,026",0,,0,,1,Spin
+Durham,NC,"Durham, NC","2,017",0,,2,"Ofo, Spin",0,
+Knoxville,TN,"Knoxville, TN","2,019",0,,1,Pace,2,"Spin, Veoride"
+San Diego,CA,"San Diego, CA","2,018",100,DiscoverBike (was DecoBike in 2016 and 2017),2,"Jump, LimeBike",5,"Jump, Lime, Lyft, Razor, Bird"
+Santa Monica,CA,"Santa Monica, CA","2,015",80,Breeze,0,,0,
+Tacoma,WA,"Tacoma, WA","2,023",0,,0,,0,
+Gaithersburg,MD,"Gaithersburg, MD","2,025",0,,0,,1,Bird
+Syracuse,NY,"Syracuse, NY","2,026",0,,1,Veo,1,Veo
+Sandy,UT,"Sandy, UT","2,023",0,,0,,1,Lime
+Oswego,NY,"Oswego, NY","2,024",0,,0,,1,Bird
+Providence,RI,"Providence, RI","2,023",0,,3,"Spin (e-bike), Spin, Veo",2,"Spin, Veo"
+Norman,OK,"Norman, OK","2,026",0,,1,Veo,1,Veo
+Baltimore,MD,"Baltimore, MD","2,016",25,Baltimore Bikeshare,0,,0,
+New Brunswick,NJ,"New Brunswick, NJ","2,020",0,,0,,0,
+Roswell,NM,"Roswell, NM","2,022",0,,0,,1,Bird
+Arcata,CA,"Arcata, CA","2,026",7,Humboldt Bike Share,0,,0,
+Columbus,OH,"Columbus, OH","2,025",0,,1,Veo,2,"Spin, Veo"
+Dallas,TX,"Dallas, TX","2,023",0,,0,,3,"Spin, Lime, Bird"
+Madison,WI,"Madison, WI","2,019",44,Madison B-cycle,0,,0,
+Aurora,IL,"Aurora, IL","2,017",3,Aurora,0,,0,
+Rockville,MD,"Rockville, MD","2,022",0,,1,Lime,1,Lime
+Cincinnati,OH,"Cincinnati, OH","2,024",72,Cincy RedBike Bike,0,,2,"Bird, Lime"
+San Antonio,TX,"San Antonio, TX","2,025",16,San Antonio B-cycle,0,,2,"Bird, Veo"
+Birmingham,AL,"Birmingham, AL","2,019",0,,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,026",312,Inde'go,0,,0,
+Faribault,MN,"Faribault, MN","2,023",0,,0,,1,Bird
+Greeley,CO,"Greeley, CO","2,025",0,,0,,1,Spin
+Tucson,AZ,"Tucson, AZ","2,021",41,tugo,0,,2,"Razor, Spin"
+West Valley City,UT,"West Valley City, UT","2,023",0,,0,,1,Lime
+Manitowish Waters,WI,"Manitowish Waters, WI","2,022",1,River's Edge B-cycle,0,,0,
+San Jose,CA,"San Jose, CA","2,021",0,,0,,4,"Bird, Lime, LINK, Spin"
+Toledo,OH,"Toledo, OH","2,021",0,,1,Veo,1,Veo
+Arlington County,VA,"Arlington County, VA","2,021",0,,1,Lime,4,"Bird, Helbiz, Lime, Spin"
+Lansing,MI,"Lansing, MI","2,020",0,,0,,1,Lime
+Breckenridge,CO,"Breckenridge, CO","2,026",38,Breckenridge,0,,0,
+Springfield,MO,"Springfield, MO","2,024",0,,0,,2,"Bird, Eway"
+Topeka,KS,"Topeka, KS","2,020",0,,0,,0,
+Manitou Springs,CO,"Manitou Springs, CO","2,023",0,,1,PikeRide,0,
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,022",0,,0,,1,Lime
+Alpharetta,GA,"Alpharetta, GA","2,020",1,Parkway at Avalon,0,,0,
+Coral Gables,FL,"Coral Gables, FL","2,021",0,,0,,2,"Bird, Spin"
+Houston,TX,"Houston, TX","2,015",29,Houston B-cycle,0,,0,
+Ponce,PR,"Ponce, PR","2,022",0,,0,,1,Skootel
+Athens,OH,"Athens, OH","2,020",0,,0,,0,
+Athens,GA,"Athens, GA","2,025",0,,0,,0,
+Portland,OR,"Portland, OR","2,020",158,BikeTown Portland,0,,5,"Bird, Bolt, Lime, Razor, Spin"
+Santa Clarita,CA,"Santa Clarita, CA","2,019",0,,1,Pace,0,
+Town Center,GA,"Town Center, GA","2,026",6,Tandem mobility,0,,0,
+Greensboro,NC,"Greensboro, NC","2,022",0,,0,,1,Blue Duck
+Sacramento,CA,"Sacramento, CA","2,018",0,,1,Jump (acquired by Lime 05/2020),0,
+Tampa,FL,"Tampa, FL","2,024",0,,1,Lime,1,Spin
+Hastings,MN,"Hastings, MN","2,015",1,Zagster Hastings,0,,0,
+New Rochelle,NY,"New Rochelle, NY","2,026",0,,1,Veo,1,Veo
+New York,NY,"New York, NY","2,025","2,244",Citi Bike,0,,0,
+Birmingham,AL,"Birmingham, AL","2,025",0,,1,Veo,1,Veo
+Bothell,WA,"Bothell, WA","2,024",0,,1,Lime,1,Lime
+State College,PA,"State College, PA","2,023",0,,0,,0,
+Old Town,ME,"Old Town, ME","2,022",0,,0,,1,Bird
+Guaynabo,PR,"Guaynabo, PR","2,023",0,,0,,1,Skootel
+Las Vegas,NV,"Las Vegas, NV","2,017",21,RTC Bikeshare,0,,0,
+Eugene,OR,"Eugene, OR","2,018",39,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Canton,OH,"Canton, OH","2,026",0,,0,,1,Spin
+Aspen,CO,"Aspen, CO","2,020",40,WE-cycle,0,,0,
+Aspen,CO,"Aspen, CO","2,019",43,WE-cycle,0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,020",0,,1,Veoride,2,"Veo, Spin"
+Bartlesville,OK,"Bartlesville, OK","2,023",0,,0,,1,Lime
+Southfield,MI,"Southfield, MI","2,024",9,Southfield City Centre Bikeshare,0,,0,
+Hershey,PA,"Hershey, PA","2,019",0,,0,,0,
+Kinston,NC,"Kinston, NC","2,022",0,,0,,1,Bird
+Key Biscayne,FL,"Key Biscayne, FL","2,018",0,,1,LimeBike,0,
+Draper,UT,"Draper, UT","2,021",0,,0,,1,Lime
+Miami Lakes,FL,"Miami Lakes, FL","2,018",0,,1,LimeBike,0,
+Culver City,CA,"Culver City, CA","2,026",0,,1,Bird,1,Bird
+Pittsburgh,PA,"Pittsburgh, PA","2,021",104,Healthy Ride (became POGOH in 2022),0,,0,
+Aventura,FL,"Aventura, FL","2,019",6,Aventura,0,,0,
+Burlington,VT,"Burlington, VT","2,021",16,Greenride,0,,0,
+Midland,MI,"Midland, MI","2,022",0,,0,,1,Bird
+Plano,TX,"Plano, TX","2,019",0,,0,,3,"Boaz Bikes, Lime, Razor"
+Laramie,WY,"Laramie, WY","2,023",0,,0,,1,Bird
+Boise,ID,"Boise, ID","2,018",101,Boise Green Bike,0,,2,"Bird, Lime"
+Chapel Hill,NC,"Chapel Hill, NC","2,024",0,,0,,0,
+Danville,VA,"Danville, VA","2,025",6,Danville Rides,0,,0,
+Nashville,TN,"Nashville, TN","2,018",35,Nashville B-cycle,0,,3,"Bird, Lime, Lyft"
+Washington,DC,"Washington, DC","2,023",737,Capital Bikeshare,2,"Jump (acquired by Lime 05/2020), Veo",4,"Lime, Lyft, Spin, Veo"
+Clayton,MO,"Clayton, MO","2,022",0,,0,,0,
+Winston-Salem,NC,"Winston-Salem, NC","2,022",0,,0,,1,Spin
+Roanoke,VA,"Roanoke, VA","2,019",17,Roanoke,0,,2,"Bolt, Lime"
+St. Louis,MO,"St. Louis, MO","2,018",0,,1,LimeBike,2,"Bird, Lime"
+Pella,IA,"Pella, IA","2,019",0,,1,Veoride,0,
+College Station,TX,"College Station, TX","2,023",0,,1,Veoride,1,Veo
+McAllen,TX,"McAllen, TX","2,015",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Hershey,PA,"Hershey, PA","2,024",0,,0,,0,
+Lincoln,NE,"Lincoln, NE","2,018",20,BikeLNK,0,,0,
+Chicago,IL,"Chicago, IL","2,015",469,Divvy,0,,0,
+Tulsa,OK,"Tulsa, OK","2,015",3,Townies,0,,0,
+Quincy,MA,"Quincy, MA","2,019",0,,1,LimeBike,0,
+Gaithersburg,MD,"Gaithersburg, MD","2,020",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+El Paso,TX,"El Paso, TX","2,024",20,El Paso B-cycle,0,,0,
+West Hollywood,CA,"West Hollywood, CA","2,018",23,WeHo Pedals,0,,0,
+Provo,UT,"Provo, UT","2,021",0,,0,,1,LINK
+Miami,FL,"Miami, FL","2,015",136,Citi Bike Miami,0,,0,
+Omaha,NE,"Omaha, NE","2,018",69,Heartland B-cycle,0,,0,
+Hampton,VA,"Hampton, VA","2,022",0,,0,,0,
+Queens,NY,"Queens, NY","2,021",0,,0,,0,
+Duluth,MN,"Duluth, MN","2,022",0,,0,,2,"Bird, Leaf"
+Malden,MA,"Malden, MA","2,019",0,,1,LimeBike,0,
+Bronx,NY,"Bronx, NY","2,025",0,,0,,3,"Veo, Bird, Lime"
+Town Center,GA,"Town Center, GA","2,019",6,Zagster,0,,0,
+Lawrence,IN,"Lawrence, IN","2,021",2,Tour Lawrence,0,,0,
+Los Angeles,CA,"Los Angeles, CA","2,019",127,Metro Bike Share Los Angeles,0,,7,"Bird, Bolt, Lime, Lyft, Sherpa, Spin, Wheels (acquired by Helbiz 11/2022)"
+Boulder,CO,"Boulder, CO","2,022",48,Boulder B-cycle,0,,1,Lime
+Rochester,MN,"Rochester, MN","2,019",0,,0,,1,Lime
+West Hollywood,CA,"West Hollywood, CA","2,017",23,WeHo Pedals,0,,0,
+Lancaster,PA,"Lancaster, PA","2,018",19,Bike It Lancaster,0,,0,
+Lexington,KY,"Lexington, KY","2,022",0,,1,Spin,1,Spin
+National City,CA,"National City, CA","2,018",0,,1,LimeBike,0,
+Rock Hill,SC,"Rock Hill, SC","2,020",3,Comporium,0,,0,
+Seattle,WA,"Seattle, WA","2,025",0,,1,Jump (acquired by Lime 05/2020),1,Lime
+Baltimore,MD,"Baltimore, MD","2,023",0,,1,Spin,1,Spin
+Salt Lake City,UT,"Salt Lake City, UT","2,015",19,GreenBikes,0,,0,
+Jefferson City,MO,"Jefferson City, MO","2,019",0,,0,,0,
+Detroit,MI,"Detroit, MI","2,026",81,Mo Go,0,,1,Lime
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,024",0,,1,Skootel,2,"KICK, Skootel"
+Tacoma,WA,"Tacoma, WA","2,018",0,,1,LimeBike,2,"Bird, Lime"
+Newark,NJ,"Newark, NJ","2,024",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Dayton,OH,"Dayton, OH","2,020",27,Link Dayton B-cycle,0,,0,
+Noblesville,IN,"Noblesville, IN","2,025",2,Noblesville Bikeshare,0,,0,
+Oswego,NY,"Oswego, NY","2,022",0,,0,,1,Bird
+Des Moines,IA,"Des Moines, IA","2,025",31,Des Moines B-cycle,0,,0,
+San Marcos,TX,"San Marcos, TX","2,020",0,,0,,0,
+Valparaiso,IN,"Valparaiso, IN","2,025",11,Valpo Bike Share,0,,0,
+Akron,OH,"Akron, OH","2,024",0,,0,,1,Spin
+Denver,CO,"Denver, CO","2,022",0,,3,"Jump (acquired by Lime 05/2020), Lime, Lyft",2,"Lime, Lyft"
+Jacksonville,AL,"Jacksonville, AL","2,019",0,,0,,0,
+Newburyport,MA,"Newburyport, MA","2,026",5,Port Bikeshare,0,,0,
+Wichita,KS,"Wichita, KS","2,023",47,Bikeshare ICT,0,,1,Veoride
+Santa Rosa,CA,"Santa Rosa, CA","2,022",0,,0,,1,Bird
+Norman,OK,"Norman, OK","2,021",0,,1,Veo,2,"Veo, Bird"
+San Antonio,TX,"San Antonio, TX","2,021",55,San Antonio B-cycle,0,,2,"Bird, Razor"
+Dallas,TX,"Dallas, TX","2,017",0,,3,"Ofo, Spin, Vbikes",0,
+Tulsa,OK,"Tulsa, OK","2,025",0,,0,,1,Lime
+Tulsa,OK,"Tulsa, OK","2,020",36,This Machine Tulsa,0,,1,Lime
+College Station,TX,"College Station, TX","2,025",0,,1,Veoride,1,Veo
+Omaha,NE,"Omaha, NE","2,023",88,Heartland B-cycle,0,,1,Lime
+Kent,OH,"Kent, OH","2,025",0,,1,Spin,1,Spin
+Morristown,NJ,"Morristown, NJ","2,018",3,Morris Moves,0,,0,
+Arcata,CA,"Arcata, CA","2,018",3,Humboldt Bike Share,0,,0,
+Clearfield,UT,"Clearfield, UT","2,022",0,,0,,1,Lime
+Philadelphia,PA,"Philadelphia, PA","2,022",179,Inde'go,0,,0,
+Ithaca,NY,"Ithaca, NY","2,024",0,,1,Ithaca Bikeshare,0,
+Davis,CA,"Davis, CA","2,023",0,,1,Spin,1,Spin
+Fairfax,VA,"Fairfax, VA","2,019",0,,0,,2,"Bird, Lime"
+Orlando,FL,"Orlando, FL","2,021",0,,2,"HOPR, Lime",3,"Bird, Lime, Wheels (acquired by Helbiz 11/2022)"
+Valentine,NE,"Valentine, NE","2,023",1,Valentine Bcycle,0,,0,
+Lehi,UT,"Lehi, UT","2,020",0,,0,,1,Lime
+Akron,OH,"Akron, OH","2,023",0,,0,,1,Spin
+Fort Worth,TX,"Fort Worth, TX","2,025",0,,1,Trinity Metro Bikes,0,
+Longmont,CO,"Longmont, CO","2,019",10,Longmont,0,,0,
+Providence,RI,"Providence, RI","2,018",0,,1,Jump,2,"Bird, Lime"
+Danville,VA,"Danville, VA","2,019",5,"City of Danville, VA",0,,0,
+Tuscaloosa,AL,"Tuscaloosa, AL","2,024",0,,0,,0,
+Austin,TX,"Austin, TX","2,022",81,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),4,"Bird, Lime, LINK, Wheels (acquired by Helbiz 11/2022)"
+Syracuse,NY,"Syracuse, NY","2,022",0,,1,Veo,1,Veo
+St. Louis,MO,"St. Louis, MO","2,023",0,,0,,2,"Bird, Lime"
+State College,PA,"State College, PA","2,021",0,,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,019",8,Spokies,0,,1,Lime
+New Rochelle,NY,"New Rochelle, NY","2,022",0,,1,Veo,1,Veo
+Mobile,AL,"Mobile, AL","2,018",0,,1,Lime,0,
+Kansas City,MO,"Kansas City, MO","2,022",0,,1,RideKc (now Bike Share KC),0,
+Knoxville,TN,"Knoxville, TN","2,026",0,,0,,1,Lime
+Alpharetta,GA,"Alpharetta, GA","2,016",1,Parkway at Avalon,0,,0,
+San Ramon,CA,"San Ramon, CA","2,016",17,BriteBikes,0,,0,
+Aspen,CO,"Aspen, CO","2,024",58,WE-cycle,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,024",0,,0,,1,Lime
+Decatur,AL,"Decatur, AL","2,025",3,Blue Bikes Decatur,0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,019",0,,1,Lime,3,"Bird, Lime, Lyft"
+Asbury Park,NJ,"Asbury Park, NJ","2,022",0,,0,,1,LINK
+Hailey,ID,"Hailey, ID","2,015",45,MR Bike Share,0,,0,
+Charlotte,NC,"Charlotte, NC","2,024",0,,2,"Bird, Lime",2,"Bird, Lime"
+Durham,NC,"Durham, NC","2,019",0,,0,,3,"Bird, Lime, Spin"
+Huntsville,AL,"Huntsville, AL","2,019",11,"Huntsville (became PACE, hybrid dockless, in 2018)",0,,0,
+Harrisburg,PA,"Harrisburg, PA","2,017",11,Harrisburg,0,,0,
+Orlando,FL,"Orlando, FL","2,026",0,,1,Lime,3,"Bird, Lime, Veo"
+Ponce,PR,"Ponce, PR","2,021",0,,0,,1,Skootel
+Las Vegas,NV,"Las Vegas, NV","2,021",21,RTC Bikeshare,0,,0,
+Lubbock,TX,"Lubbock, TX","2,024",0,,0,,1,Lime
+Ogden,UT,"Ogden, UT","2,022",0,,0,,1,Lime
+National City,CA,"National City, CA","2,017",0,,1,LimeBike,0,
+Hershey,PA,"Hershey, PA","2,023",0,,0,,0,
+Ashland,OR,"Ashland, OR","2,016",6,Zagster Jackson County,0,,0,
+Durham,NC,"Durham, NC","2,025",0,,0,,2,"Spin, Lime"
+Boise,ID,"Boise, ID","2,022",0,,1,Lime,1,Lime
+Whitestown,IN,"Whitestown, IN","2,026",2,Whitestown bikeshare,0,,0,
+Superior,WI,"Superior, WI","2,019",4,Superior,0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,023",0,,1,PikeRide,1,Lime
+Aventura,FL,"Aventura, FL","2,023",5,Aventura,0,,0,
+Tempe,AZ,"Tempe, AZ","2,021",0,,0,,2,"Bird, Spin"
+Austin,TX,"Austin, TX","2,025",73,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),2,"Bird, Lime"
+Winston-Salem,NC,"Winston-Salem, NC","2,025",0,,0,,1,Lime
+Memphis,TN,"Memphis, TN","2,018",73,Explore,0,,2,"Bird, Lime"
+St. Louis,MO,"St. Louis, MO","2,022",0,,0,,2,"Bird, Lime"
+Seattle,WA,"Seattle, WA","2,026",0,,1,Jump (acquired by Lime 05/2020),1,Lime
+Tallahassee,FL,"Tallahassee, FL","2,026",0,,0,,1,Spin
+Winston-Salem,NC,"Winston-Salem, NC","2,018",12,Winston-Salem,0,,0,
+Atlanta,GA,"Atlanta, GA","2,019",113,Relay Bike Share,0,,3,"Bird, Jump, Lime"
+Valparaiso,IN,"Valparaiso, IN","2,022",11,Valpo Bike Share,0,,0,
+Yonkers,NY,"Yonkers, NY","2,018",0,,1,LimeBike,0,
+Appleton,WI,"Appleton, WI","2,022",0,,0,,1,Bird
+Baton Rouge,LA,"Baton Rouge, LA","2,024",53,Baton Rouge Bikeshare (We Bike BR),0,,0,
+Des Moines,IA,"Des Moines, IA","2,018",22,Des Moines B-cycle,0,,0,
+Chicago,IL,"Chicago, IL","2,019",608,Divvy,0,,0,
+Carmel,IN,"Carmel, IN","2,019",14,Carmel Bike Share,0,,0,
+Tucson,AZ,"Tucson, AZ","2,026",40,tugo,0,,1,Lime
+West Sacramento,CA,"West Sacramento, CA","2,022",0,,1,Lime,2,"Lime, Bird"
+Syracuse,NY,"Syracuse, NY","2,019",0,,1,Gotcha,0,
+Greenville,SC,"Greenville, SC","2,018",9,Greenville B-cycle,0,,0,
+Raleigh,NC,"Raleigh, NC","2,018",0,,0,,2,"Bird, Lime"
+Charlotte,NC,"Charlotte, NC","2,016",25,Charlotte B-cycle (became JoyRides Sep-2020),0,,0,
+Dayton,OH,"Dayton, OH","2,021",34,Link Dayton B-cycle,0,,1,Spin
+Bronx,NY,"Bronx, NY","2,022",0,,0,,3,"Veo, Bird, Lime"
+Greenville,SC,"Greenville, SC","2,026",14,Greenville B-cycle,0,,0,
+Medford,MA,"Medford, MA","2,018",0,,1,LimeBike,0,
+Albany,CA,"Albany, CA","2,026",0,,0,,1,Veo
+St. Paul,MN,"St. Paul, MN","2,022",0,,2,"Lime, Spin",2,"Lime, Spin"
+McAllen,TX,"McAllen, TX","2,019",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Charlottesville,VA,"Charlottesville, VA","2,019",0,,1,Veoride,1,Veoride
+Oakland,CA,"Oakland, CA","2,024",556,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Veo, Lime"
+Buffalo,NY,"Buffalo, NY","2,018",57,Reddy Bikes,0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,023",0,,1,Lime,3,"Bird, Lime, Spin"
+Eastpointe,MI,"Eastpointe, MI","2,023",0,,0,,1,Bird
+Salem,MA,"Salem, MA","2,017",10,Salem,0,,0,
+Miami,FL,"Miami, FL","2,019",153,Citi Bike Miami,0,,8,"Bird, Helbiz, Lime, Lyft, Spin, Wheels, Bolt, Baus"
+New Haven,CT,"New Haven, CT","2,025",37,Ride New Haven,0,,1,Veo
+Isla Vista,CA,"Isla Vista, CA","2,024",0,,0,,2,"Lime, Bird"
+Cincinnati,OH,"Cincinnati, OH","2,025",72,Cincy RedBike Bike,0,,2,"Bird, Lime"
+College Station,TX,"College Station, TX","2,026",0,,1,Veoride,1,Veo
+Indianapolis,IN,"Indianapolis, IN","2,016",29,Indiana Pacers Bikeshare,0,,0,
+Lexington,KY,"Lexington, KY","2,026",0,,1,Spin,1,Spin
+Orlando,FL,"Orlando, FL","2,015",38,Juice,0,,0,
+La Parguera,PR,"La Parguera, PR","2,024",0,,0,,1,Skootel
+Lawrence,KS,"Lawrence, KS","2,018",0,,1,Veoride,0,
+Hoboken,NJ,"Hoboken, NJ","2,016",31,Hudson Bike Share (now part of CitiBike),0,,0,
+Roanoke,VA,"Roanoke, VA","2,020",0,,0,,1,Lime
+Orono,ME,"Orono, ME","2,024",0,,0,,1,Bird
+Yonkers,NY,"Yonkers, NY","2,021",0,,0,,0,
+Oakland,CA,"Oakland, CA","2,017",300,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Abilene,TX,"Abilene, TX","2,022",0,,0,,1,Bird
+Huntsville,AL,"Huntsville, AL","2,025",12,Huntsville Blue Bikes,0,,0,
+Lansing,MI,"Lansing, MI","2,025",0,,0,,1,Lime
+Kansas City,MO,"Kansas City, MO","2,015",30,Kansas City B-cycle,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,018",34,GreenBikes,1,LimeBike,3,"Bird, Lime, Razor"
+Raleigh,NC,"Raleigh, NC","2,024",30,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,2,"Lime, Spin"
+State College,PA,"State College, PA","2,022",0,,0,,0,
+Denver,CO,"Denver, CO","2,026",0,,1,Veo,1,Veo
+Salina,KS,"Salina, KS","2,024",21,KANcycle,0,,0,
+Abilene,TX,"Abilene, TX","2,023",0,,0,,1,Bird
+Long Beach,NY,"Long Beach, NY","2,016",10,"Sobi Long Beach, NY",0,,0,
+Montgomery,AL,"Montgomery, AL","2,023",0,,0,,0,
+Claremore,OK,"Claremore, OK","2,021",0,,0,,1,Bird
+Concord,MA,"Concord, MA","2,024",4,Minuteman Bikeshare,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,024",0,,2,"Spin, Lime",2,"Spin, Lime"
+Sarasota,FL,"Sarasota, FL","2,022",0,,1,Veo,1,Veo
+Lincoln,NE,"Lincoln, NE","2,023",21,BikeLNK,0,,2,"Lime, Bird"
+Duluth,MN,"Duluth, MN","2,026",0,,0,,1,Leaf
+Dayton,OH,"Dayton, OH","2,016",27,Link Dayton B-cycle,0,,0,
+College Park,MD,"College Park, MD","2,021",0,,0,,1,Veoride
+Santa Monica,CA,"Santa Monica, CA","2,023",0,,1,Veo,1,Veo
+Meadville,PA,"Meadville, PA","2,023",5,Meadville/Lake Wilhelm Bikeshare,0,,0,
+Highland Park,NJ,"Highland Park, NJ","2,026",0,,0,,1,Veo
+Wichita,KS,"Wichita, KS","2,019",42,Wichita,0,,2,"Spin, Veoride"
+Denver,CO,"Denver, CO","2,021",0,,3,"Jump (acquired by Lime 05/2020), Lime, Lyft",2,"Lime, Lyft"
+Dearborn,MI,"Dearborn, MI","2,017",10,Dearborn,0,,0,
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,018",0,,0,,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,025",0,,0,,1,Lime
+Isla Vista,CA,"Isla Vista, CA","2,019",0,,0,,2,"Lime, Bird"
+Columbus,OH,"Columbus, OH","2,024",92,COGO,0,,3,"Bird, Lime, Spin"
+Richmond,CA,"Richmond, CA","2,023",0,,1,Today,0,
+Richmond,VA,"Richmond, VA","2,019",17,RVA Bike Share,0,,2,"Bird, Bolt"
+Denton,TX,"Denton, TX","2,020",0,,0,,0,
+Tulsa,OK,"Tulsa, OK","2,016",3,Townies,0,,0,
+Mayaguez,PR,"Mayaguez, PR","2,023",0,,0,,1,Skootel
+Greeley,CO,"Greeley, CO","2,024",0,,0,,1,Spin
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,024",3,River Riders,0,,0,
+Charleston,SC,"Charleston, SC","2,019",31,Holy Spokes,0,,0,
+New York,NY,"New York, NY","2,022","1,703",Citi Bike,0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,021",0,,1,Veoride,2,"Veo, Spin"
+Westwood,CA,"Westwood, CA","2,023",0,,0,,0,
+Omaha,NE,"Omaha, NE","2,026",83,Heartland B-cycle,0,,1,Lime
+Fort Worth,TX,"Fort Worth, TX","2,021",49,Fort Worth B-cycle,0,,0,
+Goodyear,AZ,"Goodyear, AZ","2,022",0,,0,,1,Bird
+Nashville,TN,"Nashville, TN","2,021",18,Nashville B-cycle,0,,2,"Bird, Lime"
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,020",0,,0,,1,Skootel
+Ann Arbor,MI,"Ann Arbor, MI","2,020",0,,0,,1,Spin
+San Ramon,CA,"San Ramon, CA","2,023",0,,0,,0,
+Carthage,MO,"Carthage, MO","2,025",0,,0,,1,Lime
+Rapid City,SD,"Rapid City, SD","2,019",0,,0,,0,
+Mobile,AL,"Mobile, AL","2,022",0,,0,,0,
+San Antonio,TX,"San Antonio, TX","2,018",64,San Antonio B-cycle,0,,3,"Bird, Lime, Razor"
+Fairfax,VA,"Fairfax, VA","2,024",0,,0,,2,"Bird, Lime"
+Spokane,WA,"Spokane, WA","2,022",0,,1,Lime,0,
+San Diego,CA,"San Diego, CA","2,017",100,DiscoverBike (was DecoBike in 2016 and 2017),0,,0,
+New York,NY,"New York, NY","2,017",811,Citi Bike,0,,0,
+College Place,WA,"College Place, WA","2,022",0,,0,,1,Bird
+Albuquerque,NM,"Albuquerque, NM","2,016",15,Bici (became PACE dockless in 2018),0,,0,
+Washington,DC,"Washington, DC","2,026",856,Capital Bikeshare,2,"Jump (acquired by Lime 05/2020), Veo",2,"Lime, Veo"
+Chelsea,MA,"Chelsea, MA","2,018",0,,1,LimeBike,0,
+El Paso,TX,"El Paso, TX","2,016",15,El Paso B-cycle,0,,0,
+St Petersburg,FL,"St Petersburg, FL","2,025",0,,1,Lime,2,"Lime, Spin"
+Long Beach,CA,"Long Beach, CA","2,020",76,"Long Beach, CA Bikeshare",0,,5,"Bird, Gruv, Lime, Razor, Veo"
+Buffalo,NY,"Buffalo, NY","2,021",87,Reddy Bikes,0,,0,
+Greensboro,NC,"Greensboro, NC","2,019",0,,0,,1,Lime
+Chicago,IL,"Chicago, IL","2,024","1,760",Divvy,0,,3,"Divvy, Spin, Lime"
+Corvallis,OR,"Corvallis, OR","2,016",8,Corvallis,0,,0,
+Harrisburg,PA,"Harrisburg, PA","2,024",10,SusqueCycle,0,,0,
+St George,UT,"St George, UT","2,021",0,,0,,1,Spin
+Bloomington,IN,"Bloomington, IN","2,019",0,,2,"Bird, Lime",2,"Bird, Lime"
+Alexandria,VA,"Alexandria, VA","2,021",0,,1,Lime,4,"Bird, Helbiz, Lime, LINK"
+Manitowish Waters,WI,"Manitowish Waters, WI","2,025",1,River's Edge B-cycle,0,,0,
+Providence,RI,"Providence, RI","2,026",0,,3,"Spin (e-bike), Spin, Veo",2,"Spin, Veo"
+Los Angeles,CA,"Los Angeles, CA","2,024",224,Metro Bike Share Los Angeles,1,Veo,4,"Bird, Lime, Veo, GCOO"
+Albany,NY,"Albany, NY","2,023",37,CDPHP,0,,0,
+Farmington,UT,"Farmington, UT","2,022",0,,0,,1,Lime
+Tampa,FL,"Tampa, FL","2,018",99,Coast Bike Share,0,,0,
+Portsmouth,NH,"Portsmouth, NH","2,017",7,Portsmouth,0,,0,
+Manitou Springs,CO,"Manitou Springs, CO","2,026",0,,1,PikeRide,0,
+Canyon,TX,"Canyon, TX","2,024",0,,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,017",0,,1,Ofo,0,
+Battle Creek,MI,"Battle Creek, MI","2,017",4,Battle Creek B-cycle,0,,0,
+Stillwater,OK,"Stillwater, OK","2,019",0,,0,,0,
+Davis,CA,"Davis, CA","2,024",0,,1,Spin,1,Spin
+Breckenridge,CO,"Breckenridge, CO","2,023",26,Breckenridge,0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,018",86,Bublr Bikes,0,,0,
+Albuquerque,NM,"Albuquerque, NM","2,019",0,,1,Pace,1,Spin
+College Place,WA,"College Place, WA","2,021",0,,0,,1,Bird
+Atlanta,GA,"Atlanta, GA","2,023",0,,1,Lime,1,Lime
+Fargo,ND,"Fargo, ND","2,017",11,Great Rides,0,,0,
+Riverside,CA,"Riverside, CA","2,018",0,,1,Bikeriverside,0,
+Cumberland,GA,"Cumberland, GA","2,022",9,Cumberland Bike Share,0,,0,
+San Mateo,CA,"San Mateo, CA","2,016",15,Bay Bikes (became DOCKLESS Lime Bikes in 2018),0,,0,
+Medford,OR,"Medford, OR","2,015",6,Zagster Jackson County,0,,0,
+Fort Pierce/Port St Lucie,FL,"Fort Pierce/Port St Lucie, FL","2,021",0,,0,,1,Spin
+Southfield,MI,"Southfield, MI","2,023",9,Southfield City Centre Bikeshare,0,,0,
+Lawrence,IN,"Lawrence, IN","2,026",2,Tour Lawrence,0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,025",43,Bike Chattanooga,0,,1,Bike Chattanooga
+Memphis,TN,"Memphis, TN","2,022",27,Explore,0,,1,Bird
+Blacksburg,VA,"Blacksburg, VA","2,020",12,ROAM NRV,0,,0,
+Tempe,AZ,"Tempe, AZ","2,017",0,,2,"LimeBike, Spin",0,
+San Francisco,CA,"San Francisco, CA","2,021",505,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,3,"Lime, Spin, Bird"
+Greenville,SC,"Greenville, SC","2,022",9,Greenville B-cycle,0,,0,
+Houston,TX,"Houston, TX","2,022",149,Houston B-cycle,0,,0,
+Tucson,AZ,"Tucson, AZ","2,022",41,tugo,0,,1,Spin
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,015",20,Broward B-cycle,0,,0,
+Sacramento,CA,"Sacramento, CA","2,025",0,,0,,1,Lime
+St. Clair Shores,MI,"St. Clair Shores, MI","2,021",0,,0,,1,Bird
+Melrose,MA,"Melrose, MA","2,019",0,,1,LimeBike,0,
+Wausau,WI,"Wausau, WI","2,025",2,Wausau Rides,0,,0,
+Hoboken,NJ,"Hoboken, NJ","2,020",60,Hudson Bike Share (now part of CitiBike),0,,0,
+Montgomery County,MD,"Montgomery County, MD","2,020",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+West Sacramento,CA,"West Sacramento, CA","2,026",0,,1,Lime,2,"Lime, Bird"
+Pensacola,FL,"Pensacola, FL","2,024",0,,0,,1,Veo
+Madison,WI,"Madison, WI","2,025",107,Madison B-cycle,0,,0,
+Eugene,OR,"Eugene, OR","2,024",70,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Draper,UT,"Draper, UT","2,020",0,,0,,1,Lime
+Fort Worth,TX,"Fort Worth, TX","2,018",46,Fort Worth B-cycle,0,,0,
+Carmel,IN,"Carmel, IN","2,024",6,Carmel Bike Share,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,015",62,Grid,0,,0,
+Dublin,OH,"Dublin, OH","2,018",0,,0,,0,
+Albany,CA,"Albany, CA","2,022",0,,0,,1,Veo
+Amherst,MA,"Amherst, MA","2,021",56,ValleyBike,0,,0,
+Marlborough,MA,"Marlborough, MA","2,019",6,"City of Marlborough, MA",0,,0,
+Minneapolis,MN,"Minneapolis, MN","2,023",0,,2,"Lime, Veo",2,"Lime, Veo"
+Charlotte,NC,"Charlotte, NC","2,020",29,Charlotte B-cycle (became JoyRides Sep-2020),0,,3,"Bird, Lime, Spin"
+Orem,UT,"Orem, UT","2,022",0,,0,,2,"Lime, LINK"
+Columbia,MD,"Columbia, MD","2,018",9,Howard County Bikeshare,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,020",49,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Texarkana,TX,"Texarkana, TX","2,022",0,,0,,1,Bird
+Louisville,KY,"Louisville, KY","2,019",37,Lou Velo,0,,4,"Bird, Bolt, Lime, Spin"
+Jacksonville,FL,"Jacksonville, FL","2,025",0,,0,,1,Lime
+West Palm Beach,FL,"West Palm Beach, FL","2,017",18,Sky Bike WPB,0,,0,
+Boston,MA,"Boston, MA","2,016",188,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Emeryville,CA,"Emeryville, CA","2,024",0,,0,,2,"Lime, Veo"
+Rapid City,SD,"Rapid City, SD","2,015",2,Rapid City B-cycle,0,,0,
+Sandy,UT,"Sandy, UT","2,019",0,,0,,1,Lime
+Boulder,CO,"Boulder, CO","2,015",30,Boulder B-cycle,0,,0,
+Honolulu,HI,"Honolulu, HI","2,026",133,Hawaii Bikibike,0,,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,022",0,,0,,1,Lime
+Nashua,NH,"Nashua, NH","2,019",0,,0,,0,
+Goodyear,AZ,"Goodyear, AZ","2,021",0,,0,,1,Bird
+Santa Monica,CA,"Santa Monica, CA","2,019",90,Breeze,2,"Jump, LimeBike",4,"Bird, Jump, Lime, Lyft"
+Manitowish Waters,WI,"Manitowish Waters, WI","2,021",1,River's Edge B-cycle,0,,0,
+Golden Valley,MN,"Golden Valley, MN","2,021",0,,0,,1,Bird
+Fayetteville,AR,"Fayetteville, AR","2,025",0,,2,"Veoride, Spin",2,"Veo, Spin"
+Evans,GA,"Evans, GA","2,019",1,Columbia County B-cycle,0,,0,
+Topeka,KS,"Topeka, KS","2,019",204,Topeka Metro Bikes,0,,0,
+Cedar Rapids,IA,"Cedar Rapids, IA","2,023",0,,1,Veoride,1,Veoride
+Bothell,WA,"Bothell, WA","2,019",0,,0,,1,Lime
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,021",0,,1,Veoride,0,
+San Diego,CA,"San Diego, CA","2,022",0,,1,Bird (e-bike),1,Bird
+Albany,NY,"Albany, NY","2,020",80,CDPHP,0,,0,
+Redwood,CA,"Redwood, CA","2,025",0,,0,,0,
+Winthrop,MA,"Winthrop, MA","2,018",0,,1,LimeBike,0,
+Salina,KS,"Salina, KS","2,020",19,KANcycle,0,,0,
+Knoxville,TN,"Knoxville, TN","2,025",0,,0,,1,Lime
+Ponce,PR,"Ponce, PR","2,025",0,,0,,1,Skootel
+Rockville,MD,"Rockville, MD","2,021",0,,1,Lime,1,Lime
+Miami Shores,FL,"Miami Shores, FL","2,018",0,,1,LimeBike,0,
+Hartford,CT,"Hartford, CT","2,022",0,,0,,1,LINK
+Detroit,MI,"Detroit, MI","2,018",44,Mo Go,0,,3,"Bird, Lime, Spin"
+Beverly Hills,CA,"Beverly Hills, CA","2,020",10,Beverly Hills Bikeshare,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,018",8,Spokies,0,,2,"Bird, Lime"
+Fort Wayne,IN,"Fort Wayne, IN","2,022",0,,1,Veoride,1,Veoride
+Highland Park,NJ,"Highland Park, NJ","2,022",0,,0,,1,Veo
+Arvada,CO,"Arvada, CO","2,023",0,,0,,0,
+Akron,OH,"Akron, OH","2,020",0,,0,,1,Spin
+Danville,VA,"Danville, VA","2,021",6,Danville Rides,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,020",0,,0,,2,"Razor, Spin"
+Omaha,NE,"Omaha, NE","2,015",31,Heartland B-cycle,0,,0,
+Beverly Hills,CA,"Beverly Hills, CA","2,021",0,,0,,0,
+Alpharetta,GA,"Alpharetta, GA","2,025",1,Parkway at Avalon,0,,0,
+Baltimore,MD,"Baltimore, MD","2,020",0,,1,Jump (acquired by Lime 05/2020),4,"Bolt, Jump (acquired by Lime 05/2020), Lime, Spin"
+Wauwatosa,WI,"Wauwatosa, WI","2,025",0,,0,,1,Lime
+Denver,CO,"Denver, CO","2,016",89,Denver B-cycle,0,,0,
+Lincoln,NE,"Lincoln, NE","2,021",21,BikeLNK,0,,2,"Lime, Bird"
+Boston,MA,"Boston, MA","2,023",462,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Manitowish Waters,WI,"Manitowish Waters, WI","2,026",1,River's Edge B-cycle,0,,0,
+Las Vegas,NV,"Las Vegas, NV","2,024",30,RTC Bikeshare,0,,0,
+Tucson,AZ,"Tucson, AZ","2,017",36,tugo,0,,0,
+Alexandria,VA,"Alexandria, VA","2,019",0,,1,Lime,2,"Bird, Lime"
+San Francisco,CA,"San Francisco, CA","2,026",634,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Lime, Spin"
+New Brunswick,NJ,"New Brunswick, NJ","2,024",0,,0,,0,
+Edinburg,TX,"Edinburg, TX","2,021",0,,0,,1,Lime
+Fort Collins,CO,"Fort Collins, CO","2,023",0,,1,Spin (e-bike),1,Spin
+Rochester,MN,"Rochester, MN","2,024",0,,1,Lime,1,Lime
+Birmingham,AL,"Birmingham, AL","2,015",32,Zyp BikeShare,0,,0,
+Kent,OH,"Kent, OH","2,024",0,,1,Spin,1,Spin
+Ann Arbor,MI,"Ann Arbor, MI","2,024",0,,1,Spin,1,Spin
+Portland,OR,"Portland, OR","2,025",252,BikeTown Portland,0,,1,Lime
+Jefferson City,MO,"Jefferson City, MO","2,018",0,,0,,1,Spin
+Santa Barbara,CA,"Santa Barbara, CA","2,023",84,Santa Barbara Bcycle,0,,0,
+West Lafayette,IN,"West Lafayette, IN","2,026",0,,0,,0,
+Norfolk,VA,"Norfolk, VA","2,025",0,,1,Lime,1,Lime
+Aventura,FL,"Aventura, FL","2,017",6,Aventura,0,,0,
+Syracuse,NY,"Syracuse, NY","2,025",0,,1,Veo,1,Veo
+Aventura,FL,"Aventura, FL","2,026",2,Aventura,0,,0,
+Gainesville,FL,"Gainesville, FL","2,022",0,,0,,2,"Spin, Veo"
+Westwood,CA,"Westwood, CA","2,019",0,,0,,0,
+Little Rock,AR,"Little Rock, AR","2,025",0,,0,,1,Lime
+Redmond,WA,"Redmond, WA","2,026",0,,1,Lime,1,Lime
+Portland,OR,"Portland, OR","2,024",240,BikeTown Portland,0,,1,Lime
+Sacramento,CA,"Sacramento, CA","2,022",0,,1,Jump (acquired by Lime 05/2020),2,"Bird, Lime"
+Houston,TX,"Houston, TX","2,019",88,Houston B-cycle,0,,0,
+Columbus,OH,"Columbus, OH","2,020",83,COGO,0,,4,"Bird, Lime, LINK, Spin"
+Memphis,TN,"Memphis, TN","2,021",84,Explore,0,,3,"Bird, Ojo, Spin"
+Arcata,CA,"Arcata, CA","2,025",7,Humboldt Bike Share,0,,0,
+Tulsa,OK,"Tulsa, OK","2,026",0,,0,,1,Lime
+Chestertown,MD,"Chestertown, MD","2,025",2,Chestertown bikeshare,0,,0,
+Canton,OH,"Canton, OH","2,022",0,,0,,1,Spin
+San Antonio,TX,"San Antonio, TX","2,022",43,San Antonio B-cycle,0,,1,Bird
+Redwood,CA,"Redwood, CA","2,024",0,,0,,1,Bird
+Chicago,IL,"Chicago, IL","2,021",671,Divvy,0,,0,
+Bloomington,MN,"Bloomington, MN","2,022",0,,0,,1,Bird
+San Francisco,CA,"San Francisco, CA","2,016",62,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Hartford,CT,"Hartford, CT","2,021",0,,0,,1,LINK
+Birmingham,AL,"Birmingham, AL","2,021",0,,2,"Bolt (e-bike), Veo",2,"Bolt, Veo"
+New Orleans,LA,"New Orleans, LA","2,017",75,New Orleans Bikeshare,0,,0,
+San Jose,CA,"San Jose, CA","2,022",0,,0,,3,"Bird, Lime, Veo"
+Fayetteville,AR,"Fayetteville, AR","2,024",0,,2,"Veoride, Spin",2,"Veo, Spin"
+Aspen,CO,"Aspen, CO","2,015",14,WE-cycle,0,,0,
+Tucson,AZ,"Tucson, AZ","2,018",36,tugo,0,,0,
+Doral,FL,"Doral, FL","2,017",0,,1,Spin,0,
+Newton,MA,"Newton, MA","2,018",0,,1,LimeBike,0,
+Manitou Springs,CO,"Manitou Springs, CO","2,022",0,,1,PikeRide,0,
+Redmond,WA,"Redmond, WA","2,025",0,,1,Lime,1,Lime
+Honolulu,HI,"Honolulu, HI","2,017",99,Hawaii Bikibike,0,,0,
+Santa Cruz,CA,"Santa Cruz, CA","2,018",0,,1,Jump,0,
+Gainesville,FL,"Gainesville, FL","2,024",0,,0,,2,"Spin, Veo"
+Denver,CO,"Denver, CO","2,025",0,,3,"Jump (acquired by Lime 05/2020), Lime, Bird",2,"Lime, Bird"
+Portland,OR,"Portland, OR","2,019",145,BikeTown Portland,0,,6,"Bird, Bolt, Lime, Razor, Shared, Spin"
+Reno Sparks Indian Colony,NV,"Reno Sparks Indian Colony, NV","2,018",0,,1,Lime,0,
+Alpharetta,GA,"Alpharetta, GA","2,026",1,Parkway at Avalon,0,,0,
+Miami,FL,"Miami, FL","2,023",160,Citi Bike Miami,0,,0,
+Bloomington,IN,"Bloomington, IN","2,023",0,,1,Lime,3,"Bird, Lime, Veo"
+Chelsea,MA,"Chelsea, MA","2,019",0,,1,LimeBike,0,
+Phoenix,AZ,"Phoenix, AZ","2,016",96,Grid,0,,0,
+Greensboro,NC,"Greensboro, NC","2,024",0,,0,,1,Bird
+Fremont,CA,"Fremont, CA","2,021",0,,1,Eastbay (HOPR),1,HOPR
+Rochester,MN,"Rochester, MN","2,022",0,,1,Lime,1,Lime
+Richmond,VA,"Richmond, VA","2,025",0,,0,,3,"Bird, Lime, Spin"
+St. Clair Shores,MI,"St. Clair Shores, MI","2,023",0,,0,,1,Bird
+Peoria,IL,"Peoria, IL","2,019",6,Peoria,0,,0,
+Arlington County,VA,"Arlington County, VA","2,025",0,,2,"Bird, Lime",2,"Bird, Lime"
+Columbus,IN,"Columbus, IN","2,017",8,columBike,0,,0,
+Bismarck,ND,"Bismarck, ND","2,023",4,BisParks,0,,0,
+Aspen,CO,"Aspen, CO","2,016",43,WE-cycle,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,016",33,GreenBikes,0,,0,
+Buffalo,NY,"Buffalo, NY","2,026",142,Reddy Bikes,0,,0,
+College Station,TX,"College Station, TX","2,019",0,,1,Veoride,0,
+State College,PA,"State College, PA","2,026",0,,0,,0,
+Farmington,UT,"Farmington, UT","2,025",0,,0,,1,Lime
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,025",0,,1,Skootel,2,"KICK, Skootel"
+San Diego,CA,"San Diego, CA","2,021",0,,1,Bird (e-bike),6,"Lime, LINK, Lyft, Veo, Wheels, Bird"
+Berkeley,CA,"Berkeley, CA","2,026",0,,1,Veo,2,"Veo, Lime"
+Kinston,NC,"Kinston, NC","2,023",0,,0,,0,
+Key West,FL,"Key West, FL","2,015",1,Instabike,0,,0,
+Port Angeles,WA,"Port Angeles, WA","2,023",0,,0,,0,
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,018",3,River Riders,0,,0,
+Marshfield,WI,"Marshfield, WI","2,024",4,Marshfield Community Bikeshare,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,023",0,,0,,2,"Bird, Lime"
+Clearfield,UT,"Clearfield, UT","2,023",0,,0,,1,Lime
+Gaithersburg,MD,"Gaithersburg, MD","2,024",0,,0,,1,Bird
+Pittsburgh,PA,"Pittsburgh, PA","2,022",77,Healthy Ride (became POGOH in 2022),0,,0,
+West Reading,PA,"West Reading, PA","2,026",4,WYOways,0,,0,
+Boise,ID,"Boise, ID","2,017",83,Boise Green Bike,0,,0,
+Memphis,TN,"Memphis, TN","2,026",34,Explore,0,,2,"Bird, GCOO"
+Sandy,UT,"Sandy, UT","2,022",0,,0,,1,Lime
+Plano,TX,"Plano, TX","2,020",0,,0,,1,Razor
+Stillwater,OK,"Stillwater, OK","2,023",0,,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,024",0,,1,Lime,1,Lime
+Pittsburgh,PA,"Pittsburgh, PA","2,016",50,Healthy Ride (became POGOH in 2022),0,,0,
+Carmel,IN,"Carmel, IN","2,015",10,Carmel Bike Share,0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,021",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Midland,MI,"Midland, MI","2,021",0,,0,,1,Bird
+Chapel Hill,NC,"Chapel Hill, NC","2,023",0,,0,,0,
+Redding,CA,"Redding, CA","2,024",22,Redding Bikeshare,0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,023",106,Bublr Bikes,0,,2,"Lime, Spin"
+Morristown,NJ,"Morristown, NJ","2,019",3,Morris Moves,0,,0,
+Austin,TX,"Austin, TX","2,018",68,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),5,"Bird, Jump, Lime, Spin, Lyft"
+Philadelphia,PA,"Philadelphia, PA","2,021",151,Inde'go,0,,0,
+Louisville,KY,"Louisville, KY","2,024",0,,0,,2,"Bird, Lime"
+Winthrop,MA,"Winthrop, MA","2,019",0,,1,LimeBike,0,
+Duluth,MN,"Duluth, MN","2,023",0,,0,,2,"Bird, Leaf"
+Lexington,KY,"Lexington, KY","2,018",0,,1,Spin,0,
+Detroit,MI,"Detroit, MI","2,017",43,Mo Go,0,,0,
+Bloomington,IL,"Bloomington, IL","2,019",12,Normal (Bikeshare 309),0,,0,
+Ypsilanti,MI,"Ypsilanti, MI","2,025",0,,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,024",48,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Lincoln,NE,"Lincoln, NE","2,019",20,BikeLNK,0,,0,
+Madison,WI,"Madison, WI","2,020",46,Madison B-cycle,0,,0,
+Montgomery County,MD,"Montgomery County, MD","2,021",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Noblesville,IN,"Noblesville, IN","2,021",2,Noblesville Bikeshare,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,019",0,,1,Lime,3,"Bird, Lime, Lyft"
+Waltham,MA,"Waltham, MA","2,018",0,,1,LimeBike,0,
+Syracuse,NY,"Syracuse, NY","2,023",0,,1,Veo,1,Veo
+Omaha,NE,"Omaha, NE","2,019",69,Heartland B-cycle,0,,1,Spin
+Dayton,OH,"Dayton, OH","2,024",0,,0,,0,
+Kansas City,MO,"Kansas City, MO","2,023",0,,1,RideKc (now Bike Share KC),0,
+Arcata,CA,"Arcata, CA","2,019",3,Humboldt Bike Share,0,,0,
+San Ramon,CA,"San Ramon, CA","2,019",17,BriteBikes,0,,0,
+Detroit,MI,"Detroit, MI","2,022",75,Mo Go,0,,3,"Bird, Lime, LINK"
+Coffeyville,KS,"Coffeyville, KS","2,021",2,Coffeyville bikeshare,0,,0,
+Bakersfield,CA,"Bakersfield, CA","2,021",0,,1,Spin (e-bike),2,"Bird, Spin"
+Columbus,OH,"Columbus, OH","2,026",0,,1,Veo,2,"Spin, Veo"
+Hastings,MN,"Hastings, MN","2,016",1,Zagster Hastings,0,,0,
+Mobile,AL,"Mobile, AL","2,021",0,,0,,1,Gotcha
+Eugene,OR,"Eugene, OR","2,023",70,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Charlottesville,VA,"Charlottesville, VA","2,026",0,,1,Veoride,1,Veoride
+Tuscaloosa,AL,"Tuscaloosa, AL","2,025",0,,0,,0,
+Grand Rapids,MN,"Grand Rapids, MN","2,022",0,,0,,0,
+Tampa,FL,"Tampa, FL","2,025",0,,1,Lime,1,Spin
+Norfolk,VA,"Norfolk, VA","2,018",0,,1,Pace,0,
+Long Beach,CA,"Long Beach, CA","2,016",59,"Long Beach, CA Bikeshare",0,,0,
+Rochester,NY,"Rochester, NY","2,021",0,,1,HOPR,1,HOPR
+Lancaster,PA,"Lancaster, PA","2,024",19,Bike It Lancaster,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,019",29,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Orlando,FL,"Orlando, FL","2,017",37,Juice,0,,0,
+Corvallis,OR,"Corvallis, OR","2,018",10,Corvallis,0,,0,
+Aurora,CO,"Aurora, CO","2,017",0,,3,"LimeBike, Ofo, Spin",0,
+New York,NY,"New York, NY","2,015",507,Citi Bike,0,,0,
+Coachella,CA,"Coachella, CA","2,021",0,,0,,1,Bird
+Little Rock,AR,"Little Rock, AR","2,021",0,,0,,2,"Bird, Lime"
+Fort Collins,CO,"Fort Collins, CO","2,019",0,,0,,1,Bird
+Oakland,CA,"Oakland, CA","2,020",490,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,3,"LINK, Spin, Veo"
+Boulder,CO,"Boulder, CO","2,025",61,Boulder B-cycle,0,,1,Lime
+Cedar Rapids,IA,"Cedar Rapids, IA","2,024",0,,1,Veoride,1,Veoride
+Evans,GA,"Evans, GA","2,015",1,Columbia County B-cycle,0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,024",0,,1,Spin (e-bike),1,Spin
+Greenville,SC,"Greenville, SC","2,016",9,Greenville B-cycle,0,,0,
+Santa Cruz,CA,"Santa Cruz, CA","2,026",70,Santa Cruz B-cycle,0,,0,
+Bloomington,IN,"Bloomington, IN","2,018",0,,3,"Pace, Bird, Lime",2,"Bird, Lime"
+Huntsville,AL,"Huntsville, AL","2,026",12,Huntsville Blue Bikes,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,015",7,Spokies,0,,0,
+Norfolk,VA,"Norfolk, VA","2,021",0,,1,Lime,1,Lime
+Manchester,NH,"Manchester, NH","2,017",7,Manchester,0,,0,
+Culver City,CA,"Culver City, CA","2,021",0,,0,,2,"Wheels (acquired by Helbiz 11/2022), Bird"
+St George,UT,"St George, UT","2,026",0,,0,,1,Spin
+Long Beach,CA,"Long Beach, CA","2,021",86,"Long Beach, CA Bikeshare",0,,4,"Bird, Lime, Razor, Veo"
+Huntingburg,IN,"Huntingburg, IN","2,015",1,Zagster Huntingburg,0,,0,
+Charlottesville,VA,"Charlottesville, VA","2,025",0,,1,Veoride,1,Veoride
+Moscow,ID,"Moscow, ID","2,025",0,,0,,1,Spin
+Mobile,AL,"Mobile, AL","2,026",0,,0,,1,Lime
+Columbia,MO,"Columbia, MO","2,023",0,,0,,1,Bird
+San Antonio,TX,"San Antonio, TX","2,026",18,San Antonio B-cycle,0,,2,"Bird, Veo"
+Knoxville,TN,"Knoxville, TN","2,020",0,,0,,2,"LINK, Veoride"
+Columbus,OH,"Columbus, OH","2,016",46,COGO,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,023",0,,2,"Spin, Lime",2,"Spin, Lime"
+Roswell,NM,"Roswell, NM","2,023",0,,0,,1,Bird
+Baton Rouge,LA,"Baton Rouge, LA","2,022",0,,0,,0,
+Superior,WI,"Superior, WI","2,018",4,Superior,0,,0,
+Aventura,FL,"Aventura, FL","2,018",6,Aventura,0,,0,
+Boston,MA,"Boston, MA","2,024",485,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Stillwater,OK,"Stillwater, OK","2,022",0,,0,,0,
+Washington,DC,"Washington, DC","2,018",559,Capital Bikeshare,1,Jump (acquired by Lime 05/2020),5,"Bird, Lime, Lyft, Skip (acquired by Helbiz 12/2020), Spin"
+Dallas,TX,"Dallas, TX","2,020",0,,0,,0,
+Richmond,CA,"Richmond, CA","2,024",0,,1,Today,0,
+West Lafayette,IN,"West Lafayette, IN","2,024",0,,0,,0,
+Orlando,FL,"Orlando, FL","2,022",0,,1,Lime,3,"Bird, Lime, Wheels (acquired by Helbiz 11/2022)"
+Fort Pierce/Port St Lucie,FL,"Fort Pierce/Port St Lucie, FL","2,020",0,,0,,1,Spin
+Silver Spring,MD,"Silver Spring, MD","2,019",0,,1,Lime,3,"Bird, Lime, Lyft"
+San Jose,CA,"San Jose, CA","2,026",0,,0,,1,Lime
+Spartanburg,SC,"Spartanburg, SC","2,015",5,Spartanburg B-cycle,0,,0,
+Kent,OH,"Kent, OH","2,026",0,,1,Spin,1,Spin
+Oakland,CA,"Oakland, CA","2,025",584,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Veo, Lime"
+Truckee,CA,"Truckee, CA","2,026",20,Truckee B-cycle,0,,0,
+Valentine,NE,"Valentine, NE","2,022",1,Valentine Bcycle,0,,0,
+Fort Smith,AR,"Fort Smith, AR","2,024",7,Ride for Smilies,0,,0,
+Aurora,CO,"Aurora, CO","2,018",0,,0,,0,
+College Station,TX,"College Station, TX","2,024",0,,1,Veoride,1,Veo
+Atlanta,GA,"Atlanta, GA","2,025",0,,1,Lime,2,"Lime, Bird"
+Fort Worth,TX,"Fort Worth, TX","2,026",0,,1,Trinity Metro Bikes,0,
+Wichita,KS,"Wichita, KS","2,017",20,Wichita,0,,0,
+Overland Park,KS,"Overland Park, KS","2,023",0,,0,,0,
+Cleveland,OH,"Cleveland, OH","2,023",0,,2,"Lime, Bird",2,"Bird, Lime"
+Longmont,CO,"Longmont, CO","2,018",10,Longmont,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,018",0,,2,"LimeBike, Spin",2,"Bird, Lime"
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,023",0,,0,,1,Lime
+Minneapolis,MN,"Minneapolis, MN","2,018",171,Nice Ride Minnesota (became partially dockless in 2018),0,,0,
+El Paso,TX,"El Paso, TX","2,021",17,El Paso B-cycle,0,,0,
+Abilene,TX,"Abilene, TX","2,018",0,,0,,1,Bird
+Durham,NC,"Durham, NC","2,023",0,,0,,2,"Bird, Spin"
+Conyers,GA,"Conyers, GA","2,026",3,2Wheel Fitness,0,,0,
+Medford,OR,"Medford, OR","2,022",0,,0,,1,Bird
+Bronx,NY,"Bronx, NY","2,024",0,,0,,3,"Veo, Bird, Lime"
+Lehi,UT,"Lehi, UT","2,021",0,,0,,1,Lime
+Charleston,SC,"Charleston, SC","2,023",0,,1,Lime,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,020",0,,0,,1,Lime
+Tallahassee,FL,"Tallahassee, FL","2,022",0,,0,,1,Spin
+Redmond,WA,"Redmond, WA","2,021",0,,1,Lime,1,Lime
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,023",20,Broward B-cycle,0,,0,
+Lawrence,IN,"Lawrence, IN","2,022",2,Tour Lawrence,0,,0,
+Derby,KS,"Derby, KS","2,021",0,,0,,1,Bird
+Fairfax,VA,"Fairfax, VA","2,025",0,,0,,2,"Bird, Lime"
+Grand Rapids,MI,"Grand Rapids, MI","2,023",0,,1,Lime,1,Lime
+New Haven,CT,"New Haven, CT","2,026",43,Ride New Haven,0,,1,Veo
+Rock Hill,SC,"Rock Hill, SC","2,021",5,Comporium,0,,0,
+Guaynabo,PR,"Guaynabo, PR","2,022",0,,0,,1,Skootel
+Burlington,VT,"Burlington, VT","2,018",16,Greenride,0,,0,
+St Petersburg,FL,"St Petersburg, FL","2,026",0,,1,Lime,2,"Lime, Spin"
+Albert Lea,MN,"Albert Lea, MN","2,021",0,,0,,1,Bird
+Bartlesville,OK,"Bartlesville, OK","2,024",0,,0,,0,
+Old Town,ME,"Old Town, ME","2,023",0,,0,,1,Bird
+Salisbury,MD,"Salisbury, MD","2,019",0,,0,,0,
+Seattle,WA,"Seattle, WA","2,022",0,,2,"Jump (acquired by Lime 05/2020), Veo",2,"Lime, LINK"
+Chicago,IL,"Chicago, IL","2,025","1,867",Divvy,0,,3,"Divvy, Spin, Lime"
+Honolulu,HI,"Honolulu, HI","2,021",129,Hawaii Bikibike,0,,0,
+St. Paul,MN,"St. Paul, MN","2,026",0,,2,"Lime, Spin",2,"Lime, Spin"
+Seattle,WA,"Seattle, WA","2,020",0,,1,Jump (acquired by Lime 05/2020),3,"Lime, LINK, Wheels (acquired by Helbiz 11/2022)"
+New Brunswick,NJ,"New Brunswick, NJ","2,026",0,,0,,0,
+Jackson,WY,"Jackson, WY","2,021",18,START,0,,0,
+Miami Lakes,FL,"Miami Lakes, FL","2,021",0,,0,,2,"Helbiz, Wheels (acquired by Helbiz 11/2022)"
+East Lansing,MI,"East Lansing, MI","2,021",0,,0,,0,
+Charlotte,NC,"Charlotte, NC","2,018",29,Charlotte B-cycle (became JoyRides Sep-2020),2,"LimeBike, Spin",3,"Bird, Lime, Spin"
+Stillwater,OK,"Stillwater, OK","2,021",0,,0,,0,
+Newark,NJ,"Newark, NJ","2,025",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Tacoma,WA,"Tacoma, WA","2,019",0,,0,,1,Lime
+Arlington County,VA,"Arlington County, VA","2,019",0,,1,Lime,7,"Bird, Bolt, Jump (acquired by Lime 05/2020), Lime, Lyft, Skip, Spin"
+Durham,NC,"Durham, NC","2,018",0,,1,Spin,1,Lime
+Des Moines,IA,"Des Moines, IA","2,026",31,Des Moines B-cycle,0,,0,
+Hartford,CT,"Hartford, CT","2,025",0,,0,,1,Veo
+Bay City,MI,"Bay City, MI","2,024",0,,0,,1,Bird
+Pittsburgh,PA,"Pittsburgh, PA","2,026",60,Healthy Ride (became POGOH in 2022),0,,0,
+Canyon,TX,"Canyon, TX","2,023",0,,0,,0,
+Valparaiso,IN,"Valparaiso, IN","2,026",11,Valpo Bike Share,0,,0,
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,017",0,,1,LimeBike,0,
+Dayton,OH,"Dayton, OH","2,017",27,Link Dayton B-cycle,0,,0,
+Arlington,MA,"Arlington, MA","2,018",0,,1,LimeBike,0,
+College Park,MD,"College Park, MD","2,020",0,,0,,1,Veoride
+Santa Monica,CA,"Santa Monica, CA","2,024",0,,1,Veo,1,Veo
+Ann Arbor,MI,"Ann Arbor, MI","2,026",0,,1,Spin,1,Spin
+New Brunswick,NJ,"New Brunswick, NJ","2,021",0,,0,,0,
+Omaha,NE,"Omaha, NE","2,024",87,Heartland B-cycle,0,,1,Lime
+Madison,WI,"Madison, WI","2,016",40,Madison B-cycle,0,,0,
+Lincoln,NE,"Lincoln, NE","2,026",21,BikeLNK,0,,2,"Lime, Bird"
+Dallas,TX,"Dallas, TX","2,018",0,,0,,3,"Bird, Lime, Razor"
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,020",21,Broward B-cycle,0,,0,
+Toledo,OH,"Toledo, OH","2,022",0,,1,Veo,1,Veo
+Aurora,IL,"Aurora, IL","2,018",3,Aurora,0,,0,
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,023",3,River Riders,0,,0,
+Tallahassee,FL,"Tallahassee, FL","2,017",0,,1,Pace,0,
+Pella,IA,"Pella, IA","2,018",0,,1,Veoride,0,
+Ypsilanti,MI,"Ypsilanti, MI","2,023",0,,0,,0,
+Columbia,MO,"Columbia, MO","2,018",0,,0,,1,Bird
+Cincinnati,OH,"Cincinnati, OH","2,021",57,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Lubbock,TX,"Lubbock, TX","2,022",0,,0,,1,Lime
+Topeka,KS,"Topeka, KS","2,016",142,Topeka Metro Bikes,0,,0,
+Richmond,VA,"Richmond, VA","2,018",17,RVA Bike Share,0,,0,
+Lansing,MI,"Lansing, MI","2,021",0,,0,,1,Lime
+Arlington County,VA,"Arlington County, VA","2,022",0,,3,"Bird, Lime, Veo",5,"Bird, Lime, Spin, LINK, Veo"
+Hershey,PA,"Hershey, PA","2,025",0,,0,,0,
+West Valley City,UT,"West Valley City, UT","2,024",0,,0,,1,Lime
+Springfield,MO,"Springfield, MO","2,025",0,,0,,2,"Bird, Eway"
+Chattanooga,TN,"Chattanooga, TN","2,018",36,Bike Chattanooga,0,,0,
+Mayaguez,PR,"Mayaguez, PR","2,022",0,,0,,1,Skootel
+Kirksville,MO,"Kirksville, MO","2,021",0,,0,,1,Bird
+Westwood,CA,"Westwood, CA","2,024",0,,0,,0,
+Cumberland,GA,"Cumberland, GA","2,026",9,Cumberland Bike Share,0,,0,
+Revere,MA,"Revere, MA","2,019",0,,1,LimeBike,0,
+Athens,OH,"Athens, OH","2,021",0,,0,,0,
+Ponce,PR,"Ponce, PR","2,023",0,,0,,1,Skootel
+College Park,MD,"College Park, MD","2,025",0,,0,,1,Veoride
+El Paso,TX,"El Paso, TX","2,023",18,El Paso B-cycle,0,,0,
+Providence,RI,"Providence, RI","2,019",0,,0,,0,
+Isla Vista,CA,"Isla Vista, CA","2,023",0,,0,,2,"Lime, Bird"
+Winston-Salem,NC,"Winston-Salem, NC","2,023",0,,0,,1,Spin
+Portsmouth,NH,"Portsmouth, NH","2,019",10,Portsmouth,0,,0,
+Detroit,MI,"Detroit, MI","2,020",75,Mo Go,0,,4,"Bird, Boaz Bikes, Lime, Spin"
+Gaithersburg,MD,"Gaithersburg, MD","2,021",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Battle Creek,MI,"Battle Creek, MI","2,019",3,Battle Creek B-cycle,0,,0,
+Garland,TX,"Garland, TX","2,017",0,,1,Vbikes,0,
+Two Harbors,MN,"Two Harbors, MN","2,021",0,,0,,1,Bird
+Chattanooga,TN,"Chattanooga, TN","2,023",42,Bike Chattanooga,0,,1,Bike Chattanooga
+Hailey,ID,"Hailey, ID","2,016",49,MR Bike Share,0,,0,
+Boston,MA,"Boston, MA","2,015",140,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Boulder,CO,"Boulder, CO","2,021",51,Boulder B-cycle,0,,1,Lime
+New York,NY,"New York, NY","2,026","2,508",Citi Bike,0,,0,
+Birmingham,AL,"Birmingham, AL","2,024",0,,1,Veo,1,Veo
+Oxford,OH,"Oxford, OH","2,020",0,,0,,1,Lime
+Las Vegas,NV,"Las Vegas, NV","2,016",21,RTC Bikeshare,0,,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,016",14,arborbike,0,,0,
+Oakland,CA,"Oakland, CA","2,016",62,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Eugene,OR,"Eugene, OR","2,019",39,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Cincinnati,OH,"Cincinnati, OH","2,020",57,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Boyds,MD,"Boyds, MD","2,018",2,Montgomery Parks,0,,0,
+Aspen,CO,"Aspen, CO","2,023",58,WE-cycle,0,,0,
+Nashville,TN,"Nashville, TN","2,024",33,Nashville B-cycle,3,"Lime, Spin, Bird",2,"Bird, Lime"
+Decatur,AL,"Decatur, AL","2,026",3,Blue Bikes Decatur,0,,0,
+Southfield,MI,"Southfield, MI","2,025",9,Southfield City Centre Bikeshare,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,017",122,Inde'go,0,,0,
+Albany,CA,"Albany, CA","2,025",0,,0,,1,Veo
+Long Beach,CA,"Long Beach, CA","2,025",111,"Long Beach, CA Bikeshare",0,,2,"Bird, Lime"
+Tampa,FL,"Tampa, FL","2,020",110,Coast Bike Share,0,,4,"Bird, Jump (acquired by Lime 05/2020), Lime, Spin"
+Culver City,CA,"Culver City, CA","2,025",0,,1,Bird,1,Bird
+Salina,KS,"Salina, KS","2,023",21,KANcycle,0,,0,
+Carthage,MO,"Carthage, MO","2,021",0,,0,,1,Lime
+Bismarck,ND,"Bismarck, ND","2,022",4,BisParks,0,,0,
+Reno,NV,"Reno, NV","2,022",0,,0,,0,
+Corvallis,OR,"Corvallis, OR","2,017",8,Corvallis,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,016",117,Inde'go,0,,0,
+Memphis,TN,"Memphis, TN","2,025",34,Explore,0,,2,"Bird, GCOO"
+Nashville,TN,"Nashville, TN","2,017",36,Nashville B-cycle,0,,0,
+Abilene,TX,"Abilene, TX","2,025",0,,0,,1,Bird
+Arlington,TX,"Arlington, TX","2,022",0,,0,,0,
+Sarasota,FL,"Sarasota, FL","2,026",0,,1,Veo,1,Veo
+Hershey,PA,"Hershey, PA","2,018",0,,0,,0,
+College Station,TX,"College Station, TX","2,018",0,,1,Veoride,0,
+Lubbock,TX,"Lubbock, TX","2,021",0,,0,,1,Lime
+Plano,TX,"Plano, TX","2,022",0,,0,,1,Bird
+Farmington,UT,"Farmington, UT","2,026",0,,0,,1,Lime
+Alexandria,VA,"Alexandria, VA","2,025",0,,1,Lime,2,"Lime, GCOO"
+Burlington,VT,"Burlington, VT","2,022",0,,0,,0,
+Neenah,WI,"Neenah, WI","2,023",0,,0,,0,
+Tampa,FL,"Tampa, FL","2,017",74,Coast Bike Share,0,,0,
+Marshfield,WI,"Marshfield, WI","2,023",4,Marshfield Community Bikeshare,0,,0,
+Marshfield,WI,"Marshfield, WI","2,026",4,Marshfield Community Bikeshare,0,,0,
+Columbus,OH,"Columbus, OH","2,023",91,COGO,0,,3,"Bird, Lime, Spin"
+Washington,DC,"Washington, DC","2,022",684,Capital Bikeshare,1,Jump (acquired by Lime 05/2020),3,"Lime, Lyft, Spin"
+San Ramon,CA,"San Ramon, CA","2,015",17,BriteBikes,0,,0,
+New York,NY,"New York, NY","2,021","1,566",Citi Bike,0,,0,
+Medford,OR,"Medford, OR","2,016",6,Zagster Jackson County,0,,0,
+Wichita,KS,"Wichita, KS","2,022",47,Bikeshare ICT,0,,1,Veoride
+Winston-Salem,NC,"Winston-Salem, NC","2,024",0,,0,,1,Lime
+Grand Rapids,MI,"Grand Rapids, MI","2,024",0,,1,Lime,1,Lime
+Salisbury,MD,"Salisbury, MD","2,021",0,,0,,1,Bird
+Portland,ME,"Portland, ME","2,023",40,Portland Bikeshare,0,,0,
+Denton,TX,"Denton, TX","2,019",0,,1,Veoride,0,
+St Petersburg,FL,"St Petersburg, FL","2,021",0,,0,,1,Veo
+Omaha,NE,"Omaha, NE","2,025",81,Heartland B-cycle,0,,1,Lime
+Tucson,AZ,"Tucson, AZ","2,025",40,tugo,0,,1,Lime
+Fort Worth,TX,"Fort Worth, TX","2,022",62,Fort Worth B-cycle,0,,0,
+Dallas,TX,"Dallas, TX","2,026",0,,0,,2,"Lime, Bird"
+San Diego,CA,"San Diego, CA","2,026",0,,0,,0,
+Ashland,OR,"Ashland, OR","2,015",6,Zagster Jackson County,0,,0,
+Minneapolis,MN,"Minneapolis, MN","2,022",0,,1,Lime,3,"Lyft, Lime, Spin"
+Pittsburgh,PA,"Pittsburgh, PA","2,025",60,Healthy Ride (became POGOH in 2022),0,,0,
+Oakland,CA,"Oakland, CA","2,021",505,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"LINK, Veo"
+Buffalo,NY,"Buffalo, NY","2,017",54,Reddy Bikes,0,,0,
+Lakeland,FL,"Lakeland, FL","2,016",7,Swan City Cycle,0,,0,
+Town Center,GA,"Town Center, GA","2,018",6,Zagster,0,,0,
+Lexington,KY,"Lexington, KY","2,025",0,,1,Spin,1,Spin
+Honolulu,HI,"Honolulu, HI","2,025",133,Hawaii Bikibike,0,,0,
+Chestertown,MD,"Chestertown, MD","2,026",2,Chestertown bikeshare,0,,0,
+Jacksonville,FL,"Jacksonville, FL","2,021",0,,0,,3,"Helbiz, LINK, Spin"
+Roswell,NM,"Roswell, NM","2,024",0,,0,,1,Bird
+Jackson,WY,"Jackson, WY","2,020",18,START,0,,0,
+Park City,UT,"Park City, UT","2,025",25,Summit Bike Share,0,,0,
+Cumberland,GA,"Cumberland, GA","2,018",5,Smyrna Bike Share,0,,0,
+Albuquerque,NM,"Albuquerque, NM","2,015",15,Bici (became PACE dockless in 2018),0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,022",49,GreenBikes,0,,2,"Lime, Spin"
+Bothell,WA,"Bothell, WA","2,025",0,,1,Lime,1,Lime
+Woodinville,WA,"Woodinville, WA","2,026",0,,1,Lime,1,Lime
+Gainesville,FL,"Gainesville, FL","2,021",0,,0,,3,"Bird, Spin, Veo"
+Spartanburg,SC,"Spartanburg, SC","2,020",6,Spartanburg B-cycle,0,,0,
+Savannah,GA,"Savannah, GA","2,017",2,CAT B-cycle,0,,0,
+Dublin,OH,"Dublin, OH","2,026",0,,1,Veo,1,Veo
+Tualatin,OR,"Tualatin, OR","2,022",0,,0,,1,Lime
+St Petersburg,FL,"St Petersburg, FL","2,022",0,,0,,1,Veo
+Dallas,TX,"Dallas, TX","2,019",0,,0,,4,"Bird, Lime, Razor, Wheels"
+Providence,RI,"Providence, RI","2,025",0,,3,"Spin (e-bike), Spin, Veo",2,"Spin, Veo"
+Guaynabo,PR,"Guaynabo, PR","2,026",0,,0,,1,Skootel
+Virginia Beach,VA,"Virginia Beach, VA","2,019",0,,0,,0,
+Austin,MN,"Austin, MN","2,023",0,,0,,0,
+Alexandria,VA,"Alexandria, VA","2,024",0,,1,Lime,2,"Bird, Lime"
+Ogden,UT,"Ogden, UT","2,021",0,,0,,1,Lime
+Albany,NY,"Albany, NY","2,019",76,CDPHP,0,,0,
+College Park,MD,"College Park, MD","2,024",0,,0,,1,Veoride
+Bloomington,MN,"Bloomington, MN","2,023",0,,0,,0,
+Clearfield,UT,"Clearfield, UT","2,025",0,,0,,1,Lime
+Tulsa,OK,"Tulsa, OK","2,019",39,"Townies, This Machine Tulsa",0,,1,Lime
+Norman,OK,"Norman, OK","2,020",0,,1,Veo,1,Veo
+Honolulu,HI,"Honolulu, HI","2,018",136,Hawaii Bikibike,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,026",0,,1,Lime,1,Lime
+Concord,MA,"Concord, MA","2,025",4,Minuteman Bikeshare,0,,0,
+Laramie,WY,"Laramie, WY","2,024",0,,0,,1,Bird
+Flint,MI,"Flint, MI","2,021",0,,1,Helbiz,1,Helbiz
+Miami,FL,"Miami, FL","2,024",154,Citi Bike Miami,0,,0,
+Meadville,PA,"Meadville, PA","2,026",13,Meadville/Lake Wilhelm Bikeshare,0,,0,
+Riverside,CA,"Riverside, CA","2,019",0,,1,Bikeriverside,0,
+Des Moines,IA,"Des Moines, IA","2,022",27,Des Moines B-cycle,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,017",0,,2,"LimeBike, Ofo",0,
+Albuquerque,NM,"Albuquerque, NM","2,024",0,,0,,1,Lime
+Atlanta,GA,"Atlanta, GA","2,022",114,Relay Bike Share,1,Lime,1,Lime
+Valparaiso,IN,"Valparaiso, IN","2,019",11,Valpo Bike Share,0,,0,
+Greenville,SC,"Greenville, SC","2,017",10,Greenville B-cycle,0,,0,
+Winston-Salem,NC,"Winston-Salem, NC","2,019",12,Winston-Salem,0,,3,"Spin, Veoride, Zagster"
+Cumberland,GA,"Cumberland, GA","2,023",9,Cumberland Bike Share,0,,0,
+Mayaguez,PR,"Mayaguez, PR","2,026",0,,0,,1,Skootel
+St. Louis,MO,"St. Louis, MO","2,021",0,,0,,3,"Bird, Lime, Spin"
+Baltimore,MD,"Baltimore, MD","2,019",0,,0,,4,"Bolt, Jump (acquired by Lime 05/2020), Lime, Spin"
+Charlottesville,VA,"Charlottesville, VA","2,018",0,,0,,1,Lime
+Toledo,OH,"Toledo, OH","2,018",17,ToleGo,0,,1,Lime
+Ann Arbor,MI,"Ann Arbor, MI","2,019",0,,0,,1,Spin
+Boston,MA,"Boston, MA","2,020",336,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Des Moines,IA,"Des Moines, IA","2,017",21,Des Moines B-cycle,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,016",22,Broward B-cycle,0,,0,
+St. Clair Shores,MI,"St. Clair Shores, MI","2,020",0,,0,,0,
+Long Beach,NY,"Long Beach, NY","2,015",10,"Sobi Long Beach, NY",0,,0,
+Kansas City,MO,"Kansas City, MO","2,017",42,Kansas City B-cycle,0,,0,
+Durham,NC,"Durham, NC","2,024",0,,0,,2,"Spin, Lime"
+Albany,NY,"Albany, NY","2,024",34,CDPHP,0,,0,
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,025",0,,1,Veoride,0,
+Marshfield,WI,"Marshfield, WI","2,021",4,Marshfield Community Bikeshare,0,,0,
+Cincinnati,OH,"Cincinnati, OH","2,019",57,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Bronx,NY,"Bronx, NY","2,023",0,,0,,3,"Veo, Bird, Lime"
+Hoboken,NJ,"Hoboken, NJ","2,019",67,Hudson Bike Share (now part of CitiBike),0,,0,
+St. Louis,MO,"St. Louis, MO","2,024",0,,0,,2,"Bird, Lime"
+Norfolk,VA,"Norfolk, VA","2,024",0,,1,Lime,1,Lime
+Greenville,SC,"Greenville, SC","2,025",13,Greenville B-cycle,0,,0,
+Carthage,MO,"Carthage, MO","2,024",0,,0,,1,Lime
+Eastpointe,MI,"Eastpointe, MI","2,022",0,,0,,1,Bird
+Alpharetta,GA,"Alpharetta, GA","2,019",1,Parkway at Avalon,0,,0,
+Corvallis,OR,"Corvallis, OR","2,024",0,,0,,0,
+Houston,TX,"Houston, TX","2,018",88,Houston B-cycle,0,,0,
+Cleveland,OH,"Cleveland, OH","2,020",0,,0,,3,"Bird, Lime, Spin"
+Wauwatosa,WI,"Wauwatosa, WI","2,026",0,,0,,1,Lime
+St. Paul,MN,"St. Paul, MN","2,023",0,,2,"Lime, Spin",2,"Lime, Spin"
+Corpus Christi,TX,"Corpus Christi, TX","2,026",0,,0,,1,Lime
+North Bethesda,MD,"North Bethesda, MD","2,024",0,,1,Lime,3,"Bird, Lime, Spin"
+Columbia,MD,"Columbia, MD","2,017",7,Howard County Bikeshare,0,,0,
+Hartford,CT,"Hartford, CT","2,026",0,,0,,1,Veo
+Boston,MA,"Boston, MA","2,019",288,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Los Angeles,CA,"Los Angeles, CA","2,018",127,Metro Bike Share Los Angeles,2,"Jump, LimeBike",3,"Jump, Lime, Razor"
+Louisville,KY,"Louisville, KY","2,025",0,,0,,2,"Bird, Lime"
+San Antonio,TX,"San Antonio, TX","2,017",61,San Antonio B-cycle,0,,0,
+Boise,ID,"Boise, ID","2,024",0,,1,Lime,1,Lime
+La Parguera,PR,"La Parguera, PR","2,023",0,,0,,1,Skootel
+Huntsville,AL,"Huntsville, AL","2,018",11,"Huntsville (became PACE, hybrid dockless, in 2018)",0,,0,
+El Paso,TX,"El Paso, TX","2,017",16,El Paso B-cycle,0,,0,
+Beverly Hills,CA,"Beverly Hills, CA","2,017",11,Beverly Hills Bikeshare,0,,0,
+Lubbock,TX,"Lubbock, TX","2,023",0,,0,,1,Lime
+Baltimore,MD,"Baltimore, MD","2,024",0,,2,"Lime, Spin",2,"Spin, Lime"
+Chattanooga,TN,"Chattanooga, TN","2,019",36,Bike Chattanooga,0,,0,
+Nashville,TN,"Nashville, TN","2,020",35,Nashville B-cycle,0,,2,"Bird, Lime"
+Orlando,FL,"Orlando, FL","2,025",0,,1,Lime,3,"Bird, Lime, Veo"
+Las Vegas,NV,"Las Vegas, NV","2,020",19,RTC Bikeshare,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,021",46,GreenBikes,0,,2,"Lime, Spin"
+Kent,OH,"Kent, OH","2,023",0,,1,Spin,1,Spin
+Jefferson City,MO,"Jefferson City, MO","2,023",0,,0,,1,Bird
+Harrisburg,PA,"Harrisburg, PA","2,025",10,SusqueCycle,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,018",133,Inde'go,0,,0,
+Houston,TX,"Houston, TX","2,023",57,Houston B-cycle,0,,0,
+Auburn,AL,"Auburn, AL","2,023",0,,0,,0,
+Noblesville,IN,"Noblesville, IN","2,022",2,Noblesville Bikeshare,0,,0,
+Green Bay,WI,"Green Bay, WI","2,023",0,,1,Bird,1,Bird
+Danville,VA,"Danville, VA","2,024",6,Danville Rides,0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,022",0,,1,PikeRide,1,Lime
+Aventura,FL,"Aventura, FL","2,022",6,Aventura,0,,0,
+Bradenton,FL,"Bradenton, FL","2,022",0,,0,,1,Bird
+Hershey,PA,"Hershey, PA","2,022",0,,0,,0,
+Newark,NJ,"Newark, NJ","2,026",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Oklahoma City,OK,"Oklahoma City, OK","2,023",0,,0,,1,Lime
+"Hudson Valley, NY (Croton-on-Hudson, Tarrytown, Village of Ossin",g),"Hudson Valley, NY (Croton-on-Hudson, Tarrytown, Village of Ossining)","2,026",54,Project MOVER,0,,0,
+Culver City,CA,"Culver City, CA","2,018",0,,0,,2,"Bird, Lime"
+Fargo,ND,"Fargo, ND","2,016",11,Great Rides,0,,0,
+Las Vegas,NV,"Las Vegas, NV","2,025",33,RTC Bikeshare,0,,0,
+Little Rock,AR,"Little Rock, AR","2,024",0,,0,,1,Lime
+Chattanooga,TN,"Chattanooga, TN","2,024",43,Bike Chattanooga,0,,1,Bike Chattanooga
+Beverly Hills,CA,"Beverly Hills, CA","2,016",11,Beverly Hills Bikeshare,0,,0,
+West Sacramento,CA,"West Sacramento, CA","2,021",0,,1,Lime,4,"Lime, Bird, Razor, Spin"
+San Francisco,CA,"San Francisco, CA","2,020",490,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,4,"Lime, Scoot, Spin, Bird"
+McAllen,TX,"McAllen, TX","2,018",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Raleigh,NC,"Raleigh, NC","2,023",30,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,2,"Lime, Spin"
+Scottsdale,AZ,"Scottsdale, AZ","2,026",0,,0,,2,"Bird, Lime"
+San Jose,CA,"San Jose, CA","2,018",0,,0,,3,"Bird, Lime, Spin"
+Rochester,MN,"Rochester, MN","2,025",0,,1,Lime,1,Lime
+Bloomington,IN,"Bloomington, IN","2,022",0,,2,"Bird, Lime",3,"Bird, Lime, Veo"
+Birmingham,AL,"Birmingham, AL","2,016",39,Zyp BikeShare,0,,0,
+Redmond,WA,"Redmond, WA","2,024",0,,1,Lime,1,Lime
+Charleston,SC,"Charleston, SC","2,018",31,Holy Spokes,0,,0,
+Orono,ME,"Orono, ME","2,023",0,,0,,1,Bird
+Milton,MA,"Milton, MA","2,018",0,,1,LimeBike,0,
+Ferguson,MO,"Ferguson, MO","2,018",0,,1,LimeBike,0,
+Santa Barbara,CA,"Santa Barbara, CA","2,024",86,Santa Barbara Bcycle,0,,0,
+Evans,GA,"Evans, GA","2,018",1,Columbia County B-cycle,0,,0,
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,021",0,,0,,2,"KICK, Skootel"
+Truckee,CA,"Truckee, CA","2,025",21,Truckee B-cycle,0,,0,
+Seattle,WA,"Seattle, WA","2,017",0,,3,"LimeBike, Ofo, Spin",0,
+Carmel,IN,"Carmel, IN","2,023",6,Carmel Bike Share,0,,0,
+Sacramento,CA,"Sacramento, CA","2,021",0,,1,Jump (acquired by Lime 05/2020),4,"Bird, Helbiz, Lime, Spin"
+Provo,UT,"Provo, UT","2,022",0,,0,,1,Bird
+Coral Gables,FL,"Coral Gables, FL","2,018",0,,0,,2,"Bird, Spin"
+Sonoma and Marin County,CA,"Sonoma and Marin County, CA","2,026",176,Redwood Bikeshare,0,,0,
+Portland,OR,"Portland, OR","2,023",234,BikeTown Portland,0,,2,"Lime, Spin"
+New Orleans,LA,"New Orleans, LA","2,018",93,New Orleans Bikeshare,0,,0,
+Miami,FL,"Miami, FL","2,018",153,Citi Bike Miami,0,,3,"Bird, Helbiz, Lime"
+Columbus,OH,"Columbus, OH","2,019",79,COGO,0,,4,"Bird, Jump, Lime, Spin"
+Alpharetta,GA,"Alpharetta, GA","2,022",1,Parkway at Avalon,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,026",69,GreenBikes,0,,2,"Lime, Veo"
+Carbondale,IL,"Carbondale, IL","2,024",0,,0,,0,
+Harrisburg,PA,"Harrisburg, PA","2,022",10,SusqueCycle,0,,0,
+Rapid City,SD,"Rapid City, SD","2,018",2,Rapid City B-cycle,0,,0,
+Columbia,MD,"Columbia, MD","2,021",9,Howard County Bikeshare,0,,0,
+Vernal,UT,"Vernal, UT","2,022",0,,0,,0,
+New Ulm,MN,"New Ulm, MN","2,024",0,,0,,1,Levy
+Charlotte,NC,"Charlotte, NC","2,023",30,Charlotte B-cycle (became JoyRides Sep-2020),0,,2,"Bird, Lime"
+Boulder,CO,"Boulder, CO","2,016",43,Boulder B-cycle,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,022",0,,1,Lime,2,"Lime, Spin"
+Buffalo,NY,"Buffalo, NY","2,022",110,Reddy Bikes,0,,0,
+North Miami,FL,"North Miami, FL","2,018",0,,1,LimeBike,0,
+Rockville,MD,"Rockville, MD","2,020",0,,1,Lime,1,Lime
+St. Paul,MN,"St. Paul, MN","2,018",0,,1,Lime,2,"Bird, Lime"
+Town Center,GA,"Town Center, GA","2,023",6,Tandem mobility,0,,0,
+Ashland,OR,"Ashland, OR","2,019",11,Zagster Jackson County,0,,0,
+Farmington,UT,"Farmington, UT","2,021",0,,0,,1,Lime
+Spokane,WA,"Spokane, WA","2,021",0,,1,Lime,1,Lime
+Montgomery County,MD,"Montgomery County, MD","2,026",0,,1,Lime,1,Lime
+Arlington,TX,"Arlington, TX","2,018",0,,0,,0,
+New Ulm,MN,"New Ulm, MN","2,021",0,,0,,1,Bird
+Wenatchee,WA,"Wenatchee, WA","2,023",0,,0,,0,
+Norman,OK,"Norman, OK","2,024",0,,1,Veo,1,Veo
+Gainesville,FL,"Gainesville, FL","2,025",0,,0,,2,"Spin, Veo"
+Waltham,MA,"Waltham, MA","2,019",0,,1,LimeBike,0,
+Minneapolis,MN,"Minneapolis, MN","2,025",0,,2,"Lime, Spin",2,"Lime, Spin"
+Fort Wayne,IN,"Fort Wayne, IN","2,021",0,,1,Veoride,1,Veoride
+Bloomington,IN,"Bloomington, IN","2,024",0,,0,,1,Bird
+Tallahassee,FL,"Tallahassee, FL","2,025",0,,0,,1,Spin
+McAllen,TX,"McAllen, TX","2,023",17,McAllen B-cycle (RGV B-cycle),0,,0,
+Conyers,GA,"Conyers, GA","2,023",3,2Wheel Fitness,0,,0,
+Boise,ID,"Boise, ID","2,021",0,,0,,3,"Bird, Lime, Spin"
+Wichita,KS,"Wichita, KS","2,026",47,Bikeshare ICT,0,,1,Veoride
+Pittsburgh,PA,"Pittsburgh, PA","2,018",110,Healthy Ride (became POGOH in 2022),0,,0,
+Everett,MA,"Everett, MA","2,018",0,,1,LimeBike,0,
+Blacksburg,VA,"Blacksburg, VA","2,019",12,ROAM NRV,0,,0,
+White Center,WA,"White Center, WA","2,020",0,,0,,2,"Lime, Spin"
+Harrisonburg,VA,"Harrisonburg, VA","2,019",0,,0,,0,
+Louisville,KY,"Louisville, KY","2,020",40,Lou Velo,0,,3,"Bird, Lime, Spin"
+Charlotte,NC,"Charlotte, NC","2,015",24,Charlotte B-cycle (became JoyRides Sep-2020),0,,0,
+Austin,TX,"Austin, TX","2,024",78,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),2,"Bird, Lime"
+Coachella,CA,"Coachella, CA","2,022",0,,0,,1,Bird
+Southfield,MI,"Southfield, MI","2,019",9,Southfield City Centre Bikeshare,0,,0,
+Tulsa,OK,"Tulsa, OK","2,023",24,This Machine Tulsa,0,,1,Lime
+Denver,CO,"Denver, CO","2,017",87,Denver B-cycle,0,,0,
+Plano,TX,"Plano, TX","2,021",0,,0,,1,Bird
+Amherst,MA,"Amherst, MA","2,020",54,ValleyBike,0,,0,
+Chicago,IL,"Chicago, IL","2,018",608,Divvy,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,025",280,Inde'go,0,,0,
+Queens,NY,"Queens, NY","2,026",0,,0,,3,"Veo, Bird, Lime"
+Kansas City,MO,"Kansas City, MO","2,019",41,Kansas City B-cycle,0,,3,"Bird, RideKC Scooter, Spin"
+Atlanta,GA,"Atlanta, GA","2,018",113,Relay Bike Share,0,,4,"Bird, Jump, Lime, Lyft"
+West Reading,PA,"West Reading, PA","2,022",4,WYOways,0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,020",0,,0,,1,Bird
+Fairfax,VA,"Fairfax, VA","2,022",0,,0,,2,"Bird, Lime"
+Doral,FL,"Doral, FL","2,018",0,,0,,0,
+Lansing,MI,"Lansing, MI","2,024",0,,0,,1,Lime
+Hershey,PA,"Hershey, PA","2,017",0,,0,,0,
+Wausau,WI,"Wausau, WI","2,026",2,Wausau Rides,0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,025",0,,1,Spin (e-bike),1,Spin
+Hermiston,OR,"Hermiston, OR","2,021",0,,0,,1,Bird
+Portland,OR,"Portland, OR","2,026",292,BikeTown Portland,0,,1,Lime
+Fort Worth,TX,"Fort Worth, TX","2,017",46,Fort Worth B-cycle,1,Vbikes,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,023",0,,1,Spin,1,Spin
+Madison,WI,"Madison, WI","2,024",92,Madison B-cycle,0,,0,
+Appleton,WI,"Appleton, WI","2,023",0,,0,,0,
+Draper,UT,"Draper, UT","2,019",0,,0,,1,Lime
+Norfolk,VA,"Norfolk, VA","2,020",0,,0,,1,Lime
+Highland Park,NJ,"Highland Park, NJ","2,024",0,,0,,1,Veo
+Duluth,MN,"Duluth, MN","2,019",0,,0,,2,"Bird, Leaf"
+Indianapolis,IN,"Indianapolis, IN","2,023",48,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Long Beach,CA,"Long Beach, CA","2,022",95,"Long Beach, CA Bikeshare",0,,3,"Bird, Lime, Veo"
+New Rochelle,NY,"New Rochelle, NY","2,023",0,,1,Veo,1,Veo
+Mobile,AL,"Mobile, AL","2,025",0,,0,,1,Lime
+Tuscaloosa,AL,"Tuscaloosa, AL","2,021",0,,0,,0,
+Bozeman,MT,"Bozeman, MT","2,020",0,,0,,0,
+Emeryville,CA,"Emeryville, CA","2,025",0,,0,,2,"Lime, Veo"
+Lancaster,PA,"Lancaster, PA","2,019",19,Bike It Lancaster,0,,0,
+Santa Barbara,CA,"Santa Barbara, CA","2,022",64,Santa Barbara Bcycle,0,,0,
+Cleveland,OH,"Cleveland, OH","2,016",39,"Zagster Cleveland, UH Bikes",0,,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,021",0,,0,,1,Lime
+Montgomery,AL,"Montgomery, AL","2,019",3,Pace Bike Share,0,,0,
+Manhattan,KS,"Manhattan, KS","2,021",0,,0,,1,LINK
+Long Beach,CA,"Long Beach, CA","2,017",67,"Long Beach, CA Bikeshare",0,,0,
+Bloomington,IL,"Bloomington, IL","2,018",12,Normal (Bikeshare 309),0,,0,
+Santa Monica,CA,"Santa Monica, CA","2,018",90,Breeze,2,"Jump, LimeBike",4,"Bird, Jump, Lime, Lyft"
+Fort Smith,AR,"Fort Smith, AR","2,023",7,Ride for Smilies,0,,0,
+St George,UT,"St George, UT","2,022",0,,0,,1,Spin
+Greensboro,NC,"Greensboro, NC","2,018",0,,1,LimeBike,2,"Bird, Lime"
+Toledo,OH,"Toledo, OH","2,025",0,,1,Veo,1,Veo
+Pensacola,FL,"Pensacola, FL","2,023",0,,0,,1,Veo
+Los Angeles,CA,"Los Angeles, CA","2,025",222,Metro Bike Share Los Angeles,1,Veo,4,"Bird, Lime, Veo, GCOO"
+Cedar Rapids,IA,"Cedar Rapids, IA","2,020",0,,1,Veoride,1,Veoride
+Eureka,CA,"Eureka, CA","2,022",0,,0,,1,Bird
+Huntsville,AL,"Huntsville, AL","2,022",12,Huntsville Blue Bikes,0,,0,
+Grand Junction,CO,"Grand Junction, CO","2,023",0,,0,,2,"Lime, Bird"
+Portsmouth,NH,"Portsmouth, NH","2,018",10,Portsmouth,0,,0,
+Emeryville,CA,"Emeryville, CA","2,026",0,,0,,2,"Lime, Veo"
+Stillwater,OK,"Stillwater, OK","2,018",0,,0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,026",0,,1,PikeRide,1,Lime
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,020",0,,1,Veoride,0,
+Milwaukee,WI,"Milwaukee, WI","2,019",86,Bublr Bikes,0,,0,
+West Palm Beach,FL,"West Palm Beach, FL","2,016",14,Sky Bike WPB,0,,0,
+Tallahassee,FL,"Tallahassee, FL","2,023",0,,0,,1,Spin
+St. Clair Shores,MI,"St. Clair Shores, MI","2,024",0,,0,,1,Bird
+Indianapolis,IN,"Indianapolis, IN","2,018",29,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Orlando,FL,"Orlando, FL","2,018",37,Juice,0,,0,
+Louisville,KY,"Louisville, KY","2,018",37,Lou Velo,0,,2,"Bird, Lime"
+Arlington,MA,"Arlington, MA","2,019",0,,1,LimeBike,0,
+Los Angeles,CA,"Los Angeles, CA","2,021",218,Metro Bike Share Los Angeles,1,Lyft (selected areas of LA),6,"Bird, Lime, LINK, Lyft, Spin, Wheels (acquired by Helbiz 11/2022)"
+Rock Hill,SC,"Rock Hill, SC","2,018",5,Comporium,0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,017",20,Fort Collins Bike Share (became PACE dockless in 2018),0,,0,
+Boyds,MD,"Boyds, MD","2,019",2,Montgomery Parks,0,,0,
+Cedar Rapids,IA,"Cedar Rapids, IA","2,025",0,,1,Veoride,1,Veoride
+Oakland,CA,"Oakland, CA","2,019",409,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,4,"Bird, Clevr, Lime, Lyft"
+College Station,TX,"College Station, TX","2,020",0,,1,Veoride,0,
+Boulder,CO,"Boulder, CO","2,020",49,Boulder B-cycle,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,017",33,GreenBikes,0,,0,
+Spokane,WA,"Spokane, WA","2,025",0,,1,Lime,1,Lime
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,019",0,,1,Veoride,0,
+Knoxville,TN,"Knoxville, TN","2,021",0,,0,,1,LINK
+Oxford,AL,"Oxford, AL","2,019",0,,0,,0,
+Norman,OK,"Norman, OK","2,023",0,,1,Veo,1,Veo
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,026",0,,1,Skootel,2,"KICK, Skootel"
+Newark,NJ,"Newark, NJ","2,022",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Auburn,AL,"Auburn, AL","2,026",0,,0,,0,
+South Bend,IN,"South Bend, IN","2,017",0,,1,LimeBike,0,
+Detroit,MI,"Detroit, MI","2,024",82,Mo Go,0,,1,Lime
+Wenatchee,WA,"Wenatchee, WA","2,022",0,,0,,1,Bird
+Fort Wayne,IN,"Fort Wayne, IN","2,020",0,,1,Veoride,1,Veoride
+Oklahoma City,OK,"Oklahoma City, OK","2,016",8,Spokies,0,,0,
+Santa Monica,CA,"Santa Monica, CA","2,025",0,,1,Veo,2,"Veo, Bird"
+Lancaster,PA,"Lancaster, PA","2,025",19,Bike It Lancaster,0,,0,
+Bartlesville,OK,"Bartlesville, OK","2,020",0,,0,,1,Lime
+Corpus Christi,TX,"Corpus Christi, TX","2,023",0,,0,,1,Lime
+The Woodlands,TX,"The Woodlands, TX","2,018",0,,0,,0,
+Newark,NJ,"Newark, NJ","2,021",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Aurora,IL,"Aurora, IL","2,019",3,Aurora,0,,0,
+Topeka,KS,"Topeka, KS","2,017",155,Topeka Metro Bikes,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,025",51,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+South Miami,FL,"South Miami, FL","2,018",0,,0,,0,
+Ottumwa,IA,"Ottumwa, IA","2,021",0,,0,,1,Bird
+Tallahassee,FL,"Tallahassee, FL","2,018",0,,0,,0,
+Redwood,CA,"Redwood, CA","2,023",0,,0,,1,Bird
+Cincinnati,OH,"Cincinnati, OH","2,015",50,Cincy RedBike Bike,0,,0,
+Worcester,MA,"Worcester, MA","2,017",0,,1,Ofo,0,
+New Brunswick,NJ,"New Brunswick, NJ","2,022",0,,0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,023",0,,2,"Veoride, Spin",2,"Veo, Spin"
+Tucson,AZ,"Tucson, AZ","2,019",36,tugo,0,,2,"Bird, Razor"
+Ponce,PR,"Ponce, PR","2,024",0,,0,,1,Skootel
+Bend,OR,"Bend, OR","2,025",0,,1,Veo,0,
+Fort Worth,TX,"Fort Worth, TX","2,023",61,Fort Worth B-cycle,0,,0,
+Syracuse,NY,"Syracuse, NY","2,024",0,,1,Veo,1,Veo
+Detroit,MI,"Detroit, MI","2,023",80,Mo Go,0,,1,Lime
+Santa Monica,CA,"Santa Monica, CA","2,020",0,,1,Lyft,2,"Bird, Lyft"
+Sacramento,CA,"Sacramento, CA","2,020",0,,1,Jump (acquired by Lime 05/2020),3,"Bird, Lime, Spin"
+Kansas City,MO,"Kansas City, MO","2,024",0,,1,RideKc (now Bike Share KC),0,
+Miami,FL,"Miami, FL","2,022",160,Citi Bike Miami,0,,0,
+New York,NY,"New York, NY","2,016",664,Citi Bike,0,,0,
+San Ramon,CA,"San Ramon, CA","2,018",17,BriteBikes,0,,0,
+Danville,VA,"Danville, VA","2,017",5,"City of Danville, VA",0,,0,
+Mobile,AL,"Mobile, AL","2,020",0,,0,,1,Gotcha
+Denver,CO,"Denver, CO","2,018",87,Denver B-cycle,2,"Jump (acquired by Lime 05/2020), Lime",5,"Bird, Lime, Lyft, Razor, Spin"
+Cumberland,GA,"Cumberland, GA","2,017",5,Smyrna Bike Share,0,,0,
+Las Vegas,NV,"Las Vegas, NV","2,019",21,RTC Bikeshare,0,,0,
+Richmond,VA,"Richmond, VA","2,022",21,RVA Bike Share,0,,2,"Bird, Lime"
+Little Rock,AR,"Little Rock, AR","2,022",0,,0,,2,"Bird, Lime"
+Aspen,CO,"Aspen, CO","2,026",99,WE-cycle,0,,0,
+Southfield,MI,"Southfield, MI","2,026",9,Southfield City Centre Bikeshare,0,,0,
+Rochester,NY,"Rochester, NY","2,023",0,,1,Veo,1,Veo
+Huntsville,AL,"Huntsville, AL","2,017",8,"Huntsville (became PACE, hybrid dockless, in 2018)",0,,0,
+Isla Vista,CA,"Isla Vista, CA","2,026",0,,0,,2,"Lime, Bird"
+Bothell,WA,"Bothell, WA","2,022",0,,0,,1,Lime
+Guaynabo,PR,"Guaynabo, PR","2,021",0,,0,,1,Skootel
+Corvallis,OR,"Corvallis, OR","2,025",0,,0,,0,
+Grand Junction,CO,"Grand Junction, CO","2,024",0,,0,,1,Lime
+Melrose,MA,"Melrose, MA","2,018",0,,1,LimeBike,0,
+Aspen,CO,"Aspen, CO","2,017",50,WE-cycle,0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,018",0,,1,Veoride,0,
+Spokane,WA,"Spokane, WA","2,020",0,,1,Lime,1,Lime
+Pensacola,FL,"Pensacola, FL","2,022",0,,0,,1,Veo
+St George,UT,"St George, UT","2,023",0,,0,,1,Spin
+State College,PA,"State College, PA","2,025",0,,0,,0,
+Westwood,CA,"Westwood, CA","2,020",0,,0,,0,
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,015",3,River Riders,0,,0,
+Springfield,MO,"Springfield, MO","2,026",0,,0,,2,"Bird, Eway"
+Marshfield,WI,"Marshfield, WI","2,025",4,Marshfield Community Bikeshare,0,,0,
+Manchester,NH,"Manchester, NH","2,018",8,Manchester,0,,0,
+Matthews,NC,"Matthews, NC","2,022",0,,0,,1,Bird
+Athens,GA,"Athens, GA","2,022",0,,0,,0,
+Hamilton County,IN,"Hamilton County, IN","2,026",2,Strawtown Koteewi Park bikeshare,0,,0,
+Emeryville,CA,"Emeryville, CA","2,021",0,,0,,3,"LINK, Lime, Spin"
+Boise,ID,"Boise, ID","2,016",38,Boise Green Bike,0,,0,
+Memphis,TN,"Memphis, TN","2,023",30,Explore,0,,2,"Bird, GCOO"
+Pittsburgh,PA,"Pittsburgh, PA","2,019",110,Healthy Ride (became POGOH in 2022),0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,022",0,,1,Lime,3,"Bird, Lime, Spin"
+Battle Creek,MI,"Battle Creek, MI","2,015",3,Battle Creek B-cycle,0,,0,
+Columbia,MO,"Columbia, MO","2,024",0,,0,,1,Bird
+McAllen,TX,"McAllen, TX","2,024",3,McAllen B-cycle (RGV B-cycle),0,,0,
+Fargo,ND,"Fargo, ND","2,015",11,Great Rides,0,,0,
+Montgomery,AL,"Montgomery, AL","2,026",14,Blue Bikes,0,,0,
+Washington,DC,"Washington, DC","2,017",506,Capital Bikeshare,5,"Jump (acquired by Lime 05/2020), LimeBike, MoBike, Ofo, Spin",0,
+Salt Lake City,UT,"Salt Lake City, UT","2,024",53,GreenBikes,0,,2,"Lime, Spin"
+Ypsilanti,MI,"Ypsilanti, MI","2,026",0,,0,,0,
+Redding,CA,"Redding, CA","2,025",22,Redding Bikeshare,0,,0,
+Roanoke,VA,"Roanoke, VA","2,017",17,Roanoke,0,,0,
+West Reading,PA,"West Reading, PA","2,023",4,WYOways,0,,0,
+Ypsilanti,MI,"Ypsilanti, MI","2,024",0,,0,,0,
+Eugene,OR,"Eugene, OR","2,022",49,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Miami,FL,"Miami, FL","2,017",152,Citi Bike Miami,0,,0,
+San Francisco,CA,"San Francisco, CA","2,019",409,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),1,Jump,5,"Jump, Lime, Scoot, Spin, Bird"
+Austin,TX,"Austin, TX","2,015",46,CapMetro Bikeshare (formerly Austin Metrobike),0,,0,
+Baton Rouge,LA,"Baton Rouge, LA","2,026",53,Baton Rouge Bikeshare (We Bike BR),0,,0,
+Carmel,IN,"Carmel, IN","2,022",6,Carmel Bike Share,0,,0,
+Los Angeles,CA,"Los Angeles, CA","2,026",222,Metro Bike Share Los Angeles,1,Veo,4,"Bird, Lime, Veo, GCOO"
+Kansas City,MO,"Kansas City, MO","2,026",0,,1,RideKc (now Bike Share KC),0,
+Des Moines,IA,"Des Moines, IA","2,020",22,Des Moines B-cycle,0,,0,
+Buffalo,NY,"Buffalo, NY","2,020",90,Reddy Bikes,0,,0,
+Revere,MA,"Revere, MA","2,018",0,,1,LimeBike,0,
+Stillwater,OK,"Stillwater, OK","2,025",0,,0,,0,
+Duluth,MN,"Duluth, MN","2,024",0,,0,,1,Leaf
+Norfolk,VA,"Norfolk, VA","2,019",0,,1,Pace,1,Lime
+Laramie,WY,"Laramie, WY","2,026",0,,0,,1,Bird
+Omaha,NE,"Omaha, NE","2,020",71,Heartland B-cycle,0,,1,Spin
+Bakersfield,CA,"Bakersfield, CA","2,022",0,,0,,0,
+Town Center,GA,"Town Center, GA","2,021",6,Tandem mobility,0,,0,
+Carbondale,IL,"Carbondale, IL","2,023",0,,0,,0,
+Belmont,MA,"Belmont, MA","2,019",0,,1,LimeBike,0,
+West Palm Beach,FL,"West Palm Beach, FL","2,019",0,,0,,0,
+St. Paul,MN,"St. Paul, MN","2,025",0,,2,"Lime, Spin",2,"Lime, Spin"
+Park City,UT,"Park City, UT","2,024",19,Summit Bike Share,0,,0,
+Jackson,WY,"Jackson, WY","2,019",17,START,0,,0,
+Oakland,CA,"Oakland, CA","2,015",70,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Hopkins,MN,"Hopkins, MN","2,022",0,,0,,0,
+Arlington County,VA,"Arlington County, VA","2,026",0,,2,"Bird, Lime",2,"Bird, Lime"
+Lexington,KY,"Lexington, KY","2,024",0,,1,Spin,1,Spin
+Boulder,CO,"Boulder, CO","2,024",53,Boulder B-cycle,0,,1,Lime
+Los Angeles,CA,"Los Angeles, CA","2,017",119,Metro Bike Share Los Angeles,2,"LimeBike, Ofo",0,
+Lawrence,IN,"Lawrence, IN","2,023",2,Tour Lawrence,0,,0,
+Tempe,AZ,"Tempe, AZ","2,024",0,,0,,2,"Bird, Lime"
+Honolulu,HI,"Honolulu, HI","2,020",136,Hawaii Bikibike,0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,020",42,Bike Chattanooga,0,,0,
+Asbury Park,NJ,"Asbury Park, NJ","2,021",0,,0,,1,LINK
+Flagstaff,AZ,"Flagstaff, AZ","2,018",0,,0,,0,
+Charlotte,NC,"Charlotte, NC","2,019",29,Charlotte B-cycle (became JoyRides Sep-2020),0,,3,"Bird, Lime, Spin"
+San Diego,CA,"San Diego, CA","2,020",0,,0,,3,"Lyft, Wheels, Bird"
+Norfolk,VA,"Norfolk, VA","2,022",0,,1,Lime,1,Lime
+Tacoma,WA,"Tacoma, WA","2,021",0,,0,,1,Razor
+Clearfield,UT,"Clearfield, UT","2,024",0,,0,,1,Lime
+Santa Cruz,CA,"Santa Cruz, CA","2,025",73,Santa Cruz B-cycle,0,,0,
+Seattle,WA,"Seattle, WA","2,023",0,,2,"Jump (acquired by Lime 05/2020), Veo",1,Lime
+Arlington,TX,"Arlington, TX","2,017",0,,1,Ofo,0,
+Whitestown,IN,"Whitestown, IN","2,025",2,Whitestown bikeshare,0,,0,
+Dearborn,MI,"Dearborn, MI","2,019",14,Dearborn,0,,0,
+Dayton,OH,"Dayton, OH","2,018",27,Link Dayton B-cycle,0,,0,
+Providence,RI,"Providence, RI","2,021",0,,2,"Spin (e-bike), Spin",1,Spin
+College Park,MD,"College Park, MD","2,019",0,,0,,1,Veoride
+Denver,CO,"Denver, CO","2,024",0,,3,"Jump (acquired by Lime 05/2020), Lime, Bird",2,"Lime, Bird"
+Mesa,AZ,"Mesa, AZ","2,017",0,,1,LimeBike,0,
+"Hudson Valley, NY (Croton-on-Hudson, Tarrytown, Village of Ossin",g),"Hudson Valley, NY (Croton-on-Hudson, Tarrytown, Village of Ossining)","2,025",43,Project MOVER,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,025",0,,1,Lime,1,Lime
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,023",0,,1,Veoride,0,
+Lincoln,NE,"Lincoln, NE","2,025",21,BikeLNK,0,,2,"Lime, Bird"
+West Valley City,UT,"West Valley City, UT","2,021",0,,0,,1,Lime
+Breckenridge,CO,"Breckenridge, CO","2,024",26,Breckenridge,0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,016",58,Bublr Bikes,0,,0,
+Toledo,OH,"Toledo, OH","2,019",17,ToleGo,0,,1,Lime
+Boston,MA,"Boston, MA","2,025",569,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Baltimore,MD,"Baltimore, MD","2,018",0,,0,,2,"Bird, Lime"
+Manitowish Waters,WI,"Manitowish Waters, WI","2,024",1,River's Edge B-cycle,0,,0,
+Dallas,TX,"Dallas, TX","2,015",2,Fairpark B-cycle,0,,0,
+Madison,WI,"Madison, WI","2,017",44,Madison B-cycle,0,,0,
+New York,NY,"New York, NY","2,020","1,011",Citi Bike,0,,0,
+Springfield,OH,"Springfield, OH","2,021",0,,0,,1,Bird
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,022",3,River Riders,0,,0,
+Richmond,CA,"Richmond, CA","2,025",0,,1,Today,0,
+Cincinnati,OH,"Cincinnati, OH","2,022",63,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Berkeley,CA,"Berkeley, CA","2,022",0,,1,Veo,1,Veo
+Pueblo,CO,"Pueblo, CO","2,021",0,,0,,1,Bird
+Orlando,FL,"Orlando, FL","2,023",0,,1,Lime,3,"Bird, Lime, Veo"
+Birmingham,AL,"Birmingham, AL","2,022",0,,2,"Veo, Lime",2,"Veo, Lime"
+Philadelphia,PA,"Philadelphia, PA","2,020",138,Inde'go,0,,0,
+Lansing,MI,"Lansing, MI","2,022",0,,0,,1,Lime
+San Jose,CA,"San Jose, CA","2,019",0,,0,,3,"Bird, Lime, Spin"
+Arlington County,VA,"Arlington County, VA","2,023",0,,3,"Bird, Lime, Veo",4,"Bird, Lime, Spin, Veo"
+Mayaguez,PR,"Mayaguez, PR","2,021",0,,0,,1,Skootel
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,024",0,,1,Veoride,0,
+Westwood,CA,"Westwood, CA","2,025",0,,0,,0,
+Coral Gables,FL,"Coral Gables, FL","2,019",0,,0,,2,"Bird, Spin"
+Wichita,KS,"Wichita, KS","2,018",42,Wichita,0,,0,
+Tuscaloosa,AL,"Tuscaloosa, AL","2,026",0,,0,,0,
+Cumberland,GA,"Cumberland, GA","2,025",9,Cumberland Bike Share,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,020",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+La Parguera,PR,"La Parguera, PR","2,025",0,,0,,1,Skootel
+Longmont,CO,"Longmont, CO","2,017",10,Longmont,0,,0,
+Salisbury,MD,"Salisbury, MD","2,022",0,,0,,1,Bird
+Scottsdale,AZ,"Scottsdale, AZ","2,019",0,,1,LimeBike,4,"Bird, Lime, Spin, Wheels"
+Atlanta,GA,"Atlanta, GA","2,016",77,Relay Bike Share,0,,0,
+Arcata,CA,"Arcata, CA","2,021",7,Humboldt Bike Share,0,,0,
+Detroit,MI,"Detroit, MI","2,021",74,Mo Go,0,,5,"Bird, Boaz Bikes, Lime, LINK, Spin"
+Santa Cruz,CA,"Santa Cruz, CA","2,019",0,,1,Jump,0,
+Portland,OR,"Portland, OR","2,018",145,BikeTown Portland,0,,1,Bird
+Sacramento,CA,"Sacramento, CA","2,024",0,,0,,1,Lime
+Dayton,OH,"Dayton, OH","2,015",24,Link Dayton B-cycle,0,,0,
+Tampa,FL,"Tampa, FL","2,026",0,,1,Lime,1,Spin
+Nashua,NH,"Nashua, NH","2,018",0,,1,Veoride,0,
+Jamestown,NY,"Jamestown, NY","2,023",0,,0,,0,
+Bothell,WA,"Bothell, WA","2,026",0,,1,Lime,1,Lime
+Frisco,TX,"Frisco, TX","2,018",0,,0,,0,
+Greensboro,NC,"Greensboro, NC","2,025",0,,0,,1,Bird
+Coffeyville,KS,"Coffeyville, KS","2,022",2,Coffeyville bikeshare,0,,0,
+Sandy,UT,"Sandy, UT","2,026",0,,0,,1,Lime
+Lexington,KY,"Lexington, KY","2,019",0,,1,Spin,1,Spin
+Saginaw,MI,"Saginaw, MI","2,021",0,,0,,1,Bird
+Minneapolis,MN,"Minneapolis, MN","2,015",169,Nice Ride Minnesota (became partially dockless in 2018),0,,0,
+Olathe,KS,"Olathe, KS","2,022",0,,0,,1,Bird
+Corvallis,OR,"Corvallis, OR","2,019",10,Corvallis,0,,0,
+Fairfax,VA,"Fairfax, VA","2,026",0,,0,,2,"Bird, Lime"
+Jacksonville,FL,"Jacksonville, FL","2,022",0,,0,,0,
+Columbus,IN,"Columbus, IN","2,018",8,columBike,0,,0,
+Burlington,VT,"Burlington, VT","2,019",16,Greenride,0,,0,
+Aspen,CO,"Aspen, CO","2,022",51,WE-cycle,0,,0,
+Nashville,TN,"Nashville, TN","2,023",30,Nashville B-cycle,3,"Lime, Spin, Bird",2,"Bird, Lime"
+Ithaca,NY,"Ithaca, NY","2,018",0,,1,LimeBike,0,
+St. Augustine,FL,"St. Augustine, FL","2,021",14,Gotcha,0,,0,
+Beaumont,TX,"Beaumont, TX","2,022",0,,0,,0,
+Old Town,ME,"Old Town, ME","2,024",0,,0,,1,Bird
+Evans,GA,"Evans, GA","2,016",1,Columbia County B-cycle,0,,0,
+Chicago,IL,"Chicago, IL","2,026","2,048",Divvy,0,,3,"Divvy, Spin, Lime"
+Bismarck,ND,"Bismarck, ND","2,024",4,BisParks,0,,0,
+West Sacramento,CA,"West Sacramento, CA","2,023",0,,1,Lime,2,"Lime, Bird"
+Manhattan,KS,"Manhattan, KS","2,023",0,,0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,018",0,,1,PikeRide,0,
+Cleveland,OH,"Cleveland, OH","2,025",0,,2,"Bird, Veo",2,"Bird, Veo"
+Miami Lakes,FL,"Miami Lakes, FL","2,022",0,,0,,2,"Helbiz, Wheels (acquired by Helbiz 11/2022)"
+Laramie,WY,"Laramie, WY","2,021",0,,0,,1,Bird
+Charlottesville,VA,"Charlottesville, VA","2,022",0,,1,Veoride,1,Veoride
+Key West,FL,"Key West, FL","2,016",1,Instabike,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,015",26,Indiana Pacers Bikeshare,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,024",0,,0,,2,"Bird, Lime"
+Sarasota,FL,"Sarasota, FL","2,025",0,,1,Veo,1,Veo
+Arlington County,VA,"Arlington County, VA","2,018",0,,1,Lime,3,"Bird, Lime, Lyft"
+Davis,CA,"Davis, CA","2,026",0,,1,Spin,1,Spin
+Oklahoma City,OK,"Oklahoma City, OK","2,026",0,,0,,1,Lime
+McAllen,TX,"McAllen, TX","2,020",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,026",166,Bublr Bikes,0,,1,Lime
+Milwaukee,WI,"Milwaukee, WI","2,020",69,Bublr Bikes,0,,0,
+Charleston,SC,"Charleston, SC","2,025",0,,1,Lime,0,
+Pittsburgh,PA,"Pittsburgh, PA","2,017",50,Healthy Ride (became POGOH in 2022),0,,0,
+Tampa,FL,"Tampa, FL","2,021",174,Coast Bike Share,0,,4,"Bird, Jump (acquired by Lime 05/2020), Lime, Spin"
+Culver City,CA,"Culver City, CA","2,024",0,,1,Bird,1,Bird
+Spartanburg,SC,"Spartanburg, SC","2,019",5,Spartanburg B-cycle,0,,0,
+Carmel,IN,"Carmel, IN","2,016",12,Carmel Bike Share,0,,0,
+Canyon,TX,"Canyon, TX","2,022",0,,0,,0,
+Riverside,CA,"Riverside, CA","2,020",0,,0,,0,
+Grand Rapids,MI,"Grand Rapids, MI","2,026",0,,1,Lime,1,Lime
+Hailey,ID,"Hailey, ID","2,017",52,MR Bike Share,0,,0,
+Atlanta,GA,"Atlanta, GA","2,021",113,Relay Bike Share,1,Lime,3,"Bird, Lime, Spin"
+Phoenix,AZ,"Phoenix, AZ","2,022",0,,0,,3,"Razor, Spin, Lime"
+Memphis,TN,"Memphis, TN","2,020",80,Explore,0,,3,"Bird, Ojo, Spin"
+Fort Pierce/Port St Lucie,FL,"Fort Pierce/Port St Lucie, FL","2,019",9,St Lucie County,0,,2,"Zagster, Spin"
+West Lafayette,IN,"West Lafayette, IN","2,025",0,,0,,0,
+Des Moines,IA,"Des Moines, IA","2,016",12,Des Moines B-cycle,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,021",21,Broward B-cycle,0,,0,
+Fort Smith,AR,"Fort Smith, AR","2,025",7,Ride for Smilies,0,,0,
+San Francisco,CA,"San Francisco, CA","2,023",517,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Lime, Spin"
+San Jose,CA,"San Jose, CA","2,025",0,,0,,0,
+Spartanburg,SC,"Spartanburg, SC","2,016",5,Spartanburg B-cycle,0,,0,
+Winston-Salem,NC,"Winston-Salem, NC","2,020",0,,0,,1,Spin
+Amherst,MA,"Amherst, MA","2,019",54,ValleyBike,0,,0,
+Atlanta,GA,"Atlanta, GA","2,026",0,,1,Lime,2,"Lime, Bird"
+Baton Rouge,LA,"Baton Rouge, LA","2,021",54,Gotcha,0,,0,
+Lincoln,NE,"Lincoln, NE","2,020",21,BikeLNK,0,,2,"Lime, Bird"
+Cleveland,OH,"Cleveland, OH","2,024",0,,2,"Bird, Veo",2,"Bird, Veo"
+Fort Wayne,IN,"Fort Wayne, IN","2,017",6,Fort Wayne,0,,0,
+Buffalo,NY,"Buffalo, NY","2,016",67,Reddy Bikes,0,,0,
+Wausau,WI,"Wausau, WI","2,023",2,Wausau Rides,0,,0,
+Newton,MA,"Newton, MA","2,019",0,,1,LimeBike,0,
+Montgomery County,MD,"Montgomery County, MD","2,022",0,,1,Lime,1,Lime
+Madison,WI,"Madison, WI","2,023",78,Madison B-cycle,0,,0,
+Durham,NC,"Durham, NC","2,020",0,,0,,3,"Bird, Bolt, Spin"
+Menasha,WI,"Menasha, WI","2,022",0,,0,,1,Bird
+Town Center,GA,"Town Center, GA","2,017",6,Zagster,0,,0,
+Isla Vista,CA,"Isla Vista, CA","2,022",0,,0,,2,"Lime, Bird"
+Rochester,MN,"Rochester, MN","2,021",0,,1,Lime,1,Lime
+Beverly Hills,CA,"Beverly Hills, CA","2,018",11,Beverly Hills Bikeshare,0,,0,
+Oakland,CA,"Oakland, CA","2,026",634,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Veo, Lime"
+Minneapolis,MN,"Minneapolis, MN","2,017",201,Nice Ride Minnesota (became partially dockless in 2018),0,,0,
+Hoboken,NJ,"Hoboken, NJ","2,018",67,Hudson Bike Share (now part of CitiBike),0,,0,
+Tempe,AZ,"Tempe, AZ","2,019",0,,0,,1,Bird
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,024",0,,0,,1,Lime
+Middletown,CT,"Middletown, CT","2,022",0,,0,,1,Bird
+Marlborough,MA,"Marlborough, MA","2,018",6,"City of Marlborough, MA",0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,025",0,,1,Lime,1,Lime
+El Paso,TX,"El Paso, TX","2,022",18,El Paso B-cycle,0,,0,
+Charleston,SC,"Charleston, SC","2,024",0,,1,Lime,0,
+Bay City,MI,"Bay City, MI","2,022",0,,0,,1,Bird
+Portland,OR,"Portland, OR","2,016",122,BikeTown Portland,0,,0,
+Louisville,KY,"Louisville, KY","2,026",0,,0,,1,Lime
+Honolulu,HI,"Honolulu, HI","2,024",133,Hawaii Bikibike,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,022",21,Broward B-cycle,0,,0,
+New Ulm,MN,"New Ulm, MN","2,025",0,,0,,1,Levy
+Boston,MA,"Boston, MA","2,018",288,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Vernal,UT,"Vernal, UT","2,021",0,,0,,1,Bird
+Corpus Christi,TX,"Corpus Christi, TX","2,020",0,,0,,2,"Blue Duck, Lime"
+Boulder,CO,"Boulder, CO","2,017",45,Boulder B-cycle,0,,0,
+Ithaca,NY,"Ithaca, NY","2,023",0,,1,Ithaca Bikeshare,0,
+Toledo,OH,"Toledo, OH","2,024",0,,1,Veo,1,Veo
+West Linn,OR,"West Linn, OR","2,022",0,,0,,0,
+Seattle,WA,"Seattle, WA","2,021",0,,2,"Jump (acquired by Lime 05/2020), Veo",4,"Lime, LINK, Wheels (acquired by Helbiz 11/2022), Spin"
+Worcester,MA,"Worcester, MA","2,018",0,,0,,0,
+Virginia Beach,VA,"Virginia Beach, VA","2,018",0,,0,,0,
+Austin,MN,"Austin, MN","2,022",0,,0,,1,Bird
+Fort Wayne,IN,"Fort Wayne, IN","2,016",6,Fort Wayne,0,,0,
+Indianapolis,IN,"Indianapolis, IN","2,026",56,Indiana Pacers Bikeshare,0,,2,"Bird, Lime"
+Salt Lake City,UT,"Salt Lake City, UT","2,020",46,GreenBikes,0,,4,"Bird, Lime, LINK, Spin"
+Savannah,GA,"Savannah, GA","2,016",2,CAT B-cycle,0,,0,
+Takoma Park,MD,"Takoma Park, MD","2,021",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Cedar Rapids,IA,"Cedar Rapids, IA","2,026",0,,1,Veoride,1,Veoride
+Jefferson City,MO,"Jefferson City, MO","2,022",0,,0,,1,Bird
+Gaithersburg,MD,"Gaithersburg, MD","2,023",0,,0,,1,Bird
+Santa Monica,CA,"Santa Monica, CA","2,017",92,Breeze,0,,1,Bird
+Albany,NY,"Albany, NY","2,018",76,CDPHP,0,,0,
+Akron,OH,"Akron, OH","2,022",0,,0,,1,Spin
+Salina,KS,"Salina, KS","2,022",19,KANcycle,0,,0,
+Clearfield,UT,"Clearfield, UT","2,026",0,,0,,1,Lime
+Noblesville,IN,"Noblesville, IN","2,023",2,Noblesville Bikeshare,0,,0,
+Tulsa,OK,"Tulsa, OK","2,018",39,"Townies, This Machine Tulsa",0,,2,"Bird, Lime"
+Danville,VA,"Danville, VA","2,023",6,Danville Rides,0,,0,
+Hartford,CT,"Hartford, CT","2,024",0,,0,,1,Veo
+Wichita,KS,"Wichita, KS","2,021",47,Bikeshare ICT,0,,2,"Bird, Veoride"
+Sandy,UT,"Sandy, UT","2,025",0,,0,,1,Lime
+College Park,MD,"College Park, MD","2,023",0,,0,,1,Veoride
+Minneapolis,MN,"Minneapolis, MN","2,016",200,Nice Ride Minnesota (became partially dockless in 2018),0,,0,
+San Diego,CA,"San Diego, CA","2,024",0,,0,,0,
+Sarasota,FL,"Sarasota, FL","2,024",0,,1,Veo,1,Veo
+Aurora,CO,"Aurora, CO","2,021",0,,0,,1,Bird
+Buffalo,NY,"Buffalo, NY","2,023",112,Reddy Bikes,0,,0,
+Boston,MA,"Boston, MA","2,021",399,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Arcata,CA,"Arcata, CA","2,024",7,Humboldt Bike Share,0,,0,
+Wausau,WI,"Wausau, WI","2,022",2,Wausau Rides,0,,0,
+Culver City,CA,"Culver City, CA","2,019",0,,0,,2,"Bird, Lime"
+Bay City,MI,"Bay City, MI","2,023",0,,0,,1,Bird
+Orlando,FL,"Orlando, FL","2,019",0,,2,"HOPR, LimeBike",0,
+Mayaguez,PR,"Mayaguez, PR","2,025",0,,0,,1,Skootel
+Madison,WI,"Madison, WI","2,015",39,Madison B-cycle,0,,0,
+Baltimore,MD,"Baltimore, MD","2,022",0,,0,,2,"LINK, Spin"
+Las Vegas,NV,"Las Vegas, NV","2,026",38,RTC Bikeshare,0,,0,
+Denton,TX,"Denton, TX","2,018",0,,1,Veoride,0,
+Indio,CA,"Indio, CA","2,022",0,,0,,1,Bird
+Ithaca,NY,"Ithaca, NY","2,026",0,,1,Ithaca Bikeshare,0,
+West Valley City,UT,"West Valley City, UT","2,025",0,,0,,1,Lime
+Richmond,CA,"Richmond, CA","2,021",15,Gotcha (ended Jul-2022 and re-launched in Dec-2023 as Today),0,,0,
+Birmingham,AL,"Birmingham, AL","2,017",40,Zyp BikeShare,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,024",253,Inde'go,0,,0,
+Valentine,NE,"Valentine, NE","2,021",1,Valentine Bcycle,0,,0,
+New Orleans,LA,"New Orleans, LA","2,019",93,New Orleans Bikeshare,0,,0,
+Kansas City,MO,"Kansas City, MO","2,018",41,Kansas City B-cycle,0,,1,Bird
+New York,NY,"New York, NY","2,024","2,215",Citi Bike,0,,0,
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,026",3,River Riders,0,,0,
+Santa Barbara,CA,"Santa Barbara, CA","2,025",87,Santa Barbara Bcycle,0,,0,
+Overland Park,KS,"Overland Park, KS","2,022",0,,1,Bird,1,Bird
+Ann Arbor,MI,"Ann Arbor, MI","2,022",0,,0,,1,Spin
+Aventura,FL,"Aventura, FL","2,024",5,Aventura,0,,0,
+Richmond,VA,"Richmond, VA","2,017",17,RVA Bike Share,0,,0,
+Manitou Springs,CO,"Manitou Springs, CO","2,021",0,,1,PikeRide,0,
+Seattle,WA,"Seattle, WA","2,016",48,Pronto,0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,026",0,,1,Spin (e-bike),1,Spin
+San Francisco,CA,"San Francisco, CA","2,024",556,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Lime, Spin"
+Goodyear,AZ,"Goodyear, AZ","2,024",0,,0,,1,Bird
+Alpharetta,GA,"Alpharetta, GA","2,018",1,Parkway at Avalon,0,,0,
+Portland,OR,"Portland, OR","2,022",227,BikeTown Portland,0,,4,"Bird, Lime, Razor, Spin"
+Quincy,MA,"Quincy, MA","2,018",0,,1,LimeBike,0,
+Long Beach,CA,"Long Beach, CA","2,023",109,"Long Beach, CA Bikeshare",0,,3,"Bird, Lime, Veo"
+Houston,TX,"Houston, TX","2,017",60,Houston B-cycle,0,,0,
+Tuscaloosa,AL,"Tuscaloosa, AL","2,022",0,,0,,0,
+Providence,RI,"Providence, RI","2,020",0,,0,,1,Spin
+Lehi,UT,"Lehi, UT","2,022",0,,0,,1,Lime
+Alpharetta,GA,"Alpharetta, GA","2,023",1,Parkway at Avalon,0,,0,
+Columbus,OH,"Columbus, OH","2,018",79,COGO,0,,2,"Bird, Lime"
+San Antonio,TX,"San Antonio, TX","2,016",59,San Antonio B-cycle,0,,0,
+Asbury Park,NJ,"Asbury Park, NJ","2,026",0,,0,,1,Veo
+Washington,DC,"Washington, DC","2,024",778,Capital Bikeshare,2,"Jump (acquired by Lime 05/2020), Veo",3,"Lime, Spin, Veo"
+Germantown,MD,"Germantown, MD","2,021",0,,0,,1,Bird
+Oklahoma City,OK,"Oklahoma City, OK","2,022",0,,0,,1,Lime
+Salt Lake City,UT,"Salt Lake City, UT","2,023",48,GreenBikes,0,,2,"Lime, Spin"
+Boise,ID,"Boise, ID","2,025",0,,1,Lime,1,Lime
+El Paso,TX,"El Paso, TX","2,018",16,El Paso B-cycle,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,021",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Woodinville,WA,"Woodinville, WA","2,025",0,,1,Lime,1,Lime
+St Petersburg,FL,"St Petersburg, FL","2,023",0,,1,Lime,1,Veo
+Town Center,GA,"Town Center, GA","2,024",6,Tandem mobility,0,,0,
+Dublin,OH,"Dublin, OH","2,025",0,,1,Veo,1,Veo
+Providence,RI,"Providence, RI","2,024",0,,3,"Spin (e-bike), Spin, Veo",2,"Spin, Veo"
+Ashland,OR,"Ashland, OR","2,018",11,Zagster Jackson County,0,,0,
+West Valley City,UT,"West Valley City, UT","2,020",0,,0,,1,Lime
+Greensboro,NC,"Greensboro, NC","2,021",0,,0,,1,Blue Duck
+Nashville,TN,"Nashville, TN","2,019",35,Nashville B-cycle,1,Jump,4,"Bird, Bolt, Jump (acquired by Lime 05/2020), Lime"
+Fort Collins,CO,"Fort Collins, CO","2,021",0,,1,Spin (e-bike),1,Spin
+Hershey,PA,"Hershey, PA","2,021",0,,0,,0,
+Midland,MI,"Midland, MI","2,024",0,,0,,1,Bird
+Alexandria,VA,"Alexandria, VA","2,023",0,,1,Lime,2,"Bird, Lime"
+Rochester,MN,"Rochester, MN","2,026",0,,1,Lime,1,Lime
+Mankato,MN,"Mankato, MN","2,021",0,,0,,0,
+Tampa,FL,"Tampa, FL","2,016",61,Coast Bike Share,0,,0,
+Long Beach,CA,"Long Beach, CA","2,018",68,"Long Beach, CA Bikeshare",0,,5,"Bird, Lime, Razor, Skip, Spin"
+Gainesville,FL,"Gainesville, FL","2,026",0,,0,,2,"Spin, Veo"
+Bloomington,IN,"Bloomington, IN","2,025",0,,0,,1,Bird
+Laramie,WY,"Laramie, WY","2,025",0,,0,,1,Bird
+Green Bay,WI,"Green Bay, WI","2,022",0,,1,Bird,1,Bird
+Honolulu,HI,"Honolulu, HI","2,019",136,Hawaii Bikibike,0,,0,
+Conyers,GA,"Conyers, GA","2,024",3,2Wheel Fitness,0,,0,
+Miami,FL,"Miami, FL","2,025",162,Citi Bike Miami,0,,0,
+Austin,TX,"Austin, TX","2,023",79,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),2,"Bird, Lime"
+Albuquerque,NM,"Albuquerque, NM","2,025",0,,0,,1,Lime
+Everett,MA,"Everett, MA","2,019",0,,1,LimeBike,0,
+Ogden,UT,"Ogden, UT","2,020",0,,0,,1,Lime
+Colorado Springs,CO,"Colorado Springs, CO","2,025",0,,1,PikeRide,1,Lime
+San Mateo,CA,"San Mateo, CA","2,018",0,,1,LimeBike,0,
+Medford,OR,"Medford, OR","2,017",10,Zagster Jackson County,0,,0,
+Chapel Hill,NC,"Chapel Hill, NC","2,026",0,,0,,0,
+Blacksburg,VA,"Blacksburg, VA","2,022",0,,0,,0,
+Normandy Park,WA,"Normandy Park, WA","2,023",0,,0,,0,
+Southfield,MI,"Southfield, MI","2,018",9,Southfield City Centre Bikeshare,0,,0,
+Cumberland,GA,"Cumberland, GA","2,024",9,Cumberland Bike Share,0,,0,
+St Petersburg,FL,"St Petersburg, FL","2,020",0,,0,,1,Veo
+Tempe,AZ,"Tempe, AZ","2,023",0,,0,,1,Bird
+Columbus,IN,"Columbus, IN","2,019",0,,0,,0,
+Queens,NY,"Queens, NY","2,025",0,,0,,3,"Veo, Bird, Lime"
+Portland,ME,"Portland, ME","2,022",40,Portland Bikeshare,0,,0,
+Chicago,IL,"Chicago, IL","2,017",574,Divvy,0,,0,
+McAllen,TX,"McAllen, TX","2,017",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Atlanta,GA,"Atlanta, GA","2,017",113,Relay Bike Share,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,017",23,Broward B-cycle,0,,0,
+Redmond,WA,"Redmond, WA","2,023",0,,1,Lime,1,Lime
+Milton,MA,"Milton, MA","2,019",0,,1,LimeBike,0,
+Bismarck,ND,"Bismarck, ND","2,025",4,BisParks,0,,0,
+West Sacramento,CA,"West Sacramento, CA","2,020",0,,1,Lime,3,"Lime, Bird, Spin"
+Tucson,AZ,"Tucson, AZ","2,024",41,tugo,0,,1,Spin
+Ithaca,NY,"Ithaca, NY","2,019",0,,1,LimeBike,0,
+Lansing,MI,"Lansing, MI","2,023",0,,0,,1,Lime
+College Park,MD,"College Park, MD","2,026",0,,0,,1,Veoride
+Milwaukee,WI,"Milwaukee, WI","2,015",11,Bublr Bikes,0,,0,
+Fort Worth,TX,"Fort Worth, TX","2,016",46,Fort Worth B-cycle,0,,0,
+Albany,CA,"Albany, CA","2,024",0,,0,,1,Veo
+Noblesville,IN,"Noblesville, IN","2,018",2,Noblesville Bikeshare,0,,0,
+Chicago,IL,"Chicago, IL","2,022","1,366",Divvy,0,,4,"Divvy, Spin, Lime, LINK"
+Miami Shores,FL,"Miami Shores, FL","2,017",0,,1,LimeBike,0,
+West Springfield,MA,"West Springfield, MA","2,023",0,,0,,1,Bird
+New Haven,CT,"New Haven, CT","2,019",30,Bike New Haven,0,,0,
+Minneapolis,MN,"Minneapolis, MN","2,021",391,Nice Ride Minnesota (became partially dockless in 2018),0,,1,Lyft
+Indianapolis,IN,"Indianapolis, IN","2,022",48,Indiana Pacers Bikeshare,0,,3,"Bird, Lime, Veo"
+Valparaiso,IN,"Valparaiso, IN","2,018",11,Valpo Bike Share,0,,0,
+Cleveland,OH,"Cleveland, OH","2,019",0,,0,,4,"Bird, Lime, Veoride, Spin"
+Oakland,CA,"Oakland, CA","2,022",494,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,3,"LINK, Veo, Lime"
+Emeryville,CA,"Emeryville, CA","2,022",0,,0,,2,"Lime, Veo"
+Takoma Park,MD,"Takoma Park, MD","2,026",0,,1,Lime,1,Lime
+Rapid City,SD,"Rapid City, SD","2,017",2,Rapid City B-cycle,0,,0,
+Cleveland,OH,"Cleveland, OH","2,015",5,Zagster Cleveland,0,,0,
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,022",0,,1,Skootel,2,"KICK, Skootel"
+Lancaster,PA,"Lancaster, PA","2,021",19,Bike It Lancaster,0,,0,
+La Parguera,PR,"La Parguera, PR","2,022",0,,0,,1,Skootel
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,021",3,River Riders,0,,0,
+Montgomery,AL,"Montgomery, AL","2,025",14,Blue Bikes,0,,0,
+Gainesville,FL,"Gainesville, FL","2,016",4,Gainesville,0,,0,
+Boise,ID,"Boise, ID","2,015",31,Boise Green Bike,0,,0,
+North Bay Village,FL,"North Bay Village, FL","2,018",0,,1,LimeBike,0,
+Baltimore,MD,"Baltimore, MD","2,025",0,,2,"Lime, Spin",2,"Spin, Lime"
+Mayaguez,PR,"Mayaguez, PR","2,020",0,,0,,1,Skootel
+Tallahassee,FL,"Tallahassee, FL","2,019",0,,0,,3,"Bird, Spin, Veoride"
+Manhattan,KS,"Manhattan, KS","2,020",0,,0,,1,LINK
+Cedar Rapids,IA,"Cedar Rapids, IA","2,021",0,,1,Veoride,1,Veoride
+Syracuse,NY,"Syracuse, NY","2,020",0,,0,,0,
+Fort Smith,AR,"Fort Smith, AR","2,022",7,Ride for Smilies,0,,0,
+Kent,OH,"Kent, OH","2,022",0,,1,Spin,1,Spin
+Cumberland,GA,"Cumberland, GA","2,016",5,Smyrna Bike Share,0,,0,
+Fort Worth,TX,"Fort Worth, TX","2,019",46,Fort Worth B-cycle,0,,0,
+Montgomery County,MD,"Montgomery County, MD","2,025",0,,1,Lime,1,Lime
+Fortuna,CA,"Fortuna, CA","2,022",0,,0,,1,Bird
+Huntsville,AL,"Huntsville, AL","2,023",12,Huntsville Blue Bikes,0,,0,
+Rockville,MD,"Rockville, MD","2,019",0,,1,Lime,1,Lime
+Salina,KS,"Salina, KS","2,026",21,KANcycle,0,,0,
+Des Moines,IA,"Des Moines, IA","2,021",26,Des Moines B-cycle,0,,0,
+Santa Monica,CA,"Santa Monica, CA","2,021",0,,2,"Lyft, Veo",3,"Spin, Veo, Wheels (acquired by Helbiz 11/2022)"
+Norman,OK,"Norman, OK","2,019",0,,0,,1,Lime
+Grand Rapids,MI,"Grand Rapids, MI","2,020",0,,0,,1,Spin
+Duluth,MN,"Duluth, MN","2,025",0,,0,,1,Leaf
+Imperial Beach,CA,"Imperial Beach, CA","2,017",0,,1,LimeBike,0,
+Sandy,UT,"Sandy, UT","2,021",0,,0,,1,Lime
+Meadville,PA,"Meadville, PA","2,025",5,Meadville/Lake Wilhelm Bikeshare,0,,0,
+Plainfield,NJ,"Plainfield, NJ","2,019",0,,0,,0,
+Des Moines,IA,"Des Moines, IA","2,023",28,Des Moines B-cycle,0,,0,
+Bothell,WA,"Bothell, WA","2,021",0,,0,,1,Lime
+Wichita,KS,"Wichita, KS","2,025",47,Bikeshare ICT,0,,1,Veoride
+Denver,CO,"Denver, CO","2,019",87,Denver B-cycle,2,"Jump (acquired by Lime 05/2020), Lime",5,"Bird, Lime, Lyft, Razor, Spin"
+Concord,MA,"Concord, MA","2,026",4,Minuteman Bikeshare,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,026",0,,2,"Spin, Lime",2,"Spin, Lime"
+Columbus,OH,"Columbus, OH","2,022",97,COGO,0,,4,"Bird, Lime, LINK, Spin"
+Harrisonburg,VA,"Harrisonburg, VA","2,018",0,,0,,2,"Bird, Lime"
+San Antonio,TX,"San Antonio, TX","2,023",34,San Antonio B-cycle,0,,2,"Bird, Veo"
+Canton,OH,"Canton, OH","2,023",0,,0,,1,Spin
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,021",0,,0,,1,Lime
+Tulsa,OK,"Tulsa, OK","2,022",43,This Machine Tulsa,0,,1,Lime
+Dallas,TX,"Dallas, TX","2,025",0,,0,,3,"Spin, Lime, Bird"
+Watertown,MA,"Watertown, MA","2,018",0,,1,LimeBike,0,
+Kansas City,MO,"Kansas City, MO","2,020",0,,0,,3,"Bird, RideKC Scooter, Spin"
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,026",0,,1,Veoride,0,
+Valentine,NE,"Valentine, NE","2,025",1,Valentine Bcycle,0,,0,
+Fairfax,VA,"Fairfax, VA","2,021",0,,0,,3,"Bird, LINK, Lime"
+Manchester,NH,"Manchester, NH","2,019",8,Manchester,0,,0,
+Lancaster,PA,"Lancaster, PA","2,026",19,Bike It Lancaster,0,,0,
+Springfield,MO,"Springfield, MO","2,022",0,,0,,1,Bird
+Akron,OH,"Akron, OH","2,025",0,,0,,1,Spin
+Broomfield,CO,"Broomfield, CO","2,016",6,Westminster,0,,0,
+Carthage,MO,"Carthage, MO","2,023",0,,0,,1,Lime
+New Rochelle,NY,"New Rochelle, NY","2,024",0,,1,Veo,1,Veo
+Richmond,VA,"Richmond, VA","2,021",17,RVA Bike Share,0,,3,"Bird, Helbiz, Lime"
+Santa Barbara,CA,"Santa Barbara, CA","2,021",40,Santa Barbara Bcycle,0,,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,018",13,arborbike,0,,0,
+Sonoma and Marin County,CA,"Sonoma and Marin County, CA","2,025",116,Redwood Bikeshare,0,,0,
+Annapolis,MD,"Annapolis, MD","2,019",0,,1,Pace,0,
+Harrisburg,PA,"Harrisburg, PA","2,019",11,Harrisburg,0,,0,
+Decatur,AL,"Decatur, AL","2,023",3,Blue Bikes Decatur,0,,0,
+Columbia,MD,"Columbia, MD","2,020",9,Howard County Bikeshare,0,,0,
+Rochester,NY,"Rochester, NY","2,017",0,,1,Pace,0,
+Fort Smith,AR,"Fort Smith, AR","2,026",8,Ride for Smilies,0,,0,
+Fremont,CA,"Fremont, CA","2,019",0,,1,Eastbay (HOPR),1,HOPR
+Marlborough,MA,"Marlborough, MA","2,017",6,"City of Marlborough, MA",0,,0,
+Town Center,GA,"Town Center, GA","2,022",6,Tandem mobility,0,,0,
+Farmington,UT,"Farmington, UT","2,024",0,,0,,1,Lime
+Guaynabo,PR,"Guaynabo, PR","2,025",0,,0,,1,Skootel
+Lubbock,TX,"Lubbock, TX","2,026",0,,0,,1,Lime
+Harrisburg,PA,"Harrisburg, PA","2,026",10,SusqueCycle,0,,0,
+Spokane,WA,"Spokane, WA","2,024",0,,1,Lime,1,Lime
+Las Vegas,NV,"Las Vegas, NV","2,023",24,RTC Bikeshare,0,,0,
+Richmond,VA,"Richmond, VA","2,026",0,,0,,3,"Bird, Lime, Spin"
+Charleston,SC,"Charleston, SC","2,017",30,Holy Spokes,0,,0,
+Greensboro,NC,"Greensboro, NC","2,017",0,,1,LimeBike,0,
+Albany,NY,"Albany, NY","2,025",182,CDPHP,0,,0,
+Stillwater,OK,"Stillwater, OK","2,024",0,,0,,0,
+Los Angeles,CA,"Los Angeles, CA","2,022",219,Metro Bike Share Los Angeles,1,Veo,5,"Bird, Lime, LINK, Wheels (acquired by Helbiz 11/2022), Veo"
+Bloomington,IN,"Bloomington, IN","2,021",0,,2,"Bird, Lime",3,"Bird, Lime, Veo"
+Monrovia,CA,"Monrovia, CA","2,018",0,,1,LimeBike,0,
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,025",0,,0,,1,Lime
+St. Paul,MN,"St. Paul, MN","2,019",0,,2,"Lime, Spin",3,"Bird, Lime, Spin"
+Des Moines,IA,"Des Moines, IA","2,015",6,Des Moines B-cycle,0,,0,
+Minneapolis,MN,"Minneapolis, MN","2,026",0,,2,"Lime, Spin",2,"Lime, Spin"
+Manitou Springs,CO,"Manitou Springs, CO","2,024",0,,1,PikeRide,0,
+Huntsville,AL,"Huntsville, AL","2,021",12,Huntsville Blue Bikes,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,025",0,,1,Lime,1,Lime
+Tallahassee,FL,"Tallahassee, FL","2,024",0,,0,,1,Spin
+Colorado Springs,CO,"Colorado Springs, CO","2,021",0,,1,PikeRide,2,"Lime, Veo"
+Boise,ID,"Boise, ID","2,020",0,,0,,3,"Bird, Lime, Spin"
+Aventura,FL,"Aventura, FL","2,021",6,Aventura,0,,0,
+Nashville,TN,"Nashville, TN","2,015",31,Nashville B-cycle,0,,0,
+Valparaiso,IN,"Valparaiso, IN","2,024",11,Valpo Bike Share,0,,0,
+Guaynabo,PR,"Guaynabo, PR","2,020",0,,0,,1,Skootel
+St. Louis,MO,"St. Louis, MO","2,020",0,,0,,3,"Bird, Lime, Spin"
+Columbia,MO,"Columbia, MO","2,019",0,,0,,0,
+Neenah,WI,"Neenah, WI","2,022",0,,0,,1,Bird
+Alameda,CA,"Alameda, CA","2,018",0,,1,LimeBike,0,
+Spokane,WA,"Spokane, WA","2,019",0,,1,Lime,1,Lime
+Lubbock,TX,"Lubbock, TX","2,018",0,,0,,1,Lime
+Charlottesville,VA,"Charlottesville, VA","2,021",0,,1,Veoride,1,Veoride
+Medford,OR,"Medford, OR","2,018",11,Zagster Jackson County,0,,0,
+Raleigh,NC,"Raleigh, NC","2,022",33,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,2,"Lime, Spin"
+Greenville,SC,"Greenville, SC","2,024",12,Greenville B-cycle,0,,0,
+Hershey,PA,"Hershey, PA","2,026",0,,0,,0,
+West Hollywood,CA,"West Hollywood, CA","2,016",18,WeHo Pedals,0,,0,
+Austin,TX,"Austin, TX","2,019",71,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),6,"Bird, Jump, Lime, Spin, Wheels (acquired by Helbiz 11/2022), Lyft"
+Portland,ME,"Portland, ME","2,026",40,Portland Bikeshare,0,,0,
+Washington,DC,"Washington, DC","2,021",631,Capital Bikeshare,2,"Helbiz, Jump (acquired by Lime 05/2020)",5,"Bird, Helbiz, Lime, Lyft, Spin"
+South Miami,FL,"South Miami, FL","2,017",0,,1,Ofo,0,
+Albany,OR,"Albany, OR","2,023",0,,0,,0,
+Cincinnati,OH,"Cincinnati, OH","2,018",57,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Salem,MA,"Salem, MA","2,019",17,Salem,0,,0,
+Carmel,IN,"Carmel, IN","2,026",7,Carmel Bike Share,0,,0,
+Miami,FL,"Miami, FL","2,016",151,Citi Bike Miami,0,,0,
+Eugene,OR,"Eugene, OR","2,026",167,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Provo,UT,"Provo, UT","2,023",0,,0,,1,Bird
+Truckee,CA,"Truckee, CA","2,024",20,Truckee B-cycle,0,,0,
+East Lansing,MI,"East Lansing, MI","2,023",0,,0,,0,
+Dayton,OH,"Dayton, OH","2,023",32,Link Dayton B-cycle,0,,1,Spin
+Charlotte,NC,"Charlotte, NC","2,022",30,Charlotte B-cycle (became JoyRides Sep-2020),0,,2,"Bird, Lime"
+Pittsburgh,PA,"Pittsburgh, PA","2,024",60,Healthy Ride (became POGOH in 2022),0,,0,
+St Louis Park,MN,"St Louis Park, MN","2,021",0,,0,,1,Bird
+Fargo,ND,"Fargo, ND","2,019",11,Great Rides,0,,0,
+Cumberland,GA,"Cumberland, GA","2,019",5,Smyrna Bike Share,0,,0,
+Duluth,MN,"Duluth, MN","2,020",0,,0,,2,"Bird, Leaf"
+Miami,FL,"Miami, FL","2,021",120,Citi Bike Miami,0,,6,"Bird, Helbiz, Spin, Wheels, Bolt, Baus"
+Louisville,KY,"Louisville, KY","2,021",38,Lou Velo,0,,3,"Bird, Lime, Spin"
+Mobile,AL,"Mobile, AL","2,024",0,,0,,1,Lime
+Pittsfield,MA,"Pittsfield, MA","2,023",0,,0,,0,
+Salt Lake City,UT,"Salt Lake City, UT","2,025",65,GreenBikes,0,,2,"Lime, Spin"
+New Brunswick,NJ,"New Brunswick, NJ","2,023",0,,0,,0,
+Omaha,NE,"Omaha, NE","2,022",85,Heartland B-cycle,0,,1,Lime
+Madison,WI,"Madison, WI","2,018",44,Madison B-cycle,0,,0,
+Dallas,TX,"Dallas, TX","2,016",2,Fairpark B-cycle,0,,0,
+Bloomington,IL,"Bloomington, IL","2,017",9,Normal (Bikeshare 309),0,,0,
+Cincinnati,OH,"Cincinnati, OH","2,023",69,Cincy RedBike Bike,0,,2,"Bird, Lime"
+West Reading,PA,"West Reading, PA","2,024",4,WYOways,0,,0,
+Redding,CA,"Redding, CA","2,026",22,Redding Bikeshare,0,,0,
+Austin,TX,"Austin, TX","2,016",51,CapMetro Bikeshare (formerly Austin Metrobike),0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,016",37,Bike Chattanooga,0,,0,
+Kansas City,MO,"Kansas City, MO","2,025",0,,1,RideKc (now Bike Share KC),0,
+Arlington County,VA,"Arlington County, VA","2,020",0,,1,Lime,6,"Bird, Helbiz, Jump (acquired by Lime 05/2020), Lime, Razor, Skip"
+Des Moines,IA,"Des Moines, IA","2,019",22,Des Moines B-cycle,0,,0,
+Lansing,MI,"Lansing, MI","2,019",0,,0,,2,"Gotcha, Lime"
+Cincinnati,OH,"Cincinnati, OH","2,016",56,Cincy RedBike Bike,0,,0,
+Lubbock,TX,"Lubbock, TX","2,019",0,,0,,1,Lime
+Elkhart,IN,"Elkhart, IN","2,018",0,,0,,1,Lime
+Alpharetta,GA,"Alpharetta, GA","2,021",1,Parkway at Avalon,0,,0,
+La Parguera,PR,"La Parguera, PR","2,026",0,,0,,1,Skootel
+Montgomery County,MD,"Montgomery County, MD","2,023",0,,1,Lime,1,Lime
+Bend,OR,"Bend, OR","2,026",0,,1,Veo,0,
+Athens,GA,"Athens, GA","2,024",0,,0,,0,
+Duluth,MN,"Duluth, MN","2,021",0,,0,,2,"Bird, Leaf"
+Isla Vista,CA,"Isla Vista, CA","2,021",0,,0,,2,"Lime, Bird"
+Charlotte,NC,"Charlotte, NC","2,021",33,Charlotte B-cycle (became JoyRides Sep-2020),0,,3,"Bird, Lime, Spin"
+Omaha,NE,"Omaha, NE","2,017",35,Heartland B-cycle,0,,0,
+Menasha,WI,"Menasha, WI","2,023",0,,0,,0,
+West Palm Beach,FL,"West Palm Beach, FL","2,015",13,Sky Bike WPB,0,,0,
+El Paso,TX,"El Paso, TX","2,025",20,El Paso B-cycle,0,,0,
+Hampton,VA,"Hampton, VA","2,021",0,,0,,1,Lime
+New Rochelle,NY,"New Rochelle, NY","2,025",0,,1,Veo,1,Veo
+Houston,TX,"Houston, TX","2,016",43,Houston B-cycle,0,,0,
+Columbia,MD,"Columbia, MD","2,019",9,Howard County Bikeshare,0,,0,
+Rochester,NY,"Rochester, NY","2,026",0,,1,Veo,1,Veo
+Coffeyville,KS,"Coffeyville, KS","2,023",0,,0,,0,
+Keyport,NJ,"Keyport, NJ","2,019",0,,0,,0,
+Lancaster,PA,"Lancaster, PA","2,022",19,Bike It Lancaster,0,,0,
+Birmingham,AL,"Birmingham, AL","2,026",0,,1,Veo,1,Veo
+Las Vegas,NV,"Las Vegas, NV","2,018",21,RTC Bikeshare,0,,0,
+Rochester,NY,"Rochester, NY","2,024",0,,1,Veo,1,Veo
+Hailey,ID,"Hailey, ID","2,018",52,MR Bike Share,0,,0,
+Little Rock,AR,"Little Rock, AR","2,023",0,,0,,2,"Bird, Lime"
+Oxford,OH,"Oxford, OH","2,018",0,,0,,2,"Bird, Lime"
+Los Angeles,CA,"Los Angeles, CA","2,020",213,Metro Bike Share Los Angeles,0,,5,"Bird, Lime, Lyft, Spin, Wheels (acquired by Helbiz 11/2022)"
+Rochester,MI,"Rochester, MI","2,020",0,,0,,0,
+Belmont,MA,"Belmont, MA","2,018",0,,1,LimeBike,0,
+Lansing,MI,"Lansing, MI","2,018",0,,0,,0,
+Aspen,CO,"Aspen, CO","2,021",42,WE-cycle,0,,0,
+Corvallis,OR,"Corvallis, OR","2,026",0,,0,,0,
+Ponce,PR,"Ponce, PR","2,026",0,,0,,1,Skootel
+College Park,MD,"College Park, MD","2,016",19,College Park,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,015",71,Inde'go,0,,0,
+St George,UT,"St George, UT","2,024",0,,0,,1,Spin
+Westwood,CA,"Westwood, CA","2,021",0,,0,,0,
+Grand Junction,CO,"Grand Junction, CO","2,025",0,,0,,1,Lime
+Pensacola,FL,"Pensacola, FL","2,021",0,,0,,1,Bird
+Tampa,FL,"Tampa, FL","2,022",116,Coast Bike Share,1,Lime,3,"Jump (acquired by Lime 05/2020), Lime, Spin"
+Knoxville,TN,"Knoxville, TN","2,018",0,,1,Pace,0,
+Bozeman,MT,"Bozeman, MT","2,019",0,,0,,1,Blink Rides
+Athens,GA,"Athens, GA","2,023",0,,0,,0,
+El Cerrito,CA,"El Cerrito, CA","2,018",0,,0,,0,
+Aventura,FL,"Aventura, FL","2,016",5,Aventura,0,,0,
+Auburn,AL,"Auburn, AL","2,025",0,,0,,0,
+Milwaukee,WI,"Milwaukee, WI","2,025",120,Bublr Bikes,0,,1,Lime
+Topeka,KS,"Topeka, KS","2,018",204,Topeka Metro Bikes,0,,0,
+Manhattan,KS,"Manhattan, KS","2,025",0,,0,,1,Veo
+Columbia,MO,"Columbia, MO","2,025",0,,0,,0,
+Boston,MA,"Boston, MA","2,026",611,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Norman,OK,"Norman, OK","2,025",0,,1,Veo,1,Veo
+Dallas,TX,"Dallas, TX","2,024",0,,0,,3,"Spin, Lime, Bird"
+South Bend,IN,"South Bend, IN","2,019",0,,0,,0,
+Albuquerque,NM,"Albuquerque, NM","2,026",0,,0,,1,Lime
+San Antonio,TX,"San Antonio, TX","2,024",15,San Antonio B-cycle,0,,2,"Bird, Veo"
+San Jose,CA,"San Jose, CA","2,024",0,,0,,1,Spin
+Washington,DC,"Washington, DC","2,016",469,Capital Bikeshare,0,,0,
+Newark,NJ,"Newark, NJ","2,023",0,,2,"Veo, Bird (e-bike)",2,"Veo, Bird"
+Richmond,CA,"Richmond, CA","2,026",0,,1,Today,0,
+Spartanburg,SC,"Spartanburg, SC","2,017",5,Spartanburg B-cycle,0,,0,
+Carrollton,GA,"Carrollton, GA","2,017",10,Carrollton,0,,0,
+College Station,TX,"College Station, TX","2,022",0,,1,Veoride,1,Veo
+Raleigh,NC,"Raleigh, NC","2,021",30,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,3,"Bolt, Lime, Spin"
+Tulsa,OK,"Tulsa, OK","2,024",0,,0,,1,Lime
+Greeley,CO,"Greeley, CO","2,026",0,,0,,1,Spin
+Portland,ME,"Portland, ME","2,025",40,Portland Bikeshare,0,,0,
+Farmington,UT,"Farmington, UT","2,020",0,,0,,1,Lime
+Bronx,NY,"Bronx, NY","2,026",0,,0,,3,"Veo, Bird, Lime"
+Provo,UT,"Provo, UT","2,024",0,,0,,1,Bird
+Scottsdale,AZ,"Scottsdale, AZ","2,020",0,,0,,2,"Bird, Spin"
+Minneapolis,MN,"Minneapolis, MN","2,020",225,Nice Ride Minnesota (became partially dockless in 2018),0,,2,"Bird, Lyft"
+Fort Worth,TX,"Fort Worth, TX","2,024",0,,0,,0,
+Berkeley,CA,"Berkeley, CA","2,023",0,,1,Veo,1,Veo
+North Bay Village,FL,"North Bay Village, FL","2,017",0,,1,LimeBike,0,
+Cleveland,OH,"Cleveland, OH","2,021",0,,1,Lime,4,"Bird, Lime, LINK, Spin"
+Phoenix,AZ,"Phoenix, AZ","2,018",112,Grid,0,,0,
+El Paso,TX,"El Paso, TX","2,019",16,El Paso B-cycle,0,,0,
+Fort Pierce/Port St Lucie,FL,"Fort Pierce/Port St Lucie, FL","2,018",9,St Lucie County,0,,0,
+Sacramento,CA,"Sacramento, CA","2,019",0,,1,Jump (acquired by Lime 05/2020),2,"Jump, Lime"
+Town Center,GA,"Town Center, GA","2,020",6,Tandem mobility,0,,0,
+Charleston,SC,"Charleston, SC","2,021",31,Holy Spokes,0,,0,
+Grand Rapids,MI,"Grand Rapids, MI","2,021",0,,1,Lime,1,Lime
+Park City,UT,"Park City, UT","2,023",20,Summit Bike Share,0,,0,
+Raleigh,NC,"Raleigh, NC","2,026",0,,0,,2,"Lime, Spin"
+Rock Hill,SC,"Rock Hill, SC","2,019",5,Comporium,0,,0,
+Canyon,TX,"Canyon, TX","2,026",0,,0,,0,
+Jackson,WY,"Jackson, WY","2,018",17,START,0,,0,
+Bedford,MA,"Bedford, MA","2,018",0,,1,LimeBike,0,
+Rapid City,SD,"Rapid City, SD","2,016",2,Rapid City B-cycle,0,,0,
+Cedar Rapids,IA,"Cedar Rapids, IA","2,019",0,,1,Veoride,1,Veoride
+Louisville,KY,"Louisville, KY","2,017",27,Lou Velo,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,025",0,,0,,0,
+Bothell,WA,"Bothell, WA","2,023",0,,0,,1,Lime
+Philadelphia,PA,"Philadelphia, PA","2,019",133,Inde'go,0,,0,
+Tallahassee,FL,"Tallahassee, FL","2,020",0,,0,,2,"Spin, Veoride"
+St. Augustine,FL,"St. Augustine, FL","2,022",0,,0,,0,
+Bartlesville,OK,"Bartlesville, OK","2,022",0,,0,,2,"Lime, Bird"
+Asbury Park,NJ,"Asbury Park, NJ","2,025",0,,0,,1,Veo
+Seattle,WA,"Seattle, WA","2,024",0,,1,Jump (acquired by Lime 05/2020),1,Lime
+Syracuse,NY,"Syracuse, NY","2,021",0,,1,Veo,1,Veo
+Peoria,IL,"Peoria, IL","2,017",6,Peoria,0,,0,
+"San Juan (Rio Piedras, Condado)",PR,"San Juan (Rio Piedras, Condado), PR","2,023",0,,1,Skootel,2,"KICK, Skootel"
+Grand Rapids,MN,"Grand Rapids, MN","2,021",0,,0,,1,Bird
+Olathe,KS,"Olathe, KS","2,023",0,,0,,0,
+Seattle,WA,"Seattle, WA","2,018",0,,2,"Jump (acquired by Lime 05/2020), LimeBike",0,
+San Diego,CA,"San Diego, CA","2,019",0,,1,LimeBike,5,"Lime, Lyft, Razor, Wheels, Bird"
+Detroit,MI,"Detroit, MI","2,025",80,Mo Go,0,,1,Lime
+Albany,NY,"Albany, NY","2,021",75,CDPHP,0,,0,
+Scottsdale,AZ,"Scottsdale, AZ","2,025",0,,0,,2,"Bird, Lime"
+Burlington,VT,"Burlington, VT","2,024",0,,1,Bird,0,
+St. Paul,MN,"St. Paul, MN","2,020",0,,2,"Lime, Spin",3,"Bird, Lime, Spin"
+Alexandria,VA,"Alexandria, VA","2,026",0,,1,Lime,2,"Lime, GCOO"
+College Park,MD,"College Park, MD","2,018",24,College Park,0,,0,
+Marshfield,WI,"Marshfield, WI","2,022",4,Marshfield Community Bikeshare,0,,0,
+Dayton,OH,"Dayton, OH","2,019",27,Link Dayton B-cycle,0,,1,Spin
+Charlotte,NC,"Charlotte, NC","2,026",0,,2,"Bird, Lime",2,"Bird, Lime"
+Colorado Springs,CO,"Colorado Springs, CO","2,019",0,,1,PikeRide,0,
+South Bend,IN,"South Bend, IN","2,018",0,,1,LimeBike,1,Lime
+Spokane,WA,"Spokane, WA","2,026",0,,1,Lime,1,Lime
+Albany,NY,"Albany, NY","2,026",182,CDPHP,0,,0,
+Memphis,TN,"Memphis, TN","2,024",36,Explore,0,,2,"Bird, GCOO"
+Orem,UT,"Orem, UT","2,020",0,,0,,2,"Lime, LINK"
+Pittsburgh,PA,"Pittsburgh, PA","2,020",100,Healthy Ride (became POGOH in 2022),0,,0,
+Providence,RI,"Providence, RI","2,022",0,,3,"Spin (e-bike), Spin, Veo",2,"Spin, Veo"
+Fort Wayne,IN,"Fort Wayne, IN","2,019",0,,1,Veoride,1,Veoride
+Battle Creek,MI,"Battle Creek, MI","2,016",4,Battle Creek B-cycle,0,,0,
+Plano,TX,"Plano, TX","2,018",0,,0,,2,"Lime, Razor"
+Chapel Hill,NC,"Chapel Hill, NC","2,025",0,,0,,0,
+Toledo,OH,"Toledo, OH","2,020",0,,0,,1,Lime
+Tulsa,OK,"Tulsa, OK","2,021",31,This Machine Tulsa,0,,1,Lime
+Winston-Salem,NC,"Winston-Salem, NC","2,021",0,,0,,1,Spin
+Tampa,FL,"Tampa, FL","2,015",30,Coast Bike Share,0,,0,
+Kansas City,MO,"Kansas City, MO","2,021",0,,1,RideKc (now Bike Share KC),0,
+Amherst,MA,"Amherst, MA","2,018",54,ValleyBike,0,,0,
+Fort Lauderdale,FL,"Fort Lauderdale, FL","2,018",22,Broward B-cycle,0,,3,"Bird, Bolt, Lime"
+Roanoke,VA,"Roanoke, VA","2,018",17,Roanoke,0,,0,
+Appleton,WI,"Appleton, WI","2,021",0,,0,,1,Bird
+Fairfax,VA,"Fairfax, VA","2,020",0,,0,,2,"Bird, Lime"
+Manitowish Waters,WI,"Manitowish Waters, WI","2,023",1,River's Edge B-cycle,0,,0,
+Westwood,CA,"Westwood, CA","2,026",0,,0,,0,
+Ithaca,NY,"Ithaca, NY","2,025",0,,1,Ithaca Bikeshare,0,
+Bismarck,ND,"Bismarck, ND","2,026",4,BisParks,0,,0,
+Lexington,KY,"Lexington, KY","2,020",0,,1,Spin,1,Spin
+West Valley City,UT,"West Valley City, UT","2,022",0,,0,,1,Lime
+Chicago,IL,"Chicago, IL","2,016",582,Divvy,0,,0,
+Eugene,OR,"Eugene, OR","2,021",43,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Stillwater,OK,"Stillwater, OK","2,026",0,,0,,0,
+Wausau,WI,"Wausau, WI","2,024",2,Wausau Rides,0,,0,
+Auburn,AL,"Auburn, AL","2,018",0,,0,,0,
+Madison,WI,"Madison, WI","2,022",66,Madison B-cycle,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,025",0,,0,,1,Lime
+National City,CA,"National City, CA","2,019",0,,1,LimeBike,0,
+San Antonio,TX,"San Antonio, TX","2,015",54,San Antonio B-cycle,0,,0,
+Anniston,AL,"Anniston, AL","2,019",0,,0,,0,
+Austin,TX,"Austin, TX","2,021",76,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),4,"Bird, Lime, LINK, Wheels (acquired by Helbiz 11/2022)"
+Danville,VA,"Danville, VA","2,018",5,"City of Danville, VA",0,,0,
+Arcata,CA,"Arcata, CA","2,022",7,Humboldt Bike Share,0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,026",0,,1,Lime,1,Lime
+Mobile,AL,"Mobile, AL","2,019",0,,0,,1,Gotcha
+Queens,NY,"Queens, NY","2,024",0,,0,,3,"Veo, Bird, Lime"
+New Rochelle,NY,"New Rochelle, NY","2,021",0,,1,Veo,1,Veo
+Revere,MA,"Revere, MA","2,017",0,,1,Ofo,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,021",0,,0,,1,Spin
+San Ramon,CA,"San Ramon, CA","2,017",17,BriteBikes,0,,0,
+Isla Vista,CA,"Isla Vista, CA","2,025",0,,0,,2,"Lime, Bird"
+Alpharetta,GA,"Alpharetta, GA","2,017",1,Parkway at Avalon,0,,0,
+Encinitas,CA,"Encinitas, CA","2,022",20,Encinitas Bcycle,0,,0,
+Aspen,CO,"Aspen, CO","2,025",98,WE-cycle,0,,0,
+Lancaster,PA,"Lancaster, PA","2,017",19,Bike It Lancaster,0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,019",0,,1,Veoride,1,Spin
+St George,UT,"St George, UT","2,020",0,,0,,1,Spin
+Tempe,AZ,"Tempe, AZ","2,025",0,,0,,2,"Bird, Lime"
+Evans,GA,"Evans, GA","2,017",1,Columbia County B-cycle,0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,021",42,Bike Chattanooga,0,,0,
+Boulder,CO,"Boulder, CO","2,019",44,Boulder B-cycle,0,,0,
+Los Angeles,CA,"Los Angeles, CA","2,016",104,Metro Bike Share Los Angeles,0,,0,
+Culver City,CA,"Culver City, CA","2,023",0,,1,Bird,1,Bird
+Jefferson City,MO,"Jefferson City, MO","2,021",0,,0,,1,Bird
+Charleston,SC,"Charleston, SC","2,026",0,,1,Lime,0,
+North Tonawanda,NY,"North Tonawanda, NY","2,022",0,,0,,0,
+Charlottesville,VA,"Charlottesville, VA","2,023",0,,1,Veoride,1,Veoride
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,018",0,,1,Veoride,0,
+Denver,CO,"Denver, CO","2,023",0,,3,"Jump (acquired by Lime 05/2020), Lime, Lyft",2,"Lime, Lyft"
+Hamilton County,IN,"Hamilton County, IN","2,025",2,Strawtown Koteewi Park bikeshare,0,,0,
+Noblesville,IN,"Noblesville, IN","2,024",2,Noblesville Bikeshare,0,,0,
+Richmond,VA,"Richmond, VA","2,023",0,,0,,3,"Bird, Lime, Spin"
+Baltimore,MD,"Baltimore, MD","2,017",14,Baltimore Bikeshare,0,,0,
+Cleveland,OH,"Cleveland, OH","2,026",0,,2,"Bird, Veo",2,"Bird, Veo"
+Norfolk,VA,"Norfolk, VA","2,023",0,,1,Lime,1,Lime
+Milwaukee,WI,"Milwaukee, WI","2,021",86,Bublr Bikes,0,,0,
+San Antonio,TX,"San Antonio, TX","2,020",48,San Antonio B-cycle,0,,2,"Bird, Razor"
+Birmingham,AL,"Birmingham, AL","2,023",0,,2,"Veo, Lime",2,"Veo, Lime"
+Memphis,TN,"Memphis, TN","2,019",73,Explore,0,,3,"Bird, Ojo, Spin"
+Little Rock,AR,"Little Rock, AR","2,026",0,,0,,1,Lime
+Salisbury,MD,"Salisbury, MD","2,023",0,,0,,1,Bird
+New York,NY,"New York, NY","2,019",841,Citi Bike,0,,0,
+Portland,OR,"Portland, OR","2,017",142,BikeTown Portland,0,,0,
+Park City,UT,"Park City, UT","2,026",26,Summit Bike Share,0,,0,
+Orlando,FL,"Orlando, FL","2,024",0,,1,Lime,3,"Bird, Lime, Veo"
+Redwood,CA,"Redwood, CA","2,022",0,,0,,1,Bird
+Tucson,AZ,"Tucson, AZ","2,020",42,tugo,0,,1,Razor
+Fayetteville,AR,"Fayetteville, AR","2,022",0,,2,"Veoride, Spin",2,"Veo, Spin"
+Baton Rouge,LA,"Baton Rouge, LA","2,020",54,Gotcha,0,,0,
+Breckenridge,CO,"Breckenridge, CO","2,025",30,Breckenridge,0,,0,
+Blacksburg,VA,"Blacksburg, VA","2,021",13,ROAM NRV,0,,0,
+San Francisco,CA,"San Francisco, CA","2,018",409,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),2,"Jump, LimeBike",1,Skip
+San Jose,CA,"San Jose, CA","2,020",0,,0,,3,"Bird, Lime, Spin"
+Provo,UT,"Provo, UT","2,020",0,,0,,1,LINK
+Lone Tree,CO,"Lone Tree, CO","2,018",0,,0,,0,
+Coral Gables,FL,"Coral Gables, FL","2,020",0,,0,,2,"Bird, Spin"
+San German,PR,"San German, PR","2,019",0,,0,,1,Skootel
+Sacramento,CA,"Sacramento, CA","2,023",0,,1,Jump (acquired by Lime 05/2020),1,Lime
+Town Center,GA,"Town Center, GA","2,016",6,Zagster,0,,0,
+Durham,NC,"Durham, NC","2,021",0,,0,,4,"Bird, Bolt, Helbiz, Spin"
+Oswego,NY,"Oswego, NY","2,021",0,,0,,1,Bird
+Malden,MA,"Malden, MA","2,018",0,,1,LimeBike,0,
+Greensboro,NC,"Greensboro, NC","2,026",0,,0,,1,Bird
+Redmond,WA,"Redmond, WA","2,019",0,,1,Lime,1,Lime
+Springville,UT,"Springville, UT","2,021",0,,0,,1,LINK
+State College,PA,"State College, PA","2,024",0,,0,,0,
+St. Paul,MN,"St. Paul, MN","2,024",0,,2,"Lime, Spin",2,"Lime, Spin"
+Howard County,MD,"Howard County, MD","2,022",0,,0,,0,
+Jacksonville,FL,"Jacksonville, FL","2,023",0,,0,,2,"Lime, Bird"
+Burlington,VT,"Burlington, VT","2,020",16,Greenride,0,,0,
+Albert Lea,MN,"Albert Lea, MN","2,023",0,,0,,0,
+Canton,OH,"Canton, OH","2,025",0,,0,,1,Spin
+Carbondale,IL,"Carbondale, IL","2,022",0,,0,,0,
+Santa Cruz,CA,"Santa Cruz, CA","2,023",53,Santa Cruz B-cycle,0,,0,
+Aspen,CO,"Aspen, CO","2,018",43,WE-cycle,0,,0,
+Yonkers,NY,"Yonkers, NY","2,020",0,,0,,1,Bird
+Lexington,KY,"Lexington, KY","2,023",0,,1,Spin,1,Spin
+Ashland,OR,"Ashland, OR","2,017",10,Zagster Jackson County,0,,0,
+Blacksburg,VA,"Blacksburg, VA","2,018",12,ROAM NRV,0,,0,
+West Valley City,UT,"West Valley City, UT","2,019",0,,0,,1,Lime
+Lawrence,IN,"Lawrence, IN","2,024",2,Tour Lawrence,0,,0,
+Honolulu,HI,"Honolulu, HI","2,023",132,Hawaii Bikibike,0,,0,
+Tacoma,WA,"Tacoma, WA","2,022",0,,0,,1,Razor
+West Sacramento,CA,"West Sacramento, CA","2,024",0,,1,Lime,2,"Lime, Bird"
+Abilene,TX,"Abilene, TX","2,026",0,,0,,1,Bird
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,016",3,River Riders,0,,0,
+Ogden,UT,"Ogden, UT","2,019",0,,0,,1,Lime
+Kinston,NC,"Kinston, NC","2,021",0,,0,,1,Bird
+Laramie,WY,"Laramie, WY","2,022",0,,0,,1,Bird
+Miami,FL,"Miami, FL","2,026",163,Citi Bike Miami,0,,0,
+Albany,NY,"Albany, NY","2,017",74,CDPHP,0,,0,
+Oswego,NY,"Oswego, NY","2,023",0,,0,,1,Bird
+McAllen,TX,"McAllen, TX","2,021",17,McAllen B-cycle (RGV B-cycle),0,,0,
+Lakeland,FL,"Lakeland, FL","2,015",7,Swan City Cycle,0,,0,
+San Marcos,TX,"San Marcos, TX","2,019",0,,1,Veoride,0,
+Mesa,AZ,"Mesa, AZ","2,018",0,,1,LimeBike,0,
+Takoma Park,MD,"Takoma Park, MD","2,022",0,,1,Lime,1,Lime
+Boise,ID,"Boise, ID","2,019",101,Boise Green Bike,0,,3,"Bird, Lime, Spin"
+San Diego,CA,"San Diego, CA","2,015",79,DiscoverBike (was DecoBike in 2016 and 2017),0,,0,
+Grand Rapids,MI,"Grand Rapids, MI","2,025",0,,1,Lime,1,Lime
+Norman,OK,"Norman, OK","2,022",0,,1,Veo,1,Veo
+Carmel,IN,"Carmel, IN","2,017",13,Carmel Bike Share,0,,0,
+Santa Monica,CA,"Santa Monica, CA","2,026",0,,1,Veo,2,"Veo, Bird"
+Dearborn,MI,"Dearborn, MI","2,018",14,Dearborn,0,,0,
+Austin,TX,"Austin, TX","2,026",86,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),2,"Bird, Lime"
+Plano,TX,"Plano, TX","2,023",0,,0,,1,Lime
+Danville,VA,"Danville, VA","2,026",6,Danville Rides,0,,0,
+Spokane,WA,"Spokane, WA","2,018",0,,1,Lime,1,Lime
+Milwaukee,WI,"Milwaukee, WI","2,017",86,Bublr Bikes,0,,0,
+Southfield,MI,"Southfield, MI","2,017",9,Southfield City Centre Bikeshare,0,,0,
+Isla Vista,CA,"Isla Vista, CA","2,018",0,,0,,2,"Lime, Bird"
+Arcata,CA,"Arcata, CA","2,017",2,Humboldt Bike Share,0,,0,
+Lincoln,NE,"Lincoln, NE","2,024",21,BikeLNK,0,,2,"Lime, Bird"
+Baltimore,MD,"Baltimore, MD","2,021",0,,1,Jump (acquired by Lime 05/2020),3,"Lime, LINK, Spin"
+Wausau,WI,"Wausau, WI","2,019",2,Wausau Rides,0,,0,
+Atlanta,GA,"Atlanta, GA","2,020",114,Relay Bike Share,1,Helbiz,4,"Bird, Helbiz, Spin, Veo"
+Tulsa,OK,"Tulsa, OK","2,017",3,Townies,0,,0,
+West Valley City,UT,"West Valley City, UT","2,026",0,,0,,1,Lime
+Chicago,IL,"Chicago, IL","2,020",612,Divvy,0,,0,
+Yonkers,NY,"Yonkers, NY","2,019",0,,1,LimeBike,0,
+Mayaguez,PR,"Mayaguez, PR","2,024",0,,0,,1,Skootel
+Santa Cruz,CA,"Santa Cruz, CA","2,024",100,Santa Cruz B-cycle,0,,0,
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,025",3,River Riders,0,,0,
+Grand Junction,CO,"Grand Junction, CO","2,026",0,,0,,1,Lime
+Westwood,CA,"Westwood, CA","2,022",0,,0,,0,
+Philadelphia,PA,"Philadelphia, PA","2,023",223,Inde'go,0,,0,
+Charlotte,NC,"Charlotte, NC","2,017",26,Charlotte B-cycle (became JoyRides Sep-2020),5,"LimeBike, MoBike, Ofo, Spin, Vbikes",0,
+Dayton,OH,"Dayton, OH","2,022",37,Link Dayton B-cycle,0,,1,Spin
+Fort Worth,TX,"Fort Worth, TX","2,015",35,Fort Worth B-cycle,0,,0,
+Eugene,OR,"Eugene, OR","2,025",162,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Norfolk,VA,"Norfolk, VA","2,026",0,,1,Lime,1,Lime
+Madison,WI,"Madison, WI","2,026",108,Madison B-cycle,0,,0,
+Littleton,CO,"Littleton, CO","2,021",0,,0,,1,Bird
+Lawrence,IN,"Lawrence, IN","2,025",2,Tour Lawrence,0,,0,
+Denver,CO,"Denver, CO","2,015",84,Denver B-cycle,0,,0,
+Tuscaloosa,AL,"Tuscaloosa, AL","2,023",0,,0,,0,
+West Springfield,MA,"West Springfield, MA","2,022",0,,0,,1,Bird
+Salem,MA,"Salem, MA","2,018",17,Salem,0,,0,
+Ann Arbor,MI,"Ann Arbor, MI","2,017",13,arborbike,0,,0,
+Long Beach,CA,"Long Beach, CA","2,024",100,"Long Beach, CA Bikeshare",0,,3,"Bird, Lime, Veo"
+Guaynabo,PR,"Guaynabo, PR","2,024",0,,0,,1,Skootel
+Valparaiso,IN,"Valparaiso, IN","2,017",11,Valpo Bike Share,0,,0,
+Santa Barbara,CA,"Santa Barbara, CA","2,018",0,,0,,2,"Bird, Lime"
+Emeryville,CA,"Emeryville, CA","2,023",0,,0,,2,"Lime, Veo"
+Carthage,MO,"Carthage, MO","2,022",0,,0,,1,Lime
+Normandy Park,WA,"Normandy Park, WA","2,022",0,,0,,1,Bird
+Mobile,AL,"Mobile, AL","2,023",0,,0,,1,Lime
+Cincinnati,OH,"Cincinnati, OH","2,026",79,Cincy RedBike Bike,0,,2,"Bird, Lime"
+Highland Park,NJ,"Highland Park, NJ","2,023",0,,0,,1,Veo
+Decatur,AL,"Decatur, AL","2,024",3,Blue Bikes Decatur,0,,0,
+Oklahoma City,OK,"Oklahoma City, OK","2,021",0,,0,,2,"Helbiz, Lime"
+Indianapolis,IN,"Indianapolis, IN","2,017",29,Indiana Pacers Bikeshare,0,,0,
+Toledo,OH,"Toledo, OH","2,023",0,,1,Veo,1,Veo
+Hoboken,NJ,"Hoboken, NJ","2,017",67,Hudson Bike Share (now part of CitiBike),0,,0,
+Boulder,CO,"Boulder, CO","2,023",54,Boulder B-cycle,0,,1,Lime
+Nashville,TN,"Nashville, TN","2,022",34,Nashville B-cycle,3,"Lime, Spin, Bird",2,"Bird, Lime"
+Lawrence,KS,"Lawrence, KS","2,019",0,,1,Veoride,0,
+Salina,KS,"Salina, KS","2,019",16,KANcycle,0,,0,
+Oakland,CA,"Oakland, CA","2,018",409,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Bird, Lime"
+San Antonio,TX,"San Antonio, TX","2,019",64,San Antonio B-cycle,0,,3,"Bird, Lime, Razor"
+Greensboro,NC,"Greensboro, NC","2,020",0,,0,,1,Lime
+Lubbock,TX,"Lubbock, TX","2,025",0,,0,,1,Lime
+Akron,OH,"Akron, OH","2,021",0,,0,,1,Spin
+Mountain View,CA,"Mountain View, CA","2,018",0,,1,LimeBike,0,
+Huntsville,AL,"Huntsville, AL","2,024",12,Huntsville Blue Bikes,0,,0,
+Lansing,MI,"Lansing, MI","2,026",0,,0,,1,Lime
+Eugene,OR,"Eugene, OR","2,020",43,"Eugene (JUMP, operator of Eugene bikeshare, acquired by LIME 06/2020)",0,,0,
+Fort Collins,CO,"Fort Collins, CO","2,016",20,Fort Collins Bike Share (became PACE dockless in 2018),0,,0,
+Kansas City,MO,"Kansas City, MO","2,016",33,Kansas City B-cycle,0,,0,
+Bloomington,IN,"Bloomington, IN","2,020",0,,2,"Bird, Lime",3,"Bird, Lime, Veo"
+Salt Lake City,UT,"Salt Lake City, UT","2,019",34,GreenBikes,0,,3,"Bird, Lime, Spin"
+Salina,KS,"Salina, KS","2,021",19,KANcycle,0,,0,
+Hershey,PA,"Hershey, PA","2,020",0,,0,,0,
+Long Beach,NY,"Long Beach, NY","2,017",11,"Sobi Long Beach, NY",0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,024",0,,1,PikeRide,1,Lime
+West Palm Beach,FL,"West Palm Beach, FL","2,018",15,Sky Bike WPB,0,,0,
+Champaign-Urbana,IL,"Champaign-Urbana, IL","2,022",0,,1,Veoride,0,
+Orlando,FL,"Orlando, FL","2,020",0,,1,HOPR,4,"Bird, Lime, Lynx, Wheels (acquired by Helbiz 11/2022)"
+Arcata,CA,"Arcata, CA","2,023",7,Humboldt Bike Share,0,,0,
+Reno,NV,"Reno, NV","2,018",0,,0,,0,
+Chattanooga,TN,"Chattanooga, TN","2,026",43,Bike Chattanooga,0,,1,Bike Chattanooga
+Sacramento,CA,"Sacramento, CA","2,026",0,,0,,1,Lime
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,020",0,,0,,1,Lime
+Tempe,AZ,"Tempe, AZ","2,018",0,,2,"LimeBike, Ofo",3,"Bird, Lime, Razor"
+San Francisco,CA,"San Francisco, CA","2,022",494,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,3,"Lime, Spin, Bird"
+San Francisco,CA,"San Francisco, CA","2,025",584,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Lime, Spin"
+Birmingham,AL,"Birmingham, AL","2,018",37,Zyp BikeShare,0,,0,
+Fortuna,CA,"Fortuna, CA","2,021",0,,0,,1,Bird
+Redmond,WA,"Redmond, WA","2,022",0,,1,Lime,1,Lime
+Alameda,CA,"Alameda, CA","2,017",0,,1,LimeBike,0,
+Baton Rouge,LA,"Baton Rouge, LA","2,025",53,Baton Rouge Bikeshare (We Bike BR),0,,0,
+Carmel,IN,"Carmel, IN","2,018",14,Carmel Bike Share,0,,0,
+McAllen,TX,"McAllen, TX","2,016",8,McAllen B-cycle (RGV B-cycle),0,,0,
+Culver City,CA,"Culver City, CA","2,020",0,,0,,1,Wheels (acquired by Helbiz 11/2022)
+Valentine,NE,"Valentine, NE","2,020",1,Valentine Bcycle,0,,0,
+Raleigh,NC,"Raleigh, NC","2,019",30,Citrix Bikeshare (became Cardinal bikeshare in May-2022),0,,1,Gotcha
+West Hollywood,CA,"West Hollywood, CA","2,019",0,,0,,0,
+Charleston,SC,"Charleston, SC","2,020",31,Holy Spokes,0,,0,
+New York,NY,"New York, NY","2,023","1,954",Citi Bike,0,,0,
+Albany,OR,"Albany, OR","2,022",0,,0,,1,Bird
+Burlington,VT,"Burlington, VT","2,023",0,,1,Bird,0,
+Aventura,FL,"Aventura, FL","2,025",5,Aventura,0,,0,
+Santa Barbara,CA,"Santa Barbara, CA","2,026",103,Santa Barbara Bcycle,0,,0,
+Truckee,CA,"Truckee, CA","2,023",18,Truckee B-cycle,0,,0,
+Goodyear,AZ,"Goodyear, AZ","2,023",0,,0,,1,Bird
+Carmel,IN,"Carmel, IN","2,025",6,Carmel Bike Share,0,,0,
+Oakland,CA,"Oakland, CA","2,023",517,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,2,"Veo, Lime"
+Longmont,CO,"Longmont, CO","2,026",5,Longmont,0,,0,
+Fargo,ND,"Fargo, ND","2,018",11,Great Rides,0,,0,
+Portland,OR,"Portland, OR","2,021",194,BikeTown Portland,0,,5,"Bird, Bolt, Lime, Razor, Spin"
+Lehi,UT,"Lehi, UT","2,023",0,,0,,1,Lime
+Columbus,OH,"Columbus, OH","2,017",46,COGO,0,,0,
+New Ulm,MN,"New Ulm, MN","2,026",0,,0,,1,Levy
+Lexington,KY,"Lexington, KY","2,021",0,,1,Spin,1,Spin
+Washington,DC,"Washington, DC","2,025",814,Capital Bikeshare,2,"Jump (acquired by Lime 05/2020), Veo",2,"Lime, Veo"
+Asbury Park,NJ,"Asbury Park, NJ","2,023",0,,0,,0,
+Carbondale,IL,"Carbondale, IL","2,026",0,,0,,0,
+North Bethesda,MD,"North Bethesda, MD","2,020",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Conyers,GA,"Conyers, GA","2,025",3,2Wheel Fitness,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,020",0,,1,Lime,4,"Bird, Lime, Lyft, Spin"
+Charlotte,NC,"Charlotte, NC","2,025",0,,2,"Bird, Lime",2,"Bird, Lime"
+Harrisburg,PA,"Harrisburg, PA","2,018",11,Harrisburg,0,,0,
+Boulder,CO,"Boulder, CO","2,018",44,Boulder B-cycle,0,,0,
+Rochester,MN,"Rochester, MN","2,020",0,,0,,1,Lime
+Farmington,UT,"Farmington, UT","2,023",0,,0,,1,Lime
+Abilene,TX,"Abilene, TX","2,024",0,,0,,1,Bird
+Lafayette,IN,"Lafayette, IN","2,019",0,,0,,0,
+Spokane,WA,"Spokane, WA","2,023",0,,0,,0,
+Pittsfield,MA,"Pittsfield, MA","2,022",0,,0,,1,Bird
+Savannah,GA,"Savannah, GA","2,015",2,CAT B-cycle,0,,0,
+Ithaca,NY,"Ithaca, NY","2,022",0,,1,Ithaca Bikeshare,0,
+Key Biscayne,FL,"Key Biscayne, FL","2,017",0,,1,LimeBike,0,
+Gaithersburg,MD,"Gaithersburg, MD","2,022",0,,1,Lime,2,"Bird, Lime"
+Ogden,UT,"Ogden, UT","2,023",0,,0,,1,Lime
+Waterloo,IA,"Waterloo, IA","2,021",0,,0,,1,Helbiz
+Boise,ID,"Boise, ID","2,023",0,,1,Lime,1,Lime
+Midland,MI,"Midland, MI","2,023",0,,0,,1,Bird
+Watertown,MA,"Watertown, MA","2,019",0,,1,LimeBike,0,
+San Marcos,TX,"San Marcos, TX","2,024",0,,0,,1,Spin
+Lincoln,NE,"Lincoln, NE","2,022",21,BikeLNK,0,,2,"Lime, Bird"
+Sandy,UT,"Sandy, UT","2,024",0,,0,,1,Lime
+Norman,OK,"Norman, OK","2,018",0,,0,,2,"Bird, Lime"
+Phoenix,AZ,"Phoenix, AZ","2,025",0,,2,"Spin, Lime",2,"Spin, Lime"
+Bloomington,IN,"Bloomington, IN","2,026",0,,0,,1,Bird
+Santa Monica,CA,"Santa Monica, CA","2,022",0,,1,Veo,3,"Spin, Veo, Wheels (acquired by Helbiz 11/2022)"
+Wichita,KS,"Wichita, KS","2,024",47,Bikeshare ICT,0,,1,Veoride
+Meadville,PA,"Meadville, PA","2,024",5,Meadville/Lake Wilhelm Bikeshare,0,,0,
+Malden,MA,"Malden, MA","2,017",0,,1,Ofo,0,
+Denver,CO,"Denver, CO","2,020",0,,2,"Jump (acquired by Lime 05/2020), Lime",5,"Bird, Lime, Lyft, Razor, Spin"
+Rochester,MI,"Rochester, MI","2,019",0,,0,,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,024",0,,0,,1,Lime
+Arvada,CO,"Arvada, CO","2,022",0,,0,,1,Bird
+Atlanta,GA,"Atlanta, GA","2,024",0,,1,Lime,1,Lime
+Valparaiso,IN,"Valparaiso, IN","2,023",11,Valpo Bike Share,0,,0,
+Pocatello,ID,"Pocatello, ID","2,023",0,,0,,0,
+Aurora,IL,"Aurora, IL","2,016",3,Aurora,0,,0,
+Columbia,MO,"Columbia, MO","2,021",0,,0,,1,Bird
+Wauwatosa,WI,"Wauwatosa, WI","2,024",0,,0,,1,Lime
+Boston,MA,"Boston, MA","2,022",434,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Charlottesville,VA,"Charlottesville, VA","2,020",0,,1,Veoride,1,Veoride
+Richmond,VA,"Richmond, VA","2,020",16,RVA Bike Share,0,,2,"Bird, Bolt"
+Omaha,NE,"Omaha, NE","2,016",35,Heartland B-cycle,0,,0,
+Washington,DC,"Washington, DC","2,015",354,Capital Bikeshare,0,,0,
+Greenville,SC,"Greenville, SC","2,023",12,Greenville B-cycle,0,,0,
+Houston,TX,"Houston, TX","2,021",130,Houston B-cycle,0,,0,
+South Lake Tahoe,CA,"South Lake Tahoe, CA","2,026",0,,0,,1,Lime
+East Lansing,MI,"East Lansing, MI","2,022",0,,0,,0,
+Greenville,SC,"Greenville, SC","2,021",8,Greenville B-cycle,0,,0,
+St. Louis,MO,"St. Louis, MO","2,019",0,,0,,3,"Bird, Lime, Spin"
+Springfield,MO,"Springfield, MO","2,023",0,,0,,2,"Bird, Eway"
+Pensacola,FL,"Pensacola, FL","2,025",0,,0,,0,
+St. Clair Shores,MI,"St. Clair Shores, MI","2,022",0,,0,,1,Bird
+Fort Collins,CO,"Fort Collins, CO","2,022",0,,1,Spin (e-bike),1,Spin
+Akron,OH,"Akron, OH","2,026",0,,0,,1,Spin
+Manhattan,KS,"Manhattan, KS","2,026",0,,0,,1,Veo
+Keyport,NJ,"Keyport, NJ","2,018",0,,1,LimeBike,0,
+Cincinnati,OH,"Cincinnati, OH","2,017",57,Cincy RedBike Bike,0,,0,
+Tampa,FL,"Tampa, FL","2,023",0,,1,Lime,1,Spin
+Hoboken,NJ,"Hoboken, NJ","2,015",28,Hudson Bike Share (now part of CitiBike),0,,0,
+Dublin,OH,"Dublin, OH","2,022",0,,0,,1,Bird
+Milwaukee,WI,"Milwaukee, WI","2,024",112,Bublr Bikes,0,,2,"Lime, Spin"
+Montgomery County,MD,"Montgomery County, MD","2,019",0,,1,Lime,3,"Bird, Lime, Lyft"
+Gainesville,FL,"Gainesville, FL","2,023",0,,0,,2,"Spin, Veo"
+Houston,TX,"Houston, TX","2,020",97,Houston B-cycle,0,,0,
+Cumberland,GA,"Cumberland, GA","2,020",9,Cumberland Bike Share,0,,0,
+Cleveland,OH,"Cleveland, OH","2,018",36,UH Bikes,0,,0,
+Omaha,NE,"Omaha, NE","2,021",79,Heartland B-cycle,0,,2,"Lime, Spin"
+New Haven,CT,"New Haven, CT","2,024",37,Ride New Haven,0,,0,
+Louisville,KY,"Louisville, KY","2,022",37,Lou Velo,0,,2,"Bird, Lime"
+Annapolis,MD,"Annapolis, MD","2,018",0,,1,Pace,0,
+Rochester,NY,"Rochester, NY","2,018",0,,1,Pace,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,017",8,Corpus Christi,0,,0,
+Boise,ID,"Boise, ID","2,026",0,,1,Lime,1,Lime
+Indianapolis,IN,"Indianapolis, IN","2,021",48,Indiana Pacers Bikeshare,0,,3,"Bird, Lime, Spin"
+Beverly Hills,CA,"Beverly Hills, CA","2,019",11,Beverly Hills Bikeshare,0,,0,
+Montgomery,AL,"Montgomery, AL","2,024",14,Blue Bikes,0,,0,
+Huntsville,AL,"Huntsville, AL","2,020",12,Huntsville Blue Bikes,0,,0,
+Corpus Christi,TX,"Corpus Christi, TX","2,019",8,Corpus Christi,0,,2,"Blue Duck, Lime"
+Long Beach,CA,"Long Beach, CA","2,019",68,"Long Beach, CA Bikeshare",0,,5,"Bird, Lime, Razor, Skip, Spin"
+Fremont,CA,"Fremont, CA","2,020",0,,1,Eastbay (HOPR),1,HOPR
+Atchison,KS,"Atchison, KS","2,022",0,,0,,0,
+Harrisburg,PA,"Harrisburg, PA","2,023",10,SusqueCycle,0,,0,
+Little Rock,AR,"Little Rock, AR","2,019",0,,0,,1,Lime
+Kent,OH,"Kent, OH","2,019",0,,0,,0,
+Boston,MA,"Boston, MA","2,017",195,Hubway (03/2018 re-launched as Blue Bikes),0,,0,
+Fayetteville,AR,"Fayetteville, AR","2,026",0,,2,"Veoride, Spin",2,"Veo, Spin"
+Nashville,TN,"Nashville, TN","2,026",36,Nashville B-cycle,3,"Lime, Spin, Bird",1,Bird
+Las Vegas,NV,"Las Vegas, NV","2,022",22,RTC Bikeshare,0,,0,
+Baltimore,MD,"Baltimore, MD","2,026",0,,2,"Lime, Spin",2,"Spin, Lime"
+Los Angeles,CA,"Los Angeles, CA","2,023",223,Metro Bike Share Los Angeles,1,Veo,4,"Bird, Lime, Veo, GCOO"
+Durham,NC,"Durham, NC","2,026",0,,0,,2,"Spin, Lime"
+Santa Monica,CA,"Santa Monica, CA","2,016",90,Breeze,0,,0,
+Austin,TX,"Austin, TX","2,020",74,CapMetro Bikeshare (formerly Austin Metrobike),1,Jump (acquired by Lime 05/2020),4,"Bird, Lime, Spin, Wheels (acquired by Helbiz 11/2022)"
+Cedar Rapids,IA,"Cedar Rapids, IA","2,022",0,,1,Veoride,1,Veoride
+Knoxville,TN,"Knoxville, TN","2,024",0,,0,,1,Lime
+Manitou Springs,CO,"Manitou Springs, CO","2,025",0,,1,PikeRide,0,
+Salina,KS,"Salina, KS","2,025",21,KANcycle,0,,0,
+Rochester,NY,"Rochester, NY","2,025",0,,1,Veo,1,Veo
+Plainfield,NJ,"Plainfield, NJ","2,018",0,,1,LimeBike,0,
+Green Bay,WI,"Green Bay, WI","2,021",0,,0,,1,Bird
+Oklahoma City,OK,"Oklahoma City, OK","2,017",8,Spokies,0,,0,
+Detroit,MI,"Detroit, MI","2,019",44,Mo Go,0,,4,"Bird, Boaz Bikes, Lime, Spin"
+Aventura,FL,"Aventura, FL","2,020",6,Aventura,0,,0,
+Colorado Springs,CO,"Colorado Springs, CO","2,020",0,,1,PikeRide,0,
+Sarasota,FL,"Sarasota, FL","2,023",0,,1,Veo,1,Veo
+Danville,VA,"Danville, VA","2,022",6,Danville Rides,0,,0,
+Phoenix,AZ,"Phoenix, AZ","2,021",0,,0,,2,"Razor, Spin"
+Tempe,AZ,"Tempe, AZ","2,022",0,,0,,2,"Bird, Spin"
+Winston-Salem,NC,"Winston-Salem, NC","2,026",0,,0,,1,Lime
+San Mateo,CA,"San Mateo, CA","2,017",15,Bay Bikes (became DOCKLESS Lime Bikes in 2018),0,,0,
+Richmond,CA,"Richmond, CA","2,022",0,,0,,0,
+Canton,OH,"Canton, OH","2,024",0,,0,,1,Spin
+Davis,CA,"Davis, CA","2,025",0,,1,Spin,1,Spin
+Fort Pierce/Port St Lucie,FL,"Fort Pierce/Port St Lucie, FL","2,022",0,,0,,0,
+Carmel,IN,"Carmel, IN","2,021",6,Carmel Bike Share,0,,0,
+Raleigh,NC,"Raleigh, NC","2,025",0,,0,,2,"Lime, Spin"
+Walnut Creek,CA,"Walnut Creek, CA","2,018",0,,1,LimeBike,0,
+Tucson,AZ,"Tucson, AZ","2,023",41,tugo,0,,1,Spin
+Bartlesville,OK,"Bartlesville, OK","2,021",0,,0,,2,"Lime, Bird"
+Alpharetta,GA,"Alpharetta, GA","2,024",1,Parkway at Avalon,0,,0,
+Washington,DC,"Washington, DC","2,020",596,Capital Bikeshare,1,Jump (acquired by Lime 05/2020),4,"Bird, Lime, Lyft, Spin"
+Edinburg,TX,"Edinburg, TX","2,022",0,,0,,1,Lime
+Valentine,NE,"Valentine, NE","2,024",1,Valentine Bcycle,0,,0,
+Needham,MA,"Needham, MA","2,018",0,,1,LimeBike,0,
+Fort Worth,TX,"Fort Worth, TX","2,020",45,Fort Worth B-cycle,0,,0,
+Albany,CA,"Albany, CA","2,023",0,,0,,1,Veo
+Mesa,AZ,"Mesa, AZ","2,019",0,,1,LimeBike,0,
+Medford,MA,"Medford, MA","2,019",0,,1,LimeBike,0,
+El Paso,TX,"El Paso, TX","2,015",8,El Paso B-cycle,0,,0,
+College Park,MD,"College Park, MD","2,017",23,College Park,0,,0,
+Chelsea,MA,"Chelsea, MA","2,017",0,,1,Ofo,0,
+Seattle,WA,"Seattle, WA","2,015",48,Pronto,0,,0,
+Pittsburgh,PA,"Pittsburgh, PA","2,023",42,Healthy Ride (became POGOH in 2022),0,,0,
+Klamath Falls,OR,"Klamath Falls, OR","2,022",0,,0,,1,Bird
+Minneapolis,MN,"Minneapolis, MN","2,024",0,,1,Lime,1,Lime
+Orem,UT,"Orem, UT","2,023",0,,0,,1,Lime
+Sonoma and Marin County,CA,"Sonoma and Marin County, CA","2,024",116,Redwood Bikeshare,0,,0,
+Buffalo,NY,"Buffalo, NY","2,019",57,Reddy Bikes,0,,0,
+Columbus,OH,"Columbus, OH","2,021",89,COGO,0,,4,"Bird, Lime, LINK, Spin"
+Miami,FL,"Miami, FL","2,020",157,Citi Bike Miami,0,,7,"Bird, Helbiz, Lyft, Spin, Wheels, Bolt, Baus"
+San Marcos,TX,"San Marcos, TX","2,018",0,,1,Veoride,0,
+Chattanooga,TN,"Chattanooga, TN","2,015",33,Bike Chattanooga,0,,0,
+Sandy,UT,"Sandy, UT","2,020",0,,0,,1,Lime
+San Diego,CA,"San Diego, CA","2,016",95,DiscoverBike (was DecoBike in 2016 and 2017),0,,0,
+College Place,WA,"College Place, WA","2,023",0,,0,,1,Bird
+New York,NY,"New York, NY","2,018",841,Citi Bike,0,,0,
+Silver Spring,MD,"Silver Spring, MD","2,024",0,,1,Lime,2,"Lime, Spin"
+Wisconsin Rapids,WI,"Wisconsin Rapids, WI","2,019",3,River Riders,0,,0,
+Fort Wayne,IN,"Fort Wayne, IN","2,023",0,,0,,0,
+Orlando,FL,"Orlando, FL","2,016",37,Juice,0,,0,
+Albuquerque,NM,"Albuquerque, NM","2,017",15,Bici (became PACE dockless in 2018),0,,0,
+Cumberland,GA,"Cumberland, GA","2,015",3,Smyrna Bike Share,0,,0,
+Mayaguez,PR,"Mayaguez, PR","2,019",0,,0,,1,Skootel
+College Station,TX,"College Station, TX","2,021",0,,1,Veoride,1,Veo
+Chicago,IL,"Chicago, IL","2,023","1,636",Divvy,0,,3,"Divvy, Spin, Lime"
+Town Center,GA,"Town Center, GA","2,025",6,Tandem mobility,0,,0,
+Roanoke,VA,"Roanoke, VA","2,021",0,,0,,1,Lime
+St Petersburg,FL,"St Petersburg, FL","2,024",0,,1,Lime,1,Veo
+Ypsilanti,MI,"Ypsilanti, MI","2,022",0,,0,,0,
+Bothell,WA,"Bothell, WA","2,020",0,,0,,1,Lime
+Faribault,MN,"Faribault, MN","2,022",0,,0,,1,Bird
+Albany,NY,"Albany, NY","2,022",97,CDPHP,0,,0,
+Pawtucket,RI,"Pawtucket, RI","2,025",0,,0,,0,
+Alexandria,VA,"Alexandria, VA","2,022",0,,1,Lime,3,"Bird, Lime, LINK"
+San Diego,CA,"San Diego, CA","2,023",0,,0,,0,
+Farmington,UT,"Farmington, UT","2,019",0,,0,,1,Lime
+Tampa,FL,"Tampa, FL","2,019",99,Coast Bike Share,0,,4,"Bird, Jump (acquired by Lime 05/2020), Lime, Spin"
+Buffalo,NY,"Buffalo, NY","2,024",124,Reddy Bikes,0,,0,
+St Augustine,FL,"St Augustine, FL","2,026",0,Drifters Bikeshare,0,,0,
+Hartford,CT,"Hartford, CT","2,023",0,,0,,0,
+Gaithersburg,MD,"Gaithersburg, MD","2,026",0,,0,,1,Bird
+Berkeley,CA,"Berkeley, CA","2,024",0,,1,Veo,2,"Veo, Lime"
+Des Moines,IA,"Des Moines, IA","2,024",30,Des Moines B-cycle,0,,0,
+San Francisco,CA,"San Francisco, CA","2,015",70,Bay Area BikeShare (became Ford GoBike 06/28/2017 then became Bay Wheels 06/2019),0,,0,
+Canyon,TX,"Canyon, TX","2,025",0,,0,,0,
+Wichita,KS,"Wichita, KS","2,020",47,Bikeshare ICT,0,,2,"Bird, Veoride"
+Fairfax,VA,"Fairfax, VA","2,023",0,,0,,2,"Bird, Lime"
+Scottsdale,AZ,"Scottsdale, AZ","2,021",0,,0,,2,"Bird, Spin"
+College Park,MD,"College Park, MD","2,022",0,,0,,1,Veoride
+Albuquerque,NM,"Albuquerque, NM","2,018",0,,1,Pace,0,
+Nashville,TN,"Nashville, TN","2,016",36,Nashville B-cycle,0,,0,
+Newburyport,MA,"Newburyport, MA","2,025",5,Port Bikeshare,0,,0,

@@ -1,95 +1,201 @@
 #include <iostream>
-#include <string>
 #include <fstream>
+#include <sstream>
+#include <vector>
+#include <string>
+
+
+
 using namespace std;
 
 struct SystemRecord{
     string city;
     string state;
     string cityState;
-    int year;
-    int dockCount;
-    int docklessCount;
-    int scooterCount;
+    int year = 0;
+
+    int dockCount = 0;
     string dockName;
+
+    int docklessCount = 0;
     string docklessName;
+
+    int scooterCount = 0;
     string scooterName;
+};
+
+struct CityStats {
+
+    int docked = 0;
+    int dockless = 0;
+    int scooters = 0;
+    int records = 0;
+
+    int total() const {
+        return docked + dockless + scooters;
+    }
+};
+
+struct YearStats {
+
+    int docked = 0;
+    int dockless = 0;
+    int scooters = 0;
+
+    int total() const {
+        return docked + dockless + scooters;
+    }
 };
 
 class Year {
     private:
-    int year = 0;
-    int totalStations = 0;
-    int newStations = 0;
-    Year* nextYear = nullptr;
-    Year* lastYear = nullptr;
+        int year;
+        YearStats stats;
 
+        Year* nextYear = nullptr;
+        Year* lastYear = nullptr;
+    
 public:
     //Constructor
-    Year(int anyYear, int stations, int newCount) : year(anyYear), totalStations(stations), newStations(newCount) {}
+   
+    Year(int y, YearStats s) : year(y), stats(s) {}
 
-    int getYear() {
+    int getYear() const {
         return year;
     }
-    int getStations() {
-        return totalStations;
-    }
-    int getNewStations() {
-        return newStations;
-    }
-    int getExistingStations() {
-        return totalStations - newStations;
+
+    YearStats getStats() const {
+        return stats;
     }
 
-    Year* getNextYear() {
+    Year* getNextYear() const {
         return nextYear;
     }
-    Year* getLastYear() {
+
+    Year* getLastYear() const {
         return lastYear;
     }
 
-    void setNextYear(Year* ny) {
-        nextYear = ny;
+    void setNextYear(Year* next) {
+        nextYear = next;
     }
 
-    void setLastYear(Year* ly) {
-        lastYear = ly;
+    void setLastYear(Year* last) {
+        lastYear = last;
     }
-
 };
-
 class GrowthList {
 private:
     Year* head = nullptr;
     Year* tail = nullptr;
 
 public:
-   void addYear(Year* newYear) {
-       if (head == nullptr) {
-           head = tail = newYear;
-           return;
-       }
 
-       while (newYear->getYear() > head->getYear()) {
-           Year* temp = newYear;
-       }
+    void addYear(Year* newYear) {
+        if (head == nullptr) {
+            head = tail = newYear;
+            return;
+        }
+        //was a while loop that didn't change condition could have 
+        //become an infinite loop
+        //Insert before head 
+        if (newYear->getYear() < head->getYear()) {
+            newYear->setNextYear(head);
+            head->setLastYear(newYear);
+            head = newYear;
+            return;
+        }
 
-       if (newYear->getYear() < head->getYear()) {
-           newYear->setNextYear(head);
-           head->setLastYear(newYear);
-           head = newYear;
-       }
 
-       Year* temp = head;
-       while (temp->getNextYear() != nullptr && temp->getYear() < newYear->getYear()) {
-           temp = temp->getNextYear();
-       }
+        //find insertion position
+        Year* current = head;
 
-       Year* yearAfter = temp->getNextYear();
-       temp->setNextYear(newYear);
-       newYear->setLastYear(temp);
-       newYear->setNextYear(yearAfter);
-   }
+        while (current != nullptr && current->getYear() < newYear->getYear()) {
+            current = current->getNextYear();
+        }
+
+        // insert at end 
+        if (current == nullptr) {
+            tail->setNextYear(newYear);
+            newYear->setLastYear(tail);
+            tail = newYear;
+            return;
+        }
+
+        //insert in middle 
+        Year* previous = current->getLastYear();
+
+        previous->setNextYear(newYear);
+        newYear->setLastYear(previous);
+
+        newYear->setNextYear(current);
+        current->setLastYear(newYear);
+    }
+
+    void display() const {
+
+        cout << "\n========== YEARLY DEPLOYMENT ==========\n";
+
+        Year* current = head;
+
+        while (current != nullptr) {
+            YearStats s = current->getStats();
+
+            cout << "Year: " << current->getYear()
+                << " | Docked: " << s.docked
+                << " | Dockless: " << s.dockless
+                << " | Scooters: " << s.scooters
+                << " | Total: " << s.total()
+                << '\n';
+
+            current = current->getNextYear();
+        }
+    }
+
+    ~GrowthList() {
+        Year* current = head;
+
+        while (current != nullptr) {
+            Year* next = current->getNextYear();
+            delete current;
+            current = next;
+        }
+    }
+};
+     
+vector<string> parseCSVLine(const string& line) {
+    vector<string> fields;
+    string field;
+    bool insideQuotes = false;
+
+    for (size_t i = 0; i < line.size(); i++) {
+        char c = line[i];
+
+        if (c == '"') {
+            if (insideQuotes && i + 1 < line.size()
+                && line[i + 1] == '"') {
+
+                field += '"';
+                i++;
+            }
+            else {
+                insideQuotes = !insideQuotes;
+            }
+        }
+        else if (c == ',' && !insideQuotes) {
+            fields.push_back(field);
+            field.clear();
+        }
+        else {
+            field += c;
+        }
+    }
+
+    fields.push_back(field);
+
+    return fields;
+}
+
 
 
 int main() {
