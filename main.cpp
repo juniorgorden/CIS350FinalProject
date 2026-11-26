@@ -32,4 +32,51 @@ public:
     Year* getLastYear() {
         return lastYear;
     }
+
+    void setNextYear(Year* ny) {
+        nextYear = ny;
+    }
+
+    void setLastYear(Year* ly) {
+        lastYear = ly;
+    }
+
 };
+
+class GrowthList {
+private:
+    Year* head = nullptr;
+    Year* tail = nullptr;
+
+public:
+   void addYear(Year* newYear) {
+       if (head == nullptr) {
+           head = tail = newYear;
+           return;
+       }
+
+       while (newYear->getYear() > head->getYear()) {
+           Year* temp = newYear;
+       }
+
+       if (newYear->getYear() < head->getYear()) {
+           newYear->setNextYear(head);
+           head->setLastYear(newYear);
+           head = newYear;
+       }
+
+       Year* temp = head;
+       while (temp->getNextYear() != nullptr && temp->getYear() < newYear->getYear()) {
+           temp = temp->getNextYear();
+       }
+
+       Year* yearAfter = temp->getNextYear();
+       temp->setNextYear(newYear);
+       newYear->setLastYear(temp);
+       newYear->setNextYear(yearAfter);
+   }
+
+
+int main() {
+}
+
