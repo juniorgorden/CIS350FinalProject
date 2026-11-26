@@ -208,7 +208,7 @@ int main() {
      getline(file, line);
 
      int shown = 0; //skip header
-     while (getline(file, line) && shown < 5) { //read data rows
+     while (getline(file, line) /*&& shown < 5*/) { //read data rows
          vector<string> f = parseCSVLine(line); // break the row into fields
          cout << f[3] << " | " //city
              << f[4] << " | "   //state
@@ -220,7 +220,7 @@ int main() {
              << f[15] << " | "  //docklessName
              << f[16] << " | "  //scooterCount
              << f[18] << endl;  //scooterName
-         shown++; //increment counter to stop at 5 (THIS  IS A TEST TRIAL) ------> we need to change it to n amount 
+        // shown++; //increment counter to stop at 5 (THIS  IS A TEST TRIAL) ------> we need to change it to n amount 
      }
      return 0;
 }
