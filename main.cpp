@@ -1,5 +1,19 @@
 #include <iostream>
+#include <string>
 using namespace std;
+
+struct SystemRecord{
+    string city;
+    string state;
+    string cityState;
+    int year;
+    int dockCount;
+    int docklessCount;
+    int scooterCount;
+    string dockName;
+    string docklessName;
+    string scooterName;
+};
 
 class Year {
     private:
