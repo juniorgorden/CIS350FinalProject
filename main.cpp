@@ -195,7 +195,7 @@ vector<string> parseCSVLine(const string& line) {
 
     return fields;
 }
-};
+
 
 
 int main() {
@@ -209,7 +209,7 @@ int main() {
 
      int shown = 0; //skip header
      while (getline(file, line) && shown < 5) { //read data rows
-         vector<string> f = splitLine(line); // break the row into fields
+         vector<string> f = parseCSVLine(line); // break the row into fields
          cout << f[3] << " | " //city
              << f[4] << " | "   //state
              << f[5] << " | "   //cityState
