@@ -195,7 +195,7 @@ vector<string> parseCSVLine(const string& line) {
 
     return fields;
 }
-
+};
 
 
 int main() {
