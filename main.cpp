@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <fstream>
 using namespace std;
 
 struct SystemRecord{
@@ -92,5 +93,15 @@ public:
 
 
 int main() {
+        ifstream file("bikeshare.csv");
+    if (!file) { // checks to see if file is available to get data
+        cout << "Could not open this file" << endl;
+        return 1;
+    }
+    string line;
+    getline(file, line);
+    cout << line << endl;
+
+    return 0;
 }
 
