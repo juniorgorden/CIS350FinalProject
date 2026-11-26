@@ -199,15 +199,29 @@ vector<string> parseCSVLine(const string& line) {
 
 
 int main() {
-        ifstream file("bikeshare.csv");
+    ifstream file("bikeshare.csv");
     if (!file) { // checks to see if file is available to get data
-        cout << "Could not open this file" << endl;
-        return 1;
-    }
-    string line;
-    getline(file, line);
-    cout << line << endl;
+         cout << "Could not open this file" << endl;
+         return 1;
+      }
+     string line;
+     getline(file, line);
 
-    return 0;
+     int shown = 0; //skip header
+     while (getline(file, line) && shown < 5) { //read data rows
+         vector<string> f = splitLine(line); // break the row into fields
+         cout << f[3] << " | " //city
+             << f[4] << " | "   //state
+             << f[5] << " | "   //cityState
+             << f[6] << " | "   //year
+             << f[9] << " | "   //dockCount
+             << f[12] << " | "  //dockName
+             << f[13] << " | "  //docklessCount
+             << f[15] << " | "  //docklessName
+             << f[16] << " | "  //scooterCount
+             << f[18] << endl;  //scooterName
+         shown++; //increment counter to stop at 5 (THIS  IS A TEST TRIAL) ------> we need to change it to n amount 
+     }
+     return 0;
 }
 
