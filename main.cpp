@@ -305,6 +305,16 @@ void printStats(const string& label, int year, const YearStats& s) { //prints on
         s.dockless << " | Scooters: " << s.scooters << " | Total: " << s.total() << endl;
 }
 
+void printAllYears(const vector<SystemRecord>& records, const map<int, YearStats>& stats) { //prints the stats for every year in the dataset to make sure the methods work for all years
+    for (const auto& entry : stats) { // go through every year in the map
+        int year = entry.first; //the year is the map's key
+
+        printStats("Map: ", year, entry.second); //Method 1
+        printStats("Scan:", year, statsForYearScan(records, year)); // Method 2
+        cout << endl;
+    }
+}
+
 int main() {
     
     vector<SystemRecord> records = loadRecords("bikeshare.csv"); // loads the file
@@ -312,12 +322,7 @@ int main() {
 
     map<int, YearStats> stats = StatsUsingMap(records); // prints using method 1
 
-    int year = 2021; //year we are searching for
-
-    //Testing to see if both methods provide the same data
-
-    printStats("Map: ", year, stats[year]); //look it up in the list mapping key to value
-    printStats("Scan:", year, statsForYearScan(records, year)); // scan for it in the list
+    printAllYears(records, stats); 
 
 
     //prints all data points, commented out for now so other print methods are easier to find in the output
