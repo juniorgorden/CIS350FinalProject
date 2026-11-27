@@ -3,7 +3,7 @@
 #include <sstream>
 #include <vector>
 #include <string>
-
+#include <map> // helps match year to stats with a lookup table
 
 
 using namespace std;
@@ -251,11 +251,76 @@ void printRecords(const vector<SystemRecord>& records, size_t index) {
     printRecords(records, index + 1); // handles everything after this record
 }
 
+bool containsName(const vector<string>& names, const string& name) { //returns true if name is somewhere in the list of names, checking each name one at a time
+    for (const string& n : names) {
+        if (n == name) {
+            return true; // true if name was found in the list
+        }
+    }
+    return false; //false if name isnt in the list
+}
+
+//first method using a mapping function
+map<int, YearStats> StatsUsingMap(const vector<SystemRecord>& records) {
+    map<int, YearStats> stats; //year matched with totals for that year
+    map<int, vector<string>> dockedNames; // year matched with the list of distinct docked names
+
+    for(const SystemRecord& r :  records) { //looks at all records once
+        if (r.dockName != "") { //blank name means no docked system
+            if (!containsName(dockedNames[r.year], r.dockName)) { // if not in this years list yet add it
+                dockedNames[r.year].push_back(r.dockName); 
+            }
+        }
+        stats[r.year].dockless += r.docklessCount; // add this row's dockless systems
+        stats[r.year].scooters += r.scooterCount; // add this row's scooter  systems
+    }
+    for (auto& entry : dockedNames) { //docked total equals how many names each year has
+        stats[entry.first].docked = (int)entry.second.size();
+    }
+    return stats;
+}
+
+//second method using a scanning technique
+YearStats statsForYearScan(const vector<SystemRecord>& records, int year) {
+    YearStats result; //starts at 0 for entries
+    vector<string> dockedNames;
+
+    for (const SystemRecord& r : records) { //looks at every record one by one
+        if (r.year == year) { // records from the year we are searching for
+            if (r.dockName != "") { //name not blank
+                if (!containsName(dockedNames, r.dockName)) {
+                    dockedNames.push_back(r.dockName);
+                }
+            }
+            result.dockless += r.docklessCount;
+            result.scooters += r.scooterCount;
+        }
+    }
+    result.docked = (int)dockedNames.size();
+    return result;
+}
+
+void printStats(const string& label, int year, const YearStats& s) { //prints one line of statsd with its label
+    cout << label << " " << year << " | Docked: " << s.docked << " | Dockless: " << 
+        s.dockless << " | Scooters: " << s.scooters << " | Total: " << s.total() << endl;
+}
 
 int main() {
     
     vector<SystemRecord> records = loadRecords("bikeshare.csv"); // loads the file
     cout << "loaded " << records.size() << " records" << endl;
-    printRecords(records, 0); // start at the first index and print all records recursively untill all are printed
+
+    map<int, YearStats> stats = StatsUsingMap(records); // prints using method 1
+
+    int year = 2021; //year we are searching for
+
+    //Testing to see if both methods provide the same data
+
+    printStats("Map: ", year, stats[year]); //look it up in the list mapping key to value
+    printStats("Scan:", year, statsForYearScan(records, year)); // scan for it in the list
+
+
+    //prints all data points, commented out for now so other print methods are easier to find in the output
+    //printRecords(records, 0); // -----> all data is printed
     return 0;
 }
