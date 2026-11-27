@@ -8,7 +8,7 @@
 
 using namespace std;
 
-struct SystemRecord{
+struct SystemRecord {
     string city;
     string state;
     string cityState;
@@ -48,16 +48,16 @@ struct YearStats {
 };
 
 class Year {
-    private:
-        int year;
-        YearStats stats;
+private:
+    int year;
+    YearStats stats;
 
-        Year* nextYear = nullptr;
-        Year* lastYear = nullptr;
-    
+    Year* nextYear = nullptr;
+    Year* lastYear = nullptr;
+
 public:
     //Constructor
-   
+
     Year(int y, YearStats s) : year(y), stats(s) {}
 
     int getYear() const {
@@ -162,7 +162,7 @@ public:
         }
     }
 };
-     
+
 vector<string> parseCSVLine(const string& line) {
     vector<string> fields;
     string field;
@@ -196,32 +196,66 @@ vector<string> parseCSVLine(const string& line) {
     return fields;
 }
 
+int makeInt(const string& text) { //texts that look like 2,021 become 2021
+    string digits;  //stores digit characters
+
+    for (char c : text) { // this for loop will look at all characters and check if they are digits then keep it
+        if (c >= '0' && c <= '9') {
+            digits += c;
+        }
+    }
+    if (digits.empty()) { //if there is nothing left, the field is blank
+        return 0;
+    }
+    return stoi(digits); // changes the digits text to and int
+}
+
+vector<SystemRecord> loadRecords(const string& filename) { // reads all of the csv file and returns all rows as a system record and will be stored as a list
+    vector<SystemRecord> records;
+    ifstream file(filename);
+    if (!file) {
+        cout << "Could not open " << filename << endl;
+        return records;
+    }
+    string line; 
+    getline(file, line); //skip header
+
+    while (getline(file, line)) { //all data rows
+        vector<string> f = parseCSVLine(line); //breaks the row into seperate fields
+
+        SystemRecord r; // empty record to fill in
+        r.city = f[3];
+        r.state = f[4];
+        r.cityState = f[5];
+        r.year = makeInt(f[6]);
+        r.dockCount = makeInt(f[9]);
+        r.dockName = f[12];
+        r.docklessCount = makeInt(f[13]);
+        r.docklessName = f[15];
+        r.scooterCount = makeInt(f[16]);
+        r.scooterName = f[18];
+
+        records.push_back(r); // add to list
+    }
+    return records;
+}
+
+void printRecords(const vector<SystemRecord>& records, size_t index) {
+    if (index >= records.size()) { // if all records are listed and there are no more to output, stop the outputting
+        return;
+    }
+    const SystemRecord& r = records[index];
+    cout << index + 1 << ". " << r.cityState << " | " << r.year << " | " << r.dockCount << " | " << r.dockName << " | " <<
+        r.docklessCount << " | " << r.docklessName << " | " << r.scooterCount << " | " << r.scooterName << endl;
+
+    printRecords(records, index + 1); // handles everything after this record
+}
 
 
 int main() {
-    ifstream file("bikeshare.csv");
-    if (!file) { // checks to see if file is available to get data
-         cout << "Could not open this file" << endl;
-         return 1;
-      }
-     string line;
-     getline(file, line);
-
-     int shown = 0; //skip header
-     while (getline(file, line) /*&& shown < 5*/) { //read data rows
-         vector<string> f = parseCSVLine(line); // break the row into fields
-         cout << f[3] << " | " //city
-             << f[4] << " | "   //state
-             << f[5] << " | "   //cityState
-             << f[6] << " | "   //year
-             << f[9] << " | "   //dockCount
-             << f[12] << " | "  //dockName
-             << f[13] << " | "  //docklessCount
-             << f[15] << " | "  //docklessName
-             << f[16] << " | "  //scooterCount
-             << f[18] << endl;  //scooterName
-        // shown++; //increment counter to stop at 5 (THIS  IS A TEST TRIAL) ------> we need to change it to n amount 
-     }
-     return 0;
+    
+    vector<SystemRecord> records = loadRecords("bikeshare.csv"); // loads the file
+    cout << "loaded " << records.size() << " records" << endl;
+    printRecords(records, 0); // start at the first index and print all records recursively untill all are printed
+    return 0;
 }
-
