@@ -4,7 +4,7 @@
 #include <vector>
 #include <string>
 #include <map> // helps match year to stats with a lookup table
-
+#include <chrono> // to analyze time of data structures used
 
 using namespace std;
 
@@ -316,16 +316,29 @@ void printAllYears(const vector<SystemRecord>& records, const map<int, YearStats
 }
 
 int main() {
-    
+
+
     vector<SystemRecord> records = loadRecords("bikeshare.csv"); // loads the file
     cout << "loaded " << records.size() << " records" << endl;
 
+    auto startMapTimer = chrono::steady_clock::now(); //added timer for map
+
     map<int, YearStats> stats = StatsUsingMap(records); // prints using method 1
 
-    printAllYears(records, stats); 
+    auto endMapTimer = chrono::steady_clock::now();
+    auto startScanTimer = chrono::steady_clock::now(); //added timer for scan
 
+    printAllYears(records, stats);
+
+    auto endScanTimer = chrono::steady_clock::now();
 
     //prints all data points, commented out for now so other print methods are easier to find in the output
     //printRecords(records, 0); // -----> all data is printed
+
+    auto mapTimer = duration_cast<chrono::microseconds>(endMapTimer - startMapTimer); //calculates map time
+    auto scanTimer = duration_cast<chrono::microseconds>(endScanTimer - startScanTimer); //calculates scan time
+    cout << "Map time = " << mapTimer.count() << " microseconds" << endl; //prints map time
+    cout << "Scan time = " << scanTimer.count() << " microseconds" << endl; //prints scan time
+
     return 0;
 }
