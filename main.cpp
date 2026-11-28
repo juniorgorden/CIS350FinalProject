@@ -240,6 +240,21 @@ vector<SystemRecord> loadRecords(const string& filename) { // reads all of the c
     return records;
 }
 
+//Added function to add records to the SystemRecord vector.
+void insertRecord(vector<SystemRecord>& records, const SystemRecord& input) {
+
+    for (const SystemRecord& currentRecord : records) {
+
+        if (currentRecord.cityState == input.cityState && currentRecord.year == input.year
+            && currentRecord.dockCount == input.dockCount && currentRecord.docklessCount == input.docklessCount
+            && currentRecord.scooterCount == input.scooterCount && currentRecord.scooterName == input.scooterName) {
+            cout << "Record exists" << endl;
+            return;
+            } // Checks if a record already exists and if so will print a notification
+    }
+    records.push_back(input); //inserts new information if it does not exsist
+}
+
 void printRecords(const vector<SystemRecord>& records, size_t index) {
     if (index >= records.size()) { // if all records are listed and there are no more to output, stop the outputting
         return;
@@ -335,8 +350,8 @@ int main() {
     //prints all data points, commented out for now so other print methods are easier to find in the output
     //printRecords(records, 0); // -----> all data is printed
 
-    auto mapTimer = duration_cast<chrono::microseconds>(endMapTimer - startMapTimer); //calculates map time
-    auto scanTimer = duration_cast<chrono::microseconds>(endScanTimer - startScanTimer); //calculates scan time
+    auto mapTimer = chrono::duration_cast<chrono::microseconds>(endMapTimer - startMapTimer); //calculates map time
+    auto scanTimer = chrono::duration_cast<chrono::microseconds>(endScanTimer - startScanTimer); //calculates scan time
     cout << "Map time = " << mapTimer.count() << " microseconds" << endl; //prints map time
     cout << "Scan time = " << scanTimer.count() << " microseconds" << endl; //prints scan time
 
