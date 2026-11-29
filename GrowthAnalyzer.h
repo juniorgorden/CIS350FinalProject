@@ -6,7 +6,7 @@
 #include <map>
 #include <string>
 
-usign namespace std;
+using namespace std;
 
 class GrowthAnalyzer {
 public:
