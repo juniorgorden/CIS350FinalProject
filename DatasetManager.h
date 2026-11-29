@@ -34,6 +34,6 @@ public:
 
 	size_t getRecordCount() const;
 
-	vector<const SystemRecord*> rangeQuery(int from, int to) const;
+	//vector<const SystemRecord*> rangeQuery(int from, int to) const;
 
 };
