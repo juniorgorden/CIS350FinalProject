@@ -99,6 +99,41 @@ int main() {
 		cout << "Record not found." << endl;
 	}
 
+	//range query, stats for all  years in the dataset using map and scan methods
 
+	cout << "\n========== RANGE QUERY ==========\n";
+
+	int startYear = 2015; // first year in the dataset
+	int endYear = 2026; //last year in the dataset
+
+	cout << "Range: " << startYear << " to " << endYear << endl;
+
+	//method 1 using map
+	GrowthAnalyzer::printRange("Map:", GrowthAnalyzer::rangeWithMap(mapStats, startYear, endYear));
+
+	//method 2 using scan
+	GrowthAnalyzer::printRange("Scan:", GrowthAnalyzer::rangeWithScan(dataset.getRecords(), startYear, endYear));
+
+
+	// Insert example where a new test record is added to see how the oputputs are affected
+
+	cout << "\n========== INSERT EXAMPLE ==========\n";  //after finishing this I noticed that we had an insertion function done, will revisit this tomorrow
+
+	SystemRecord insertTest;
+	insertTest.city = "Dearborn";
+	insertTest.state = "Dearbornia";
+	insertTest.cityState = "Dearborn, Dearbornia";
+	insertTest.year = 2026;
+	insertTest.scooterCount = 3;
+	insertTest.docklessCount = 8;
+	dataset.insertRecord(insertTest); //adds to list of records
+
+	GrowthAnalyzer::printStats("Map of old record:", 2026, mapStats[2026]); //map of old map showing record number before the insertion
+
+	GrowthAnalyzer::printStats("Scan of new record:", 2026, GrowthAnalyzer::statsForYearScan(dataset.getRecords(), 2026)); //scan reads the current records, new record is accounted for
+
+	mapStats = GrowthAnalyzer::StatsUsingMap(dataset.getRecords()); //rebuild the map so that the updated record is accounted for
+	GrowthAnalyzer::printStats("Map of updated record:", 2026, mapStats[2026]);
+	
 	return 0;
 }
