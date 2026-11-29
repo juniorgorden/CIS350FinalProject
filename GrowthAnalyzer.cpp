@@ -104,3 +104,39 @@ void GrowthAnalyzer::printAllYears(const vector<SystemRecord>& records,const map
         cout << endl;
     }
 }
+
+vector<pair<int, YearStats>> GrowthAnalyzer::rangeWithMap(const map<int, YearStats>& stats, int startYear, int endYear) {
+
+    vector<pair<int, YearStats>> results; //the list being returned
+
+    auto it = stats.lower_bound(startYear); //goes to first year greater than or equal to startYear
+
+    while (it != stats.end() && it->first <= endYear) { // keep looping until the map ends or until endYear is passed
+        results.push_back(make_pair(it->first, it->second)); // save the year first and stats second
+        it++; //increment to next year in the map
+    }
+    return results; //returns the list after loop ends
+}
+
+vector<pair<int, YearStats>> GrowthAnalyzer::rangeWithScan(const vector<SystemRecord>& records, int startYear, int endYear) {
+
+    vector<pair<int, YearStats>> results; // the list that is being returned
+
+    for (int year = startYear; year <= endYear; year++) { // goes through every year in the range one at a time 
+
+        YearStats s = statsForYearScan(records, year); //scans all records to find this year's stats
+
+        if (s.total() > 0) { // if loop purpose is to check only years that have data and if they do, it saves the year first then the stats second
+            results.push_back(make_pair(year, s));
+        }
+    }
+    return results; // returns the list after loop ends
+}
+
+void GrowthAnalyzer::printRange(const string& label, const vector<pair<int, YearStats>>& results) {
+
+    cout << label << " (" << results.size() << " years)" << endl; // prints the header and how many years are found
+    for (const auto& entry : results) { //loop goes through all year and stats pairs and prints the year first and the stats second, 
+        printStats(" ", entry.first, entry.second); // first represents year, second represents stats, just a reminder when reading the code
+    }
+}
