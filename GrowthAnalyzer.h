@@ -20,6 +20,15 @@ public:
     // Approach 2: Calculate statistics for all years.
     static map<int, YearStats> StatsUsingScan(const vector<SystemRecord>& records);
 
+    //range query using map, returns the stats for each year from start to end
+    static vector<pair<int, YearStats>> rangeWithMap(const map<int, YearStats>& stats, int startYear, int endYear);
+
+    //range query using scan, same process as rangeWithMap but uses a scan of records instead
+    static vector<pair<int, YearStats>> rangeWithScan(const vector<SystemRecord>& records, int startYear, int endYear);
+
+    //prints range query under a label with the number of years found, the label tells which method produced it
+    static void printRange(const string& label, const vector<pair<int, YearStats>>& results);
+
     static void printStats(
         const string& label,
         int year,
