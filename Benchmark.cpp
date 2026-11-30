@@ -50,7 +50,7 @@ bool Benchmark::resultsAreEqual(const map<int, YearStats>& mapStats, const vecto
 		auto it = mapStats.find(year);
 
 		if (it == mapStats.end()) {
-			return fasle;
+			return false;
 		}
 	
 		const YearStats& mapYear = it->second;
