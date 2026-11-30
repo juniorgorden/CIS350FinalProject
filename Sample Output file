@@ -1,0 +1,131 @@
+Loaded 2320 records.
+
+========== MAP RESULTS ==========
+Map: 2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+Map: 2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+Map: 2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+Map: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Map: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Map: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Map: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Map: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Map: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+Map: 2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+Map: 2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+Map: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== SCAN RESULTS ==========
+Scan: 2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+Scan: 2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+Scan: 2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+Scan: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Scan: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Scan: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Scan: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Scan: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Scan: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+Scan: 2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+Scan: 2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+Scan: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== LINKED LIST DEPLOYMENT ==========
+Year: 2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+Year: 2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+Year: 2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+Year: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Year: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Year: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Year: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Year: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Year: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+Year: 2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+Year: 2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+Year: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== PERFORMANCE ==========
+Map aggregation: 4069 microseconds
+Vector scanning: 4035 microseconds
+
+========== SEARCH EXAMPLE ==========
+City: New York, NY
+Year: 2020
+Scooters: 0
+
+========== RANGE QUERY ==========
+Range: 2015 to 2026
+Map: (12 years)
+  2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+  2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+  2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+  2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+  2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+  2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+  2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+  2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+  2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+  2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+  2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+  2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+Scan: (12 years)
+  2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+  2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+  2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+  2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+  2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+  2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+  2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+  2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+  2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+  2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+  2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+  2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== PERFORMANCE BENCHMARK ==========
+
+========== STARTING BENCHMARKS ==========
+Trials per input size: 15
+Timing unit: microseconds
+
+Testing 1000 records...
+Map average: 1442.48 us
+Vector average: 1264.27 us
+Results match: YES
+
+Testing 5000 records...
+Map average: 4843.57 us
+Vector average: 4580.94 us
+Results match: YES
+
+Testing 10000 records...
+Map average: 7670.04 us
+Vector average: 7086.29 us
+Results match: YES
+
+Testing 50000 records...
+Map average: 33254.68 us
+Vector average: 29986.76 us
+Results match: YES
+
+Testing 100000 records...
+Map average: 67171.81 us
+Vector average: 63101.21 us
+Results match: YES
+
+========== BENCHMARKS COMPLETE ==========
+
+========== BENCHMARK COMPARISON ==========
+Records        Map Avg (us)      Vector Avg (us)   Faster
+------------------------------------------------------------------
+1000           1442.48           1264.27           Vector
+5000           4843.57           4580.94           Vector
+10000          7670.04           7086.29           Vector
+50000          33254.68          29986.76          Vector
+100000         67171.81          63101.21          Vector
+
+Benchmark results saved to: BenchmarkResults.csv
+
+========== INSERT EXAMPLE ==========
+Record successfully inserted.
+Map of old record: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+Scan of new record: 2026 | Docked: 81 | Dockless: 86 | Scooters: 187 | Total: 354
+Map of updated record: 2026 | Docked: 81 | Dockless: 86 | Scooters: 187 | Total: 354
