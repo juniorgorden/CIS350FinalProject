@@ -2,6 +2,7 @@
 
 #include <iostream>
 #include <set>
+#include <algorithm> //added so we can use the sort() function
 
 using namespace std;
 
@@ -139,4 +140,33 @@ void GrowthAnalyzer::printRange(const string& label, const vector<pair<int, Year
     for (const auto& entry : results) { //loop goes through all year and stats pairs and prints the year first and the stats second, 
         printStats(" ", entry.first, entry.second); // first represents year, second represents stats, just a reminder when reading the code
     }
+}
+
+vector<pair<int, YearStats>> GrowthAnalyzer::StatsUsingVector(const vector<SystemRecord>& records) {
+
+    vector<int> years; //holds each different year once only
+
+    for (const SystemRecord& r : records) {
+
+        bool found = false;
+
+        for (int y : years) { // check the years collected so far, if the record's year is in the list change found from false to true then stop checking for that year
+            if (y == r.year) {
+                found = true;
+                break;
+            }
+        }
+        if (!found) { // if the year was not found in the list add it
+            years.push_back(r.year);
+        }
+    }
+    sort(years.begin(), years.end()); // sort in order from smallest year to largest
+
+    vector<pair<int, YearStats>> results; // the list being returned
+
+    for (int year : years) { // go through each year in order, scan all the recirds for this year's stats then store the year first and stats second
+        YearStats s = statsForYearScan(records, year);
+        results.push_back(make_pair(year, s)); 
+    }
+    return results; // returns the finished list
 }
