@@ -4,6 +4,7 @@
 
 #include <vector>
 #include <map>
+#include <utility>
 #include <string>
 
 using namespace std;
@@ -13,6 +14,9 @@ public:
 
     // Approach 1: Map-based
     static map<int, YearStats> StatsUsingMap(const vector<SystemRecord>& records);
+
+    //for benchmark (just in case)
+    static vector<pair<int, YearStats>> StatsUsingVector(const vector<SystemRecord>& records);
 
     // Approach 2: Vector scanning for one year.
     static YearStats statsForYearScan(const vector<SystemRecord>& records,int year);

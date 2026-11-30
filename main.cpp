@@ -10,6 +10,7 @@
 #include "DatasetManager.h"
 #include "GrowthAnalyzer.h"
 #include "GrowthList.h"
+#include "Benchmark.h"
 
 using namespace std;
 using namespace chrono;
@@ -136,4 +137,17 @@ int main() {
 	GrowthAnalyzer::printStats("Map of updated record:", 2026, mapStats[2026]);
 	
 	return 0;
+
+	cout << "\n========== PERFORMANCE BENCHMARK ==========\n";
+
+	// Run benchmarks using the original dataset.
+	// Larger test sizes are created using synthetic repetitions.
+
+	vector<BenchmarkResult> benchmarkResults = Benchmark::runBenchmarks(dataset.getRecords());
+
+	// Display results in the console.
+	Benchmark::displayResults(benchmarkResults);
+
+	// Export results to CSV.
+	Benchmark::saveResults(benchmarkResults,"BenchmarkResults.csv");
 }
