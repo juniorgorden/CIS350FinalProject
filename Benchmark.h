@@ -1,7 +1,6 @@
 #pragma once
-
-#include "SystemRecord.h" 
-
+#include "GrowthList.h"
+#include "SystemRecord.h"
 #include <vector>
 #include <string>
 #include <map>
@@ -21,7 +20,7 @@ struct BenchmarkResult {
 	double vectorMinimum = 0.0;
 
 	bool resultsMatch = false;
-}
+};
 
 class Benchmark {
 public:
@@ -42,5 +41,5 @@ private:
 
 	//checks wether both algoriths produce identical results 
 
-	static bool resultsAreEqual(const map<int, yearStats>& mapStats, const vector<pair<int, yearStats>>& vectorStats);
+	static bool resultsAreEqual(const map<int, YearStats>& mapStats, const vector<pair<int, YearStats>>& vectorStats);
 };
