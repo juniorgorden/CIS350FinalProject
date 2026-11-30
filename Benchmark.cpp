@@ -15,7 +15,7 @@ using namespace chrono;
 //creates benchmark data by repeating real dataset records 
 //Any records beyon the oringal dataset size are fake/synthetuc 
 
-vector<SystemRecord> Benchmark::createTestData(sonst vector<SystemRecord>& records, int targetSize){
+vector<SystemRecord> Benchmark::createTestData(const vector<SystemRecord>& records, int targetSize){
 
 	vector<SystemRecord> testData;
 
@@ -43,7 +43,7 @@ bool Benchmark::resultsAreEqual(const map<int, YearStats>& mapStats, const vecto
 		return false;
 	}
 
-	for (size_t = 0; i < vectorStats.size(); i++) {
+	for (size_t i = 0; i < vectorStats.size(); i++) {
 
 		int year = vectorStats[i].first;
 
