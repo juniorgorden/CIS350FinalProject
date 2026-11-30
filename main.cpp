@@ -116,6 +116,19 @@ int main() {
 	GrowthAnalyzer::printRange("Scan:", GrowthAnalyzer::rangeWithScan(dataset.getRecords(), startYear, endYear));
 
 
+	cout << "\n========== PERFORMANCE BENCHMARK ==========\n";
+
+	// Run benchmarks using the original dataset.
+	// Larger test sizes are created using synthetic repetitions.
+
+	vector<BenchmarkResult> benchmarkResults = Benchmark::runBenchmarks(dataset.getRecords());
+
+	// Display results in the console.
+	Benchmark::displayResults(benchmarkResults);
+
+	// Export results to CSV.
+	Benchmark::saveResults(benchmarkResults,"BenchmarkResults.csv");
+	
 	// Insert example where a new test record is added to see how the oputputs are affected
 
 	cout << "\n========== INSERT EXAMPLE ==========\n";  //after finishing this I noticed that we had an insertion function done, will revisit this tomorrow
@@ -137,17 +150,4 @@ int main() {
 	GrowthAnalyzer::printStats("Map of updated record:", 2026, mapStats[2026]);
 	
 	return 0;
-
-	cout << "\n========== PERFORMANCE BENCHMARK ==========\n";
-
-	// Run benchmarks using the original dataset.
-	// Larger test sizes are created using synthetic repetitions.
-
-	vector<BenchmarkResult> benchmarkResults = Benchmark::runBenchmarks(dataset.getRecords());
-
-	// Display results in the console.
-	Benchmark::displayResults(benchmarkResults);
-
-	// Export results to CSV.
-	Benchmark::saveResults(benchmarkResults,"BenchmarkResults.csv");
 }
