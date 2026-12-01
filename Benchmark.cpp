@@ -12,67 +12,87 @@
 using namespace std;
 using namespace chrono;
 
-//creates benchmark data by repeating real dataset records 
-//Any records beyon the oringal dataset size are fake/synthetuc 
 
-vector<SystemRecord> Benchmark::createTestData(const vector<SystemRecord>& records, int targetSize){
+// Creates fake yearly statistics
+// These are benchmark records, not real historical data.
 
-	vector<SystemRecord> testData;
+vector<pair<int, YearStats>> Benchmark::createTestData(int targetSize) {
 
-	if (records.empty() || targetSize <= 0) {
-		return testData;
+	vector<pair<int, YearStats>> data;
+
+	if (targetSize <= 0) {
+		return data;
 	}
 
-	// preallocated data to testData for size targetSize 
-	testData.reserve(targetSize);
+	//pre allocates memory size of target size
+	data.reserve(targetSize);
 
 	for (int i = 0; i < targetSize; i++) {
 
-		//Reuse existing records to create larger test inputs 
-		SystemRecord record = records[i % records.size()];
+		YearStats stats;
 
-		testData.push_back(record);
+		stats.docked = (i % 100) + 1;
+		stats.dockless = (i % 500) + 10;
+		stats.scooters = (i % 300) + 5;
+
+		int year = 1000 + i;
+
+		data.push_back({ year, stats });
 	}
-	return testData;
+
+	return data;
 }
 
-//Verifies that both approches return idential results/statistics 
-bool Benchmark::resultsAreEqual(const map<int, YearStats>& mapStats, const vector<pair<int, YearStats>>& vectorStats) {
+// Displays map entries.
+void Benchmark::displayMap(
+	const map<int, YearStats>& stats) {
 
-	if (mapStats.size() != vectorStats.size()) {
+	cout << "\n========== BENCHMARK MAP ==========\n";
+
+	for (const auto& entry : stats) {
+
+		cout << "Year: " << entry.first
+			<< " | Docked: " << entry.second.docked
+			<< " | Dockless: " << entry.second.dockless
+			<< " | Scooters: " << entry.second.scooters
+			<< " | Total: " << entry.second.total()
+			<< endl;
+	}
+}
+
+// Checks whether both structures contain identical entries.
+bool Benchmark::resultsAreEqual(
+	const map<int, YearStats>& mapStats,
+	const GrowthList& listStats) {
+
+	if (mapStats.size() !=
+		static_cast<size_t>(listStats.getSize())) {
+
 		return false;
 	}
 
-	for (size_t i = 0; i < vectorStats.size(); i++) {
+	for (const auto& entry : mapStats) {
 
-		int year = vectorStats[i].first;
+		const YearStats* listResult =
+			listStats.searchYear(entry.first);
 
-		auto it = mapStats.find(year);
-
-		if (it == mapStats.end()) {
+		if (listResult == nullptr) {
 			return false;
 		}
-	
-		const YearStats& mapYear = it->second;
-		const YearStats& vectorYear =
-			vectorStats[i].second;
-
-		// checks if at the same year if they both have the same results
-		if (mapYear.docked != vectorYear.docked ||
-			mapYear.dockless != vectorYear.dockless ||
-			mapYear.scooters != vectorYear.scooters) {
+		if (entry.second.docked != listResult->docked ||
+			entry.second.dockless != listResult->dockless ||
+			entry.second.scooters != listResult->scooters) {
 
 			return false;
 		}
 	}
-
-	//if they can make it through all previous if statments 
-	//then the only remaining answer is true
+	//if they can make it through all prevous if statements then the only
+	//remaing answer must be true 
 	return true;
 }
+// Runs the benchmarks.
+vector<BenchmarkResult> Benchmark::runBenchmarks(const vector<SystemRecord>& records,const vector<int>& inputSizes,int trials) {
 
-// Runs performance tests using increasing input sizes.
-vector<BenchmarkResult> Benchmark::runBenchmarks(const vector<SystemRecord>& records, const vector<int>& inputSizes, int trials) {
 	vector<BenchmarkResult> results;
 
 	if (records.empty()) {
@@ -81,158 +101,153 @@ vector<BenchmarkResult> Benchmark::runBenchmarks(const vector<SystemRecord>& rec
 	}
 
 	if (trials <= 0) {
-		cout << "Number of trials must be positive.\n";
+		cout << "Trials must be positive.\n";
 		return results;
 	}
 
 	cout << "\n========== STARTING BENCHMARKS ==========\n";
 
-	cout << "Trials per input size: "
-		<< trials << endl;
-
-	cout << "Timing unit: microseconds\n";
+	cout << "Trials: " << trials << endl;
+	cout << "Timing: microseconds\n";
 
 	for (int size : inputSizes) {
 
 		if (size <= 0) {
-			cout << "Skipping invalid input size: "
-				<< size << endl;
 			continue;
 		}
 
-		cout << "\nTesting "
-			<< size << " records...\n";
+		cout << "\nTesting " << size
+			<< " unique entries...\n";
 
-		// Create test input.
-		vector<SystemRecord> testData = createTestData(records, size);
+		// Generate data outside timed sections.
+		auto testData = createTestData(size);
 
 		vector<double> mapTimes;
-		vector<double> vectorTimes;
+		vector<double> listTimes;
+
+		mapTimes.reserve(trials);
+		listTimes.reserve(trials);
 
 		bool allResultsMatch = true;
 
-		// Warm-up both algorithms before measurement.
-		auto warmMap = GrowthAnalyzer::StatsUsingMap(testData);
-
-		auto warmVector = GrowthAnalyzer::StatsUsingVector(testData);
-
-		if (!resultsAreEqual(warmMap, warmVector)) {
-			cout << "ERROR: Algorithms produced different results.\n";
-			continue;
-		}
-
-		// Repeated trials.
 		for (int t = 0; t < trials; t++) {
 
 			map<int, YearStats> mapResult;
+			GrowthList listResult;
 
-			vector<pair<int, YearStats>> vectorResult;
+			double mapTime;
+			double listTime;
 
-			double mapTime = 0.0;
-			double vectorTime = 0.0;
-
-			//Alternate which one goes first to reduce bias (ex: if running 100,000 benchmar test then it will calculaute 200,000 inputs
-			//computer could slowdown as more calculations are done therfore it would become a hardware problem and not the true time complexity of algorithm
-
+			// Alternate execution order.
+			//reduces bias 
 			if (t % 2 == 0) {
-
-				// if even map first then vector
 				auto startMap = steady_clock::now();
-
-				mapResult = GrowthAnalyzer::StatsUsingMap(testData);
+				for (const auto& entry : testData) {mapResult.insert(entry);}
 
 				auto endMap = steady_clock::now();
 
-				mapTime = duration<double, micro>(endMap - startMap).count();
-			
-				auto startVector = steady_clock::now();
+				mapTime =duration<double, micro>(endMap - startMap).count();
 
-				vectorResult = GrowthAnalyzer::StatsUsingVector(testData);
+				auto startList = steady_clock::now();
 
-				auto endVector = steady_clock::now();
+				for (const auto& entry : testData) {listResult.addYear(entry.first, entry.second);}
 
-				vectorTime = duration<double, micro>(endVector - startVector).count();
+				auto endList = steady_clock::now();
+
+				listTime =duration<double, micro>(endList - startList).count();
 			}
 			else {
-				//if odd vector first then map
 
-				auto startVector = steady_clock::now();
+				auto startList = steady_clock::now();
 
-				vectorResult = GrowthAnalyzer::StatsUsingVector(testData);
+				for (const auto& entry : testData) {listResult.addYear(entry.first, entry.second);
+				}
+				auto endList = steady_clock::now();
 
-				auto endVector = steady_clock::now();
-
-				vectorTime = duration<double, micro>(endVector - startVector).count();
+				listTime =duration<double, micro>(endList - startList).count();
 
 				auto startMap = steady_clock::now();
 
-				mapResult = GrowthAnalyzer::StatsUsingMap(testData);
+				for (const auto& entry : testData) {mapResult.insert(entry);}
 
 				auto endMap = steady_clock::now();
 
-				mapTime = duration<double, micro>(endMap - startMap).count();
-			}
-			// Save measurements.
-			mapTimes.push_back(mapTime);
-			vectorTimes.push_back(vectorTime);
+				mapTime =duration<double, micro>(endMap - startMap).count();}
 
-			// Check correctness outside the timed sections.
-			if (!resultsAreEqual(mapResult, vectorResult)) {
+			mapTimes.push_back(mapTime);
+			listTimes.push_back(listTime);
+
+			// Correctness check outside timing.
+			if (!resultsAreEqual(mapResult, listResult)) {
 				allResultsMatch = false;
 				break;
 			}
 		}
 		if (!allResultsMatch) {
-			cout << "ERROR: Results did not match.\n";
+			cout << "ERROR: Results do not match.\n";
 			continue;
 		}
 
-		// Calculate average execution time.
 		double mapAverage = accumulate(mapTimes.begin(), mapTimes.end(), 0.0) / mapTimes.size();
 
-		double vectorAverage = accumulate(vectorTimes.begin(), vectorTimes.end(), 0.0) / vectorTimes.size();
+		double listAverage = accumulate(listTimes.begin(), listTimes.end(), 0.0) / listTimes.size();
 
-		// Find minimum execution times.
 		double mapMinimum = *min_element(mapTimes.begin(), mapTimes.end());
 
-		double vectorMinimum = *min_element(vectorTimes.begin(), vectorTimes.end());
+		double listMinimum = *min_element(listTimes.begin(), listTimes.end());
 
-		// Store results.
 		BenchmarkResult result;
 
 		result.recordCount = size;
 		result.trials = static_cast<int>(mapTimes.size());
 
 		result.mapAverage = mapAverage;
-		result.vectorAverage = vectorAverage;
+		result.listAverage = listAverage;
 
 		result.mapMinimum = mapMinimum;
-		result.vectorMinimum = vectorMinimum;
+		result.listMinimum = listMinimum;
 
 		result.resultsMatch = true;
 
 		results.push_back(result);
 
-		cout << "Map average: " << fixed << setprecision(2) << mapAverage << " us\n";
+		cout << fixed << setprecision(2);
 
-		cout << "Vector average: " << vectorAverage << " us\n";
+		cout << "Map average: "<< mapAverage << " us\n";
+
+		cout << "Linked List average: "<< listAverage << " us\n";
 
 		cout << "Results match: YES\n";
+
+		// Display both structures for small test sizes.
+		// Large structures are summarized to avoid excessive output.
+		if (size <= 1000) {
+
+			displayMap(mapResult);
+
+			listResult.display();
+		}
+		else {
+			cout << "Map entries: "<< mapResult.size() << endl;
+
+			cout << "Linked list entries: "<< listResult.getSize() << endl;
+		}
 	}
 	cout << "\n========== BENCHMARKS COMPLETE ==========\n";
 
 	return results;
 }
 
+// Displays benchmark comparison.
+void Benchmark::displayResults(
+	const vector<BenchmarkResult>& results) {
 
-// Displays benchmark results in a table.
-void Benchmark::displayResults(const vector<BenchmarkResult>& results){
 	cout << "\n========== BENCHMARK COMPARISON ==========\n";
 
 	cout << left
-		<< setw(15) << "Records"
+		<< setw(15) << "Entries"
 		<< setw(18) << "Map Avg (us)"
-		<< setw(18) << "Vector Avg (us)"
+		<< setw(18) << "List Avg (us)"
 		<< setw(15) << "Faster"
 		<< endl;
 
@@ -242,22 +257,23 @@ void Benchmark::displayResults(const vector<BenchmarkResult>& results){
 
 		string faster;
 
-		if (r.mapAverage < r.vectorAverage) {
-			faster = "Map";
-		}
-		else if (r.vectorAverage < r.mapAverage) {
-			faster = "Vector";
-		}
-		else {
-			faster = "Equal";
-		}
+		if (r.mapAverage < r.listAverage) {faster = "Map";}
+		else if (r.listAverage < r.mapAverage) {faster = "List";}
+		else {faster = "Equal";}
 
-		cout << left << setw(15) << r.recordCount << setw(18) << fixed << setprecision(2) << r.mapAverage << setw(18) << r.vectorAverage << setw(15) << faster << endl;
+		cout << left
+			<< setw(15) << r.recordCount
+			<< setw(18) << fixed << setprecision(2)
+			<< r.mapAverage
+			<< setw(18) << r.listAverage
+			<< setw(15) << faster
+			<< endl;
 	}
 }
 
-// Saves results to a CSV file.
-bool Benchmark::saveResults(const vector<BenchmarkResult>& results, const string& filename) {
+// Saves benchmark data to CSV.
+bool Benchmark::saveResults(const vector<BenchmarkResult>& results,const string& filename) {
+
 	ofstream file(filename);
 
 	if (!file.is_open()) {
@@ -265,24 +281,20 @@ bool Benchmark::saveResults(const vector<BenchmarkResult>& results, const string
 		return false;
 	}
 
-	file << "Records,Trials,MapAverage_us,"
-		<< "VectorAverage_us,MapMinimum_us,"
-		<< "VectorMinimum_us,ResultsMatch\n";
+	file << "Entries,Trials,MapAverage_us,"<< "ListAverage_us,MapMinimum_us,"<< "ListMinimum_us,ResultsMatch\n";
 
 	for (const auto& r : results) {
 
 		file << r.recordCount << ","
 			<< r.trials << ","
 			<< r.mapAverage << ","
-			<< r.vectorAverage << ","
+			<< r.listAverage << ","
 			<< r.mapMinimum << ","
-			<< r.vectorMinimum << ","
+			<< r.listMinimum << ","
 			<< (r.resultsMatch ? "YES" : "NO")
 			<< "\n";
 	}
-
 	file.close();
-
-	cout << "\nBenchmark results saved to: " << filename << endl;
+	cout << "Benchmark results saved to: "<< filename << endl;
 	return true;
 }

@@ -14,12 +14,18 @@ private:
         Year* nextYear = nullptr;
         Year* lastYear = nullptr;
 
-        Year(int y, YearStats s): year(y), stats(s) {
+        Year(int y, const YearStats& s): year(y), stats(s) {
         }
     };
 
     Year* head = nullptr;
     Year* tail = nullptr;
+
+    //makes return by value initalizaition reliable 
+    //and add move opertations to class
+    GrowthList(GrowthList&& other) noexcept;
+
+    GrowthList& operator=(GrowthList&& other) noexcept;
 
 public:
 
@@ -31,7 +37,13 @@ public:
 
     void addYear(int year, const YearStats& stats);
 
+    const YearStats* searchYear(int year) const;
+
     void display() const;
+
+    int getSize() const;
+    
+    void displayRange(int startYear, int endYear) const;
 
     ~GrowthList();
 };

@@ -1,6 +1,7 @@
 #pragma once
 
 #include "SystemRecord.h"
+#include "GrowthList.h"
 
 #include <vector>
 #include <map>
@@ -15,30 +16,27 @@ public:
     // Approach 1: Map-based
     static map<int, YearStats> StatsUsingMap(const vector<SystemRecord>& records);
 
-    //for benchmark (just in case)
-    static vector<pair<int, YearStats>> StatsUsingVector(const vector<SystemRecord>& records);
+    // Builds yearly statistics using a linked list.
+    static GrowthList StatsUsingList(const vector<SystemRecord>& records);
 
-    // Approach 2: Vector scanning for one year.
-    static YearStats statsForYearScan(const vector<SystemRecord>& records,int year);
 
-    // Approach 2: Calculate statistics for all years.
-    static map<int, YearStats> StatsUsingScan(const vector<SystemRecord>& records);
+    // Calculates statistics for one specific year.
+    static YearStats statsForYear(const vector<SystemRecord>& records, int year);
 
-    //range query using map, returns the stats for each year from start to end
-    static vector<pair<int, YearStats>> rangeWithMap(const map<int, YearStats>& stats, int startYear, int endYear);
+    // Searches the map for a specific year.
+    static const YearStats* searchMap(const map<int, YearStats>& stats, int year);
 
-    //range query using scan, same process as rangeWithMap but uses a scan of records instead
-    static vector<pair<int, YearStats>> rangeWithScan(const vector<SystemRecord>& records, int startYear, int endYear);
+    // Prints one year's statistics.
+    static void printStats(const string& label, int year, const YearStats& stats);
+    
+    // Prints the entire map.
+    static void displayMap(const map<int, YearStats>& stats);
 
-    //prints range query under a label with the number of years found, the label tells which method produced it
-    static void printRange(const string& label, const vector<pair<int, YearStats>>& results);
+    // Displays a specific year using both structures.
+    static void searchBoth(const map<int, YearStats>& mapStats, const GrowthList& listStats, int year);
 
-    static void printStats(
-        const string& label,
-        int year,
-        const YearStats& stats);
+    // Displays a map range query.
+    static void displayMapRange(const map<int, YearStats>& stats, int startYear, int endYear);
 
-    static void printAllYears(
-        const vector<SystemRecord>& records,
-        const map<int, YearStats>& stats);
-};
+
+}

@@ -2,6 +2,7 @@
 #include <fstream>
 #include <sstream>
 #include <vector>
+#include <limits>
 #include <string>
 #include <map> // helps match year to stats with a lookup table
 #include <chrono> // to analyze time of data structures used
@@ -17,137 +18,250 @@ using namespace chrono;
 
 int main() {
 
-	// Load dataset
+	DatasetManager manager;
 
-	DatasetManager dataset;
+	string filename = "Data/bikeshare.csv";
 
-	if (!dataset.loadRecords("data/bikeshare.csv")) {
+	cout << "========================================\n";
+	cout << "   USDOT BIKESHARE AND E-SCOOTER ANALYSIS\n";
+	cout << "========================================\n";
+
+	// Load the dataset.
+	if (!manager.loadRecords(filename)) {
+
+		cout << "Dataset could not be loaded.\n";
+		cout << "Check that bikeshare.csv exists in the Data folder.\n";
+
 		return 1;
 	}
-	cout << "Loaded " << dataset.getRecordCount() << " records." << endl;
 
-	//Map based anaylsis
+	cout << "\nDataset successfully loaded.\n";
 
-	auto startMap = steady_clock::now();
+	cout << "Records loaded: " << manager.getRecordCount() << endl;
 
-	map<int, YearStats> mapStats = GrowthAnalyzer::StatsUsingMap(dataset.getRecords());
+	// Initialize the map.
+	map<int, YearStats> mapStats = GrowthAnalyzer::StatsUsingMap(manager.getRecords());
 
-	auto endMap = steady_clock::now();
+	// Initialize the linked list using the original function.
+	GrowthList listStats = GrowthAnalyzer::StatsUsingList(manager.getRecords());
 
-	//Vector scanning analysis 
+	cout << "Map years: " << mapStats.size() << endl;
 
-	auto startScan = steady_clock::now();
+	cout << "Linked list years: " << listStats.getSize() << endl;
 
-	map<int, YearStats> scanStats = GrowthAnalyzer::StatsUsingScan(dataset.getRecords());
+	int choice = 0;
 
-	auto endScan = steady_clock::now();
+	do {
 
-	// Display yearly stats
+		cout << "\n========== MAIN MENU ==========\n";
 
-	cout << "\n========== MAP RESULTS ==========\n";
+		cout << "1. Display Map\n";
+		cout << "2. Display Linked List\n";
+		cout << "3. Search for a Year\n";
+		cout << "4. Search a Year Range\n";
+		cout << "5. Insert a Record\n";
+		cout << "6. Update Scooter Count\n";
+		cout << "7. Run Benchmarks\n";
+		cout << "8. Exit\n";
 
-	for (const auto& entry : mapStats) {
+		cout << "\nEnter choice: ";
 
-		GrowthAnalyzer::printStats("Map:", entry.first, entry.second);
-	}
+		if (!(cin >> choice)) {
 
-	cout << "\n========== SCAN RESULTS ==========\n";
+			cin.clear();
 
-	for (const auto& entry : scanStats) {
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
-		GrowthAnalyzer::printStats("Scan:", entry.first, entry.second);
-	}
+			cout << "Invalid input. Enter a number.\n";
 
-	// Linked list 
+			continue;
+		}
+		switch (choice) {
 
+			// Display map.
+		case 1: {
+			GrowthAnalyzer::displayMap(mapStats);
 
-	GrowthList growthList;
+			break;
+		}
 
-	for (const auto& entry : mapStats) {
+			  // Display linked list.
+		case 2: {
+			listStats.display();
 
-		growthList.addYear(entry.first,entry.second);
-	}
+			break;
+		}
+			  // Search for a specific year.
+		case 3: {
+			int year;
 
-	growthList.display();
+			cout << "Enter the year to search: ";
 
+			if (!(cin >> year)) {
+				cin.clear();
 
-	// Preformance Comparision 
+				cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
+				cout << "Invalid year.\n";
 
-	auto mapTime = duration_cast<microseconds>(endMap - startMap);
+				break;
+			}
 
-	auto scanTime =duration_cast<microseconds>(endScan - startScan);
+			GrowthAnalyzer::searchBoth(mapStats, listStats, year);
 
-	cout << "\n========== PERFORMANCE ==========\n";
+			break;
+		}
 
-	cout << "Map aggregation: "<< mapTime.count() << " microseconds" << endl;
+			  // Search a range of years.
+		case 4: {
 
-	cout << "Vector scanning: " << scanTime.count() << " microseconds" << endl;
+			int startYear;
+			int endYear;
 
-	//Search example 
+			cout << "Enter starting year: ";
 
-	cout << "\n========== SEARCH EXAMPLE ==========\n";
+			if (!(cin >> startYear)) {
 
-	const SystemRecord* result = dataset.searchRecord("New York, NY", 2020);
+				cin.clear();
 
-	if (result != nullptr) {
+				cin.ignore(
+					numeric_limits<streamsize>::max(), '\n');
 
-		cout << "City: " << result->cityState << endl;
-		cout << "Year: " << result->year << endl;
-		cout << "Scooters: " << result->scooterCount << endl;
-	}
-	else {
-		cout << "Record not found." << endl;
-	}
+				cout << "Invalid year.\n";
 
-	//range query, stats for all  years in the dataset using map and scan methods
+				break;
+			}
+			cout << "Enter ending year: ";
 
-	cout << "\n========== RANGE QUERY ==========\n";
+			if (!(cin >> endYear)) {
 
-	int startYear = 2015; // first year in the dataset
-	int endYear = 2026; //last year in the dataset
+				cin.clear();
+				cin.ignore(numeric_limits<streamsize>::max(), '\n');
+				cout << "Invalid year.\n";
+				break;
+			}
+			GrowthAnalyzer::displayMapRange(mapStats, startYear, endYear);
 
-	cout << "Range: " << startYear << " to " << endYear << endl;
+			listStats.displayRange(startYear, endYear);
 
-	//method 1 using map
-	GrowthAnalyzer::printRange("Map:", GrowthAnalyzer::rangeWithMap(mapStats, startYear, endYear));
+			break;
+		}
+			  // Insert a new record.
+		case 5: {
 
-	//method 2 using scan
-	GrowthAnalyzer::printRange("Scan:", GrowthAnalyzer::rangeWithScan(dataset.getRecords(), startYear, endYear));
+			SystemRecord r;
 
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
+			cout << "Enter city: "; getline(cin, r.city);
 
-	cout << "\n========== PERFORMANCE BENCHMARK ==========\n";
+			cout << "Enter state: "; getline(cin, r.state);
 
-	// Run benchmarks using the original dataset.
-	// Larger test sizes are created using synthetic repetitions.
+			r.cityState = r.city + ", " + r.state;
 
-	vector<BenchmarkResult> benchmarkResults = Benchmark::runBenchmarks(dataset.getRecords());
+			cout << "Enter year: "; cin >> r.year;
 
-	// Display results in the console.
-	Benchmark::displayResults(benchmarkResults);
+			cout << "Enter docked count: "; cin >> r.dockCount;
 
-	// Export results to CSV.
-	Benchmark::saveResults(benchmarkResults,"BenchmarkResults.csv");
-	
-	// Insert example where a new test record is added to see how the oputputs are affected
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
-	cout << "\n========== INSERT EXAMPLE ==========\n";  //after finishing this I noticed that we had an insertion function done, will revisit this tomorrow
+			cout << "Enter docked system name: "; getline(cin, r.dockName);
 
-	SystemRecord insertTest;
-	insertTest.city = "Dearborn";
-	insertTest.state = "Dearbornia";
-	insertTest.cityState = "Dearborn, Dearbornia";
-	insertTest.year = 2026;
-	insertTest.scooterCount = 3;
-	insertTest.docklessCount = 8;
-	dataset.insertRecord(insertTest); //adds to list of records
+			cout << "Enter dockless count: "; cin >> r.docklessCount;
 
-	GrowthAnalyzer::printStats("Map of old record:", 2026, mapStats[2026]); //map of old map showing record number before the insertion
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
-	GrowthAnalyzer::printStats("Scan of new record:", 2026, GrowthAnalyzer::statsForYearScan(dataset.getRecords(), 2026)); //scan reads the current records, new record is accounted for
+			cout << "Enter dockless system name: "; getline(cin, r.docklessName);
 
-	mapStats = GrowthAnalyzer::StatsUsingMap(dataset.getRecords()); //rebuild the map so that the updated record is accounted for
-	GrowthAnalyzer::printStats("Map of updated record:", 2026, mapStats[2026]);
-	
+			cout << "Enter scooter count: "; cin >> r.scooterCount;
+
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+			cout << "Enter scooter system name: ";
+			getline(cin, r.scooterName);
+
+			manager.insertRecord(r);
+
+			// Rebuild both structures.
+			mapStats = GrowthAnalyzer::StatsUsingMap(manager.getRecords());
+
+			listStats = GrowthAnalyzer::StatsUsingList(manager.getRecords());
+
+			cout << "Analysis structures updated.\n";
+
+			break;
+		}
+			  // Update scooter count.
+		case 6: {
+
+			string cityState;
+			int year;
+			int newCount;
+
+			cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+			cout << "Enter city and state: ";
+			getline(cin, cityState);
+
+			cout << "Enter year: ";
+			cin >> year;
+
+			cout << "Enter new scooter count: ";
+			cin >> newCount;
+
+			if (manager.updateRecord(cityState, year, newCount)) {
+
+				cout << "Record updated successfully.\n";
+
+				// Rebuild both structures.
+				mapStats = GrowthAnalyzer::StatsUsingMap(manager.getRecords());
+
+				listStats = GrowthAnalyzer::StatsUsingList(manager.getRecords());
+
+			}
+			else {
+
+				cout << "Record not found or invalid count.\n";
+			}
+
+			break;
+		}
+			  // Run benchmarks.
+		case 7: {
+
+			vector<int> sizes = {
+				1000,
+				5000,
+				10000,
+				50000,
+				100000
+			};
+
+			vector<BenchmarkResult> results = Benchmark::runBenchmarks(manager.getRecords(),sizes,15);
+
+			Benchmark::displayResults(results);
+
+			Benchmark::saveResults(results,"benchmark_results.csv");
+
+			break;
+		}
+
+			  // Exit.
+		case 8: {
+			cout << "Exiting application.\n";
+
+			break;
+		}
+
+		default: {
+
+			cout << "Invalid menu selection.\n";
+
+			break;
+		}
+
+		}
+
+	} while (choice != 8);
+
 	return 0;
 }

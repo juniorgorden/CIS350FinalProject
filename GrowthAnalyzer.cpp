@@ -7,12 +7,17 @@
 using namespace std;
 
 // APPROACH 1: Map and Set
+//The year is the key
 map<int, YearStats> GrowthAnalyzer::StatsUsingMap(const vector<SystemRecord>& records) {
   
     map<int, YearStats> stats;
     map<int, set<string>> dockedNames;
 
     for (const SystemRecord& r : records) {
+
+        if (r.year <= 0) {
+            continue;
+        }
 
         if (!r.dockName.empty()) {
             dockedNames[r.year].insert(r.dockName);
@@ -31,26 +36,58 @@ map<int, YearStats> GrowthAnalyzer::StatsUsingMap(const vector<SystemRecord>& re
     return stats;
 }
 
-// APPROACH 2: Vector scanning
-YearStats GrowthAnalyzer::statsForYearScan(const vector<SystemRecord>& records,int year) {
+// APPROACH 2: Linked-list-based aggregation.
 
-    YearStats result;
-    vector<string> dockedNames;
+GrowthList GrowthAnalyzer::StatsUsingList(const vector<SystemRecord>& records) {
+
+    map<int, set<string>> dockedNames;
+    map<int, YearStats> temporaryStats;
 
     for (const SystemRecord& r : records) {
+
+        if (r.year <= 0) {
+            continue;
+        }
+
+        if (!r.dockName.empty()) {
+            dockedNames[r.year].insert(r.dockName);
+        }
+
+        temporaryStats[r.year].dockless += r.docklessCount;
+        temporaryStats[r.year].scooters += r.scooterCount;
+    }
+
+    for (const auto& entry : dockedNames) {
+
+        temporaryStats[entry.first].docked =
+            static_cast<int>(entry.second.size());
+    }
+
+    GrowthList list;
+
+    for (const auto& entry : temporaryStats) {
+
+        list.addYear(entry.first, entry.second);
+    }
+
+    return list;
+}
+
+// Calculates statistics for one year from raw records.
+YearStats GrowthAnalyzer::statsForYear(const vector<SystemRecord>& records,int year) {
+
+    YearStats result;
+
+    set<string> dockedNames;
+
+    for (const SystemRecord& r : records) {
+
         if (r.year == year) {
+
             if (!r.dockName.empty()) {
-                bool found = false;
-                for (const string& name : dockedNames) {
-                    if (name == r.dockName) {
-                        found = true;
-                        break;
-                    }
-                }
-                if (!found) {
-                    dockedNames.push_back(r.dockName);
-                }
+                dockedNames.insert(r.dockName);
             }
+
             result.dockless += r.docklessCount;
             result.scooters += r.scooterCount;
         }
@@ -59,22 +96,18 @@ YearStats GrowthAnalyzer::statsForYearScan(const vector<SystemRecord>& records,i
     return result;
 }
 
-// Calculates all years using repeated vector scans.
-map<int, YearStats> GrowthAnalyzer::StatsUsingScan(const vector<SystemRecord>& records) {
-    set<int> years;
+// Searches the map.
+const YearStats* GrowthAnalyzer::searchMap(const map<int, YearStats>& stats,int year) {
 
-    for (const SystemRecord& r : records) {
-        years.insert(r.year);
+    auto it = stats.find(year);
+
+    if (it == stats.end()) {
+        return nullptr;
     }
 
-    map<int, YearStats> stats;
-
-    for (int year : years) {
-        stats[year] = statsForYearScan(records, year);
-    }
-
-    return stats;
+    return &it->second;
 }
+
 
 // Prints statistics for one year.
 void GrowthAnalyzer::printStats(const string& label,int year,const YearStats& s) {
@@ -87,52 +120,100 @@ void GrowthAnalyzer::printStats(const string& label,int year,const YearStats& s)
         << endl;
 }
 
-// Prints all years using both approaches.
-void GrowthAnalyzer::printAllYears(const vector<SystemRecord>& records,const map<int, YearStats>& stats) {
 
-    cout << "\n========== YEARLY DEPLOYMENT ==========\n";
+
+// Displays all map entries.
+void GrowthAnalyzer::displayMap(
+    const map<int, YearStats>& stats) {
+
+    cout << "\n========== MAP DEPLOYMENT ==========\n";
+
+    if (stats.empty()) {
+        cout << "Map is empty.\n";
+        return;
+    }
 
     for (const auto& entry : stats) {
 
-        int year = entry.first;
-
-        printStats("Map:", year, entry.second);
-
-        YearStats scanResult = statsForYearScan(records, year);
-
-        printStats("Scan:", year, scanResult);
-
-        cout << endl;
+        printStats("Map:", entry.first, entry.second);
     }
 }
 
-vector<pair<int, YearStats>> GrowthAnalyzer::rangeWithMap(const map<int, YearStats>& stats, int startYear, int endYear) {
+// Searches both structures for the requested year.
+void GrowthAnalyzer::searchBoth(const map<int, YearStats>& mapStats,const GrowthList& listStats,int year) {
 
-    vector<pair<int, YearStats>> results; //the list being returned
+    cout << "\n========== YEAR SEARCH ==========\n";
 
-    auto it = stats.lower_bound(startYear); //goes to first year greater than or equal to startYear
+    const YearStats* mapResult = searchMap(mapStats, year);
 
-    while (it != stats.end() && it->first <= endYear) { // keep looping until the map ends or until endYear is passed
-        results.push_back(make_pair(it->first, it->second)); // save the year first and stats second
-        it++; //increment to next year in the map
+    const YearStats* listResult = listStats.searchYear(year);
+
+    if (mapResult == nullptr) {
+        cout << "Year not found in map.\n";
     }
-    return results; //returns the list after loop ends
+    else {
+        printStats("Map:", year, *mapResult);
+    }
+
+    if (listResult == nullptr) {
+        cout << "Year not found in linked list.\n";
+    }
+    else {
+        printStats("Linked List:", year, *listResult);
+    }
+
+    if (mapResult != nullptr && listResult != nullptr) {
+
+        bool match =
+            mapResult->docked == listResult->docked &&
+            mapResult->dockless == listResult->dockless &&
+            mapResult->scooters == listResult->scooters;
+
+        cout << "Results match: " << (match ? "YES" : "NO") << endl;
+    }
 }
 
-vector<pair<int, YearStats>> GrowthAnalyzer::rangeWithScan(const vector<SystemRecord>& records, int startYear, int endYear) {
+//// Prints all years using both approaches.
+//void GrowthAnalyzer::printAllYears(const vector<SystemRecord>& records,const map<int, YearStats>& stats) {
+//
+//    cout << "\n========== YEARLY DEPLOYMENT ==========\n";
+//
+//    for (const auto& entry : stats) {
+//
+//        int year = entry.first;
+//
+//        printStats("Map:", year, entry.second);
+//
+//        YearStats scanResult = statsForYearScan(records, year);
+//
+//        printStats("Scan:", year, scanResult);
+//
+//        cout << endl;
+//    }
+//}
 
-    vector<pair<int, YearStats>> results; // the list that is being returned
+// Map range query.
+void GrowthAnalyzer::displayMapRange(const map<int, YearStats>& stats,int startYear,int endYear) {
 
-    for (int year = startYear; year <= endYear; year++) { // goes through every year in the range one at a time 
+    cout << "\n========== MAP RANGE QUERY ==========\n";
 
-        YearStats s = statsForYearScan(records, year); //scans all records to find this year's stats
-
-        if (s.total() > 0) { // if loop purpose is to check only years that have data and if they do, it saves the year first then the stats second
-            results.push_back(make_pair(year, s));
-        }
+    if (startYear > endYear) {
+        cout << "Invalid year range.\n";
+        return;
     }
-    return results; // returns the list after loop ends
+    auto it = stats.lower_bound(startYear);
+    bool found = false;
+    while (it != stats.end() && it->first <= endYear) {
+        printStats("Map:", it->first, it->second);
+        found = true;
+        ++it;
+    }
+    if (!found) {
+        cout << "No years found in this range.\n";
+    }
 }
+
+
 
 void GrowthAnalyzer::printRange(const string& label, const vector<pair<int, YearStats>>& results) {
 
@@ -142,31 +223,31 @@ void GrowthAnalyzer::printRange(const string& label, const vector<pair<int, Year
     }
 }
 
-vector<pair<int, YearStats>> GrowthAnalyzer::StatsUsingVector(const vector<SystemRecord>& records) {
-
-    vector<int> years; //holds each different year once only
-
-    for (const SystemRecord& r : records) {
-
-        bool found = false;
-
-        for (int y : years) { // check the years collected so far, if the record's year is in the list change found from false to true then stop checking for that year
-            if (y == r.year) {
-                found = true;
-                break;
-            }
-        }
-        if (!found) { // if the year was not found in the list add it
-            years.push_back(r.year);
-        }
-    }
-    sort(years.begin(), years.end()); // sort in order from smallest year to largest
-
-    vector<pair<int, YearStats>> results; // the list being returned
-
-    for (int year : years) { // go through each year in order, scan all the recirds for this year's stats then store the year first and stats second
-        YearStats s = statsForYearScan(records, year);
-        results.push_back(make_pair(year, s)); 
-    }
-    return results; // returns the finished list
-}
+//vector<pair<int, YearStats>> GrowthAnalyzer::StatsUsingVector(const vector<SystemRecord>& records) {
+//
+//    vector<int> years; //holds each different year once only
+//
+//    for (const SystemRecord& r : records) {
+//
+//        bool found = false;
+//
+//        for (int y : years) { // check the years collected so far, if the record's year is in the list change found from false to true then stop checking for that year
+//            if (y == r.year) {
+//                found = true;
+//                break;
+//            }
+//        }
+//        if (!found) { // if the year was not found in the list add it
+//            years.push_back(r.year);
+//        }
+//    }
+//    sort(years.begin(), years.end()); // sort in order from smallest year to largest
+//
+//    vector<pair<int, YearStats>> results; // the list being returned
+//
+//    for (int year : years) { // go through each year in order, scan all the recirds for this year's stats then store the year first and stats second
+//        YearStats s = statsForYearScan(records, year);
+//        results.push_back(make_pair(year, s)); 
+//    }
+//    return results; // returns the finished list
+//}

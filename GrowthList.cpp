@@ -18,8 +18,7 @@ void GrowthList::addYear(int year,const YearStats& stats) {
     // Find insertion position.
     Year* current = head;
 
-    while (current != nullptr &&
-        current->year < year) {
+    while (current != nullptr &&current->year < year) {
 
         current = current->nextYear;
     }
@@ -62,10 +61,33 @@ void GrowthList::addYear(int year,const YearStats& stats) {
     current->lastYear = newYear;
 }
 
+//Searches for a particular year 
+const YearStats* GrowthList::searchYear(int year) const {
+
+    Year* current = head;
+
+    while (current != nullptr) {
+        if (current->year == year) {
+            return &current->stats;
+        }
+        if (current->year > year) {
+            break;
+        }
+        current = current->nextYear;
+    }
+    return nullptr;
+}
+
+
 // Displays the linked list.
 void GrowthList::display() const {
 
     cout << "\n========== LINKED LIST DEPLOYMENT ==========\n";
+
+    if (head == nullptr) {
+        cout <<"List is empty. \n";
+        return;
+    }
 
     Year* current = head;
 
@@ -74,13 +96,65 @@ void GrowthList::display() const {
         const YearStats& s = current->stats;
 
         cout << "Year: " << current->year
-            << " | Docked: " << s.docked
-            << " | Dockless: " << s.dockless
-            << " | Scooters: " << s.scooters
-            << " | Total: " << s.total()
+            << " | Docked: " << current->stats.docked
+            << " | Dockless: " << current->stats.dockless
+            << " | Scooters: " << current->stats.scooters
+            << " | Total: " << current->stats.total()
             << endl;
 
         current = current->nextYear;
+    }
+}
+
+// Returns the number of years stored.
+int GrowthList::getSize() const {
+
+    int count = 0;
+
+    Year* current = head;
+
+    while (current != nullptr) {
+        count++;
+        current = current->nextYear;
+    }
+
+    return count;
+}
+
+// Displays statistics between two years.
+void GrowthList::displayRange(int startYear, int endYear) const {
+
+    cout << "\n========== LINKED LIST RANGE QUERY ==========\n";
+
+    if (startYear > endYear) {
+        cout << "Invalid year range.\n";
+        return;
+    }
+
+    Year* current = head;
+
+    bool found = false;
+
+    while (current != nullptr) {
+
+        if (current->year >= startYear &&
+            current->year <= endYear) {
+
+            cout << "Year: " << current->year
+                << " | Docked: " << current->stats.docked
+                << " | Dockless: " << current->stats.dockless
+                << " | Scooters: " << current->stats.scooters
+                << " | Total: " << current->stats.total()
+                << endl;
+
+            found = true;
+        }
+
+        current = current->nextYear;
+    }
+
+    if (!found) {
+        cout << "No years found in this range.\n";
     }
 }
 
@@ -97,4 +171,32 @@ GrowthList::~GrowthList() {
 
         current = next;
     }
+
+    head = nullptr;
+    tail = nullptr;
+}
+
+// Move constructor.
+GrowthList::GrowthList(GrowthList&& other) noexcept {
+
+    head = other.head;
+    tail = other.tail;
+
+    other.head = nullptr;
+    other.tail = nullptr;
+}
+
+// Move assignment operator.
+GrowthList& GrowthList::operator=(GrowthList&& other) noexcept {
+
+    if (this != &other) {
+        clear();
+
+        head = other.head;
+        tail = other.tail;
+
+        other.head = nullptr;
+        other.tail = nullptr;
+    }
+    return *this;
 }
