@@ -181,19 +181,3 @@ const vector<SystemRecord>&DatasetManager::getRecords() const {
 size_t DatasetManager::getRecordCount() const {
     return records.size();
 }
-
-// // Returns range of years (still in progress) Rami edited this, I believe I was already working on the same thing, check it out, if it turns out to be different
-// vector<const SystemRecord *> DatasetManager::rangeQuery(int from, int to) const {  // feel free to discard my commenting and continue working
-//     vector<const SystemRecord *> result;
-
-//     if (from > to) {
-//         return result;
-//     }
-
-//     for (const SystemRecord& record : records) {
-//         if (record.year >= from && record.year <= to) {
-//             result.push_back(&record);
-//         }
-//     }
-//     return result;
-// }
