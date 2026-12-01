@@ -3,44 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DatasetManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthAnalyzer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DatasetManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\SystemRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:timeComp.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\BenchMark.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BenchMark.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Benchmark.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthAnalyzer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GrowthAnalyzer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DatasetManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:timeComp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\SystemRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Benchmark.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Benchmark.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\data\\Sample Output #1 (Vector win all)||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:data\\Sample Output #1 (Vector win all)||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\bikeshare.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bikeshare.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,103 +74,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BenchMark.cpp",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.cpp",
-              "RelativeDocumentMoniker": "Benchmark.cpp",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.cpp",
-              "RelativeToolTip": "Benchmark.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0BAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-30T00:31:29.593Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Benchmark.h",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h",
-              "RelativeDocumentMoniker": "Benchmark.h",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h",
-              "RelativeToolTip": "Benchmark.h",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAABzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-30T00:17:56.317Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "GrowthList.cpp",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp",
-              "RelativeDocumentMoniker": "GrowthList.cpp",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp",
-              "RelativeToolTip": "GrowthList.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-29T00:31:58.94Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "GrowthList.h",
               "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.h",
               "RelativeDocumentMoniker": "GrowthList.h",
               "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.h",
               "RelativeToolTip": "GrowthList.h",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAowBMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-29T00:30:28.454Z"
+              "WhenOpened": "2026-11-29T00:30:28.454Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GrowthAnalyzer.cpp",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp",
-              "RelativeDocumentMoniker": "GrowthAnalyzer.cpp",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp",
-              "RelativeToolTip": "GrowthAnalyzer.cpp",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIAAAABrAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-29T00:15:57.208Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "main.cpp",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp",
-              "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp",
-              "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-26T02:57:30.524Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "GrowthAnalyzer.h",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.h",
-              "RelativeDocumentMoniker": "GrowthAnalyzer.h",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.h",
-              "RelativeToolTip": "GrowthAnalyzer.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-29T00:09:05.524Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DatasetManager.cpp",
-              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.cpp",
-              "RelativeDocumentMoniker": "DatasetManager.cpp",
-              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.cpp",
-              "RelativeToolTip": "DatasetManager.cpp",
-              "ViewState": "AgIAAKsAAAAAAAAAAAAAALMAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-28T23:26:27.546Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 1,
               "Title": "DatasetManager.h",
               "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.h",
               "RelativeDocumentMoniker": "DatasetManager.h",
@@ -162,19 +95,164 @@
               "RelativeToolTip": "DatasetManager.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-28T23:21:22.061Z"
+              "WhenOpened": "2026-11-28T23:21:22.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatasetManager.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.cpp",
+              "RelativeDocumentMoniker": "DatasetManager.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\DatasetManager.cpp",
+              "RelativeToolTip": "DatasetManager.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T23:26:27.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "timeComp.h",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.h",
+              "RelativeDocumentMoniker": "timeComp.h",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.h",
+              "RelativeToolTip": "timeComp.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-01T01:01:24.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GrowthList.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp",
+              "RelativeDocumentMoniker": "GrowthList.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthList.cpp",
+              "RelativeToolTip": "GrowthList.cpp",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAqwMcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T00:31:58.94Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAqwPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T02:57:30.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GrowthAnalyzer.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp",
+              "RelativeDocumentMoniker": "GrowthAnalyzer.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.cpp",
+              "RelativeToolTip": "GrowthAnalyzer.cpp",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAqwNEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T00:15:57.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GrowthAnalyzer.h",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.h",
+              "RelativeDocumentMoniker": "GrowthAnalyzer.h",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\GrowthAnalyzer.h",
+              "RelativeToolTip": "GrowthAnalyzer.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-29T00:09:05.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "timeComp.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.cpp",
+              "RelativeDocumentMoniker": "timeComp.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\timeComp.cpp",
+              "RelativeToolTip": "timeComp.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-01T01:01:18.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "SystemRecord.h",
               "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\SystemRecord.h",
               "RelativeDocumentMoniker": "SystemRecord.h",
               "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\SystemRecord.h",
               "RelativeToolTip": "SystemRecord.h",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-28T23:18:40.908Z"
+              "WhenOpened": "2026-11-28T23:18:40.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Benchmark.cpp",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.cpp",
+              "RelativeDocumentMoniker": "Benchmark.cpp",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.cpp",
+              "RelativeToolTip": "Benchmark.cpp",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAAACcBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T00:31:29.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Benchmark.h",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h",
+              "RelativeDocumentMoniker": "Benchmark.h",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\Benchmark.h",
+              "RelativeToolTip": "Benchmark.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwC0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-30T00:17:56.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Sample Output #1 (Vector win all)",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\data\\Sample Output #1 (Vector win all)",
+              "RelativeDocumentMoniker": "data\\Sample Output #1 (Vector win all)",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\data\\Sample Output #1 (Vector win all)",
+              "RelativeToolTip": "data\\Sample Output #1 (Vector win all)",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-01T01:12:49.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "bikeshare.csv",
+              "DocumentMoniker": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\bikeshare.csv",
+              "RelativeDocumentMoniker": "bikeshare.csv",
+              "ToolTip": "C:\\Users\\jawad\\Documents\\GitHub\\CIS350FinalProject\\bikeshare.csv",
+              "RelativeToolTip": "bikeshare.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-12-01T01:06:36.957Z",
+              "EditorCaption": ""
             }
           ]
         }
