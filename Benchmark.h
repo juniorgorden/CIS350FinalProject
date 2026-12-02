@@ -16,9 +16,11 @@ struct BenchmarkResult {
     int trials = 0;
 
     double mapAverage = 0.0;
+    double vectorAverage = 0.0;
     double listAverage = 0.0;
 
     double mapMinimum = 0.0;
+    double vectorMinimum = 0.0;
     double listMinimum = 0.0;
 
     bool resultsMatch = false;
@@ -42,6 +44,18 @@ private:
     //checks wether both algoriths produce identical results 
     static bool resultsAreEqual(const map<int, YearStats>& mapStats, const GrowthList& listStats);
 
-    static void displayMap(const map<int, YearStats>& stats);
-};
+    //checks whether map and vectors produce identical results
+    static bool resultsAreEqual(const map<int, YearStats>& mapStats, const vector<pair<int, YearStats>>& vectorStats);
 
+    static void displayMap(const map<int, YearStats>& stats);
+
+    //builds the map from the test data and returns time in microseconds
+    static double timeMapBuild(const vector<pair<int, YearStats>>& data, map<int, YearStats>& result);
+
+    //builds the sorted vector from the test data and returns time in microseconds
+    static double timeVectorBuild(const vector<pair<int, YearStats>>& data, vector<pair<int, YearStats>>& result);
+
+    //builds the linked list from the test data and returns time in microseconds
+    static double timeListBuild(const vector<pair<int, YearStats>>& data, GrowthList& result);
+
+};
