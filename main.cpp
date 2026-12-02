@@ -199,7 +199,7 @@ int main() {
 
 			cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
-			cout << "Enter city and state: ";
+			cout << "Enter city and state (Ex: Dearborn, MI): ";
 			getline(cin, cityState);
 
 			cout << "Enter year: ";
@@ -236,11 +236,11 @@ int main() {
 				100000
 			};
 
-			vector<BenchmarkResult> results = Benchmark::runBenchmarks(manager.getRecords(),sizes,15);
+			vector<BenchmarkResult> results = Benchmark::runBenchmarks(manager.getRecords(), sizes, 15);
 
 			Benchmark::displayResults(results);
 
-			Benchmark::saveResults(results,"benchmark_results.csv");
+			Benchmark::saveResults(results, "benchmark_results.csv");
 
 			break;
 		}
