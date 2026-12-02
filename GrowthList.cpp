@@ -5,7 +5,7 @@
 using namespace std;
 
 // Adds a year in sorted order.
-void GrowthList::addYear(int year,const YearStats& stats) {
+void GrowthList::addYear(int year, const YearStats& stats) {
 
     Year* newYear = new Year(year, stats);
 
@@ -15,10 +15,18 @@ void GrowthList::addYear(int year,const YearStats& stats) {
         return;
     }
 
-    // Find insertion position.
+    // insert at the end if the year is greater than the current tail
+    if (year > tail->year) {
+        tail->nextYear = newYear;
+        newYear->lastYear = tail;
+        tail = newYear;
+        return;
+    }
+
+    // find insertion position
     Year* current = head;
 
-    while (current != nullptr &&current->year < year) {
+    while (current != nullptr && current->year < year) {
 
         current = current->nextYear;
     }
@@ -85,7 +93,7 @@ void GrowthList::display() const {
     cout << "\n========== LINKED LIST DEPLOYMENT ==========\n";
 
     if (head == nullptr) {
-        cout <<"List is empty. \n";
+        cout << "List is empty. \n";
         return;
     }
 
@@ -158,22 +166,33 @@ void GrowthList::displayRange(int startYear, int endYear) const {
     }
 }
 
+//converts linked list to a vecotr for faster time complexity reasons
+vector<pair<int, YearStats>> GrowthList::toVector() const {
+    vector<pair<int, YearStats>> result; // empty vector to store the data fro mthe linked list
+    Year* current = head; //pointer to first node in list
+    while (current != nullptr) { //loops untill no more pointers in the list
+        result.push_back({ current->year, current->stats }); //puts the current node's data into the vector
+        current = current->nextYear; 
+    }
+    return result; //returns the vector that now has the linked list data
+}
+
+// deletes all nodes in the linked list
+void GrowthList::clear() {
+    Year* current = head;
+    while (current != nullptr) {
+        Year* next = current->nextYear;
+        delete current;
+        current = next;
+    }
+    head = nullptr;
+    tail = nullptr;
+}
+
 // Frees dynamically allocated nodes.
 GrowthList::~GrowthList() {
 
-    Year* current = head;
-
-    while (current != nullptr) {
-
-        Year* next = current->nextYear;
-
-        delete current;
-
-        current = next;
-    }
-
-    head = nullptr;
-    tail = nullptr;
+    clear();
 }
 
 // Move constructor.
