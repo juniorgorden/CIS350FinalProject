@@ -173,24 +173,6 @@ void GrowthAnalyzer::searchBoth(const map<int, YearStats>& mapStats,const Growth
     }
 }
 
-//// Prints all years using both approaches.
-//void GrowthAnalyzer::printAllYears(const vector<SystemRecord>& records,const map<int, YearStats>& stats) {
-//
-//    cout << "\n========== YEARLY DEPLOYMENT ==========\n";
-//
-//    for (const auto& entry : stats) {
-//
-//        int year = entry.first;
-//
-//        printStats("Map:", year, entry.second);
-//
-//        YearStats scanResult = statsForYearScan(records, year);
-//
-//        printStats("Scan:", year, scanResult);
-//
-//        cout << endl;
-//    }
-//}
 
 // Map range query.
 void GrowthAnalyzer::displayMapRange(const map<int, YearStats>& stats,int startYear,int endYear) {
@@ -223,31 +205,3 @@ void GrowthAnalyzer::printRange(const string& label, const vector<pair<int, Year
     }
 }
 
-//vector<pair<int, YearStats>> GrowthAnalyzer::StatsUsingVector(const vector<SystemRecord>& records) {
-//
-//    vector<int> years; //holds each different year once only
-//
-//    for (const SystemRecord& r : records) {
-//
-//        bool found = false;
-//
-//        for (int y : years) { // check the years collected so far, if the record's year is in the list change found from false to true then stop checking for that year
-//            if (y == r.year) {
-//                found = true;
-//                break;
-//            }
-//        }
-//        if (!found) { // if the year was not found in the list add it
-//            years.push_back(r.year);
-//        }
-//    }
-//    sort(years.begin(), years.end()); // sort in order from smallest year to largest
-//
-//    vector<pair<int, YearStats>> results; // the list being returned
-//
-//    for (int year : years) { // go through each year in order, scan all the recirds for this year's stats then store the year first and stats second
-//        YearStats s = statsForYearScan(records, year);
-//        results.push_back(make_pair(year, s)); 
-//    }
-//    return results; // returns the finished list
-//}
