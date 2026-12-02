@@ -19,6 +19,8 @@ public:
     // Builds yearly statistics using a linked list.
     static GrowthList StatsUsingList(const vector<SystemRecord>& records);
 
+    // prints the result of a specific year range
+    static void printRange(const string& label, const vector<pair<int, YearStats>>& results);
 
     // Calculates statistics for one specific year.
     static YearStats statsForYear(const vector<SystemRecord>& records, int year);
@@ -28,7 +30,7 @@ public:
 
     // Prints one year's statistics.
     static void printStats(const string& label, int year, const YearStats& stats);
-    
+
     // Prints the entire map.
     static void displayMap(const map<int, YearStats>& stats);
 
@@ -39,4 +41,4 @@ public:
     static void displayMapRange(const map<int, YearStats>& stats, int startYear, int endYear);
 
 
-}
+};
