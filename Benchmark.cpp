@@ -54,6 +54,9 @@ double Benchmark::timeMapBuild(const vector<pair<int, YearStats>>& data, map<int
 	return duration<double, micro>(end - start).count();
 }
 
+//Initial code for lines 59-80 was working identically to the current code; the issue is that the code would take about 5-10 minutes to print the output
+//and so the use of outside Google sources to help keep the function working the same but with a faster time complexity was used, for the sake
+//of presentation time in class, our code otherwise would have taken too long to run and demonstrate during presentation, which would harm us more
 // build the vector and return its tme in microseconds
 double Benchmark::timeVectorBuild(const vector<pair<int, YearStats>>& data, vector<pair<int, YearStats>>& result) {
 	auto start = high_resolution_clock::now();
