@@ -1,1 +1,91 @@
+========================================
+   USDOT BIKESHARE AND E-SCOOTER ANALYSIS
+========================================
 
+Dataset successfully loaded.
+Records loaded: 2320
+Map years: 12
+Linked list years: 12
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 1
+
+========== MAP DEPLOYMENT ==========
+Map: 2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+Map: 2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+Map: 2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+Map: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Map: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Map: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Map: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Map: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Map: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+Map: 2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+Map: 2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+Map: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 2
+
+========== LINKED LIST DEPLOYMENT ==========
+Year: 2015 | Docked: 68 | Dockless: 0 | Scooters: 0 | Total: 68
+Year: 2016 | Docked: 87 | Dockless: 0 | Scooters: 0 | Total: 87
+Year: 2017 | Docked: 110 | Dockless: 49 | Scooters: 1 | Total: 160
+Year: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Year: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Year: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Year: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Year: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Year: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+Year: 2024 | Docked: 78 | Dockless: 75 | Scooters: 204 | Total: 357
+Year: 2025 | Docked: 79 | Dockless: 80 | Scooters: 187 | Total: 346
+Year: 2026 | Docked: 81 | Dockless: 78 | Scooters: 184 | Total: 343
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 3
+Enter the year to search: 2020
+
+========== YEAR SEARCH ==========
+Map: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Linked List: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Results match: YES
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 8
+Exiting application.
