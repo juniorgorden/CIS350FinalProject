@@ -8,4 +8,6 @@ Option 5 allows the user to insert a record by letting the user insert the follo
 
 Option 6 allows the user to experience an update function in action by updating the scooter count for a certain (city, state, year). The user enters what City and State and Year they are trying to update a scooter count for, and if that record is in the original dataset of records, then the record is updated; otherwise, nothing happens due to the record not being found.
 
-Ootion 7
+Option 7 runs a benchmark experiment; it creates (1000, 5000, 10000, 50000, 100000) fake records and runs it to compare the speed of (vectors vs linked lists vs maps) and see which data structure goes through all "dummy" records the fastest.
+
+Option 8 allows the user to just end the program and exit.
