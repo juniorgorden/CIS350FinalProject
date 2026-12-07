@@ -1,1 +1,5 @@
-How this project works is that it allows the user to choose from 8 different options when the User decides to run the code.
+When run, the project begins by loading all the data from the data file used, bikeshare.csv, and gets the total number of years all the data is spread across, which in this case is 12 years, and finally gives the user 8 options to use 8 separate functions, each either changing the data or outputting the data.
+
+Options 1 and 2 are identical in the sense of what they show the user; both print out the data from the first year found to the last year found; in our data's case, the years are 2015-2026. The key difference is that option 1 prints the data out using the Map algorithm, and option 2 prints the data using the Linked List algorithm.
+
+Options 3 and 4 also are similar in a sense whiich their purpose is to search for a year(s) and the year(s) data. Option 3 prompts the user to enter a single year that is in the original data file, and then it outputs that year's statistics. Option 4 does the same thing, but instead of being for just one year, it prints out the statistics for a year range, for example, the statistics for years 2019-2022.
