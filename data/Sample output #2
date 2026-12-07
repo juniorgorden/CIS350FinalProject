@@ -1,1 +1,162 @@
+========================================
+   USDOT BIKESHARE AND E-SCOOTER ANALYSIS
+========================================
 
+Dataset successfully loaded.
+Records loaded: 2320
+Map years: 12
+Linked list years: 12
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 4
+Enter starting year (min year is 2015): 2018
+Enter ending year (max year is 2026): 2023
+
+========== MAP RANGE QUERY ==========
+Map: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Map: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Map: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Map: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Map: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Map: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+
+========== LINKED LIST RANGE QUERY ==========
+Year: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Year: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Year: 2020 | Docked: 67 | Dockless: 35 | Scooters: 237 | Total: 339
+Year: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Year: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Year: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 5
+Enter city: Dearborn
+Enter state: MI
+Enter year: 2020
+Enter docked count: 1
+Enter docked system name: Green
+Enter dockless count: 33
+Enter dockless system name: Blue
+Enter scooter count: 683
+Enter scooter system name: Red
+Record successfully inserted.
+Analysis structures updated.
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 4
+Enter starting year (min year is 2015): 2018
+Enter ending year (max year is 2026): 2023
+
+========== MAP RANGE QUERY ==========
+Map: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Map: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Map: 2020 | Docked: 68 | Dockless: 68 | Scooters: 920 | Total: 1056
+Map: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Map: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Map: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+
+========== LINKED LIST RANGE QUERY ==========
+Year: 2018 | Docked: 116 | Dockless: 88 | Scooters: 137 | Total: 341
+Year: 2019 | Docked: 110 | Dockless: 69 | Scooters: 240 | Total: 419
+Year: 2020 | Docked: 68 | Dockless: 68 | Scooters: 920 | Total: 1056
+Year: 2021 | Docked: 77 | Dockless: 61 | Scooters: 317 | Total: 455
+Year: 2022 | Docked: 76 | Dockless: 73 | Scooters: 265 | Total: 414
+Year: 2023 | Docked: 79 | Dockless: 77 | Scooters: 212 | Total: 368
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 7
+
+========== STARTING BENCHMARKS ==========
+Trials: 15
+Timing: microseconds
+
+Testing 1000 unique entries...
+Map average: 1552.24 us
+Vector average: 238.85 us
+Linked List average: 162.75 us
+Results match: YES
+
+Testing 5000 unique entries...
+Map average: 7453.90 us
+Vector average: 1220.39 us
+Linked List average: 849.33 us
+Results match: YES
+
+Testing 10000 unique entries...
+Map average: 15255.39 us
+Vector average: 2487.55 us
+Linked List average: 1416.81 us
+Results match: YES
+
+Testing 50000 unique entries...
+Map average: 79750.62 us
+Vector average: 13224.39 us
+Linked List average: 6805.05 us
+Results match: YES
+
+Testing 100000 unique entries...
+Map average: 168760.91 us
+Vector average: 28726.31 us
+Linked List average: 14748.55 us
+Results match: YES
+
+========== BENCHMARKS COMPLETE ==========
+
+========== BENCHMARK COMPARISON ==========
+Entries        Map Avg (us)      Vector Avg (us)   List Avg (us)     Faster
+------------------------------------------------------------------
+1000           1552.24           238.85            162.75            List
+5000           7453.90           1220.39           849.33            List
+10000          15255.39          2487.55           1416.81           List
+50000          79750.62          13224.39          6805.05           List
+100000         168760.91         28726.31          14748.55          List
+Benchmark results saved to: benchmark_results.csv
+
+========== MAIN MENU ==========
+1. Display Map
+2. Display Linked List
+3. Search for a Year
+4. Search a Year Range
+5. Insert a Record
+6. Update Scooter Count
+7. Run Benchmarks
+8. Exit
+
+Enter choice: 8
+Exiting application.
